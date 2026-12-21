@@ -1,0 +1,2569 @@
+{
+  "schema_version": "1.0.0",
+  "document": {
+    "document_id": "GF-0025-2021",
+    "title": "国际中文教育中文水平等级标准",
+    "source_file": "data/raw/等级标准.pdf",
+    "source_ocr": "<原始资料>/等级标准.pdf_by_PaddleOCR-VL-1.6.json"
+  },
+  "section": {
+    "section_id": "5.3",
+    "title": "三级汉字表",
+    "level_code": "3",
+    "entry_count": 300,
+    "source_pdf_pages": [
+      24,
+      25
+    ],
+    "source_printed_pages": [
+      18,
+      19
+    ]
+  },
+  "entries": [
+    {
+      "index": 1,
+      "hanzi": "按",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 2,
+      "hanzi": "把",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 3,
+      "hanzi": "搬",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 4,
+      "hanzi": "保",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 5,
+      "hanzi": "被",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 6,
+      "hanzi": "币",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 7,
+      "hanzi": "标",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 8,
+      "hanzi": "并",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 9,
+      "hanzi": "播",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 10,
+      "hanzi": "补",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 11,
+      "hanzi": "布",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 12,
+      "hanzi": "步",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 13,
+      "hanzi": "材",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 14,
+      "hanzi": "采",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 15,
+      "hanzi": "彩",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 16,
+      "hanzi": "曾",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 17,
+      "hanzi": "察",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 18,
+      "hanzi": "产",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 19,
+      "hanzi": "厂",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 20,
+      "hanzi": "朝",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 21,
+      "hanzi": "吵",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 22,
+      "hanzi": "衬",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 23,
+      "hanzi": "城",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 24,
+      "hanzi": "程",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 25,
+      "hanzi": "持",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 26,
+      "hanzi": "充",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 27,
+      "hanzi": "初",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 28,
+      "hanzi": "除",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 29,
+      "hanzi": "础",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 30,
+      "hanzi": "传",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 31,
+      "hanzi": "创",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 32,
+      "hanzi": "此",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 33,
+      "hanzi": "村",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 34,
+      "hanzi": "存",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 35,
+      "hanzi": "达",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 36,
+      "hanzi": "代",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 37,
+      "hanzi": "待",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 38,
+      "hanzi": "刀",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 39,
+      "hanzi": "导",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 40,
+      "hanzi": "底",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 41,
+      "hanzi": "调",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 42,
+      "hanzi": "订",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 43,
+      "hanzi": "断",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 44,
+      "hanzi": "顿",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 45,
+      "hanzi": "烦",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 46,
+      "hanzi": "反",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 47,
+      "hanzi": "范",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "木",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "木",
+        "corrected_value": "范",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 48,
+      "hanzi": "防",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "内",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "内",
+        "corrected_value": "防",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 49,
+      "hanzi": "访",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "念",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "念",
+        "corrected_value": "访",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 50,
+      "hanzi": "啡",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "娘",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "娘",
+        "corrected_value": "啡",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 51,
+      "hanzi": "费",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "农",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "农",
+        "corrected_value": "费",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 52,
+      "hanzi": "丰",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "暖",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "暖",
+        "corrected_value": "丰",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 53,
+      "hanzi": "否",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 54,
+      "hanzi": "夫",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 55,
+      "hanzi": "福",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "福",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 56,
+      "hanzi": "父",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "父",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 57,
+      "hanzi": "付",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "付",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 58,
+      "hanzi": "负",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "负",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 59,
+      "hanzi": "富",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "富",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 60,
+      "hanzi": "概",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "概",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 61,
+      "hanzi": "赶",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "赶",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 62,
+      "hanzi": "敢",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 63,
+      "hanzi": "格",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 64,
+      "hanzi": "各",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 65,
+      "hanzi": "根",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 66,
+      "hanzi": "功",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 67,
+      "hanzi": "姑",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 68,
+      "hanzi": "古",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 69,
+      "hanzi": "挂",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 70,
+      "hanzi": "怪",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 71,
+      "hanzi": "管",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 72,
+      "hanzi": "光",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 73,
+      "hanzi": "规",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 74,
+      "hanzi": "哈",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 75,
+      "hanzi": "害",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 76,
+      "hanzi": "何",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 77,
+      "hanzi": "互",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 78,
+      "hanzi": "华",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 79,
+      "hanzi": "化",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 80,
+      "hanzi": "环",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 81,
+      "hanzi": "婚",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 82,
+      "hanzi": "积",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 83,
+      "hanzi": "基",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 84,
+      "hanzi": "及",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 85,
+      "hanzi": "极",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 86,
+      "hanzi": "集",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 87,
+      "hanzi": "纪",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 88,
+      "hanzi": "技",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 89,
+      "hanzi": "济",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 90,
+      "hanzi": "继",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 91,
+      "hanzi": "价",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 92,
+      "hanzi": "架",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 93,
+      "hanzi": "坚",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 94,
+      "hanzi": "简",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 95,
+      "hanzi": "建",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 96,
+      "hanzi": "将",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 97,
+      "hanzi": "蕉",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 98,
+      "hanzi": "较",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 99,
+      "hanzi": "解",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 100,
+      "hanzi": "界",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 101,
+      "hanzi": "金",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 102,
+      "hanzi": "仅",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 103,
+      "hanzi": "尽",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 104,
+      "hanzi": "紧",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 105,
+      "hanzi": "精",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 106,
+      "hanzi": "景",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 107,
+      "hanzi": "警",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 108,
+      "hanzi": "境",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 109,
+      "hanzi": "旧",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 110,
+      "hanzi": "救",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 111,
+      "hanzi": "具",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": "目",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "目",
+        "corrected_value": "具",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 112,
+      "hanzi": "剧",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "剧",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 113,
+      "hanzi": "据",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "据",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 114,
+      "hanzi": "决",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "决",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 115,
+      "hanzi": "绝",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "绝",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 116,
+      "hanzi": "咖",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "咖",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 117,
+      "hanzi": "恐",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "恐",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 118,
+      "hanzi": "苦",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 119,
+      "hanzi": "裤",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 120,
+      "hanzi": "况",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 121,
+      "hanzi": "困",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 122,
+      "hanzi": "浪",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 123,
+      "hanzi": "类",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 124,
+      "hanzi": "李",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 125,
+      "hanzi": "历",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 126,
+      "hanzi": "立",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 127,
+      "hanzi": "丽",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 128,
+      "hanzi": "连",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 129,
+      "hanzi": "联",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 130,
+      "hanzi": "烈",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 131,
+      "hanzi": "领",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 132,
+      "hanzi": "另",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 133,
+      "hanzi": "龙",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 134,
+      "hanzi": "录",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 135,
+      "hanzi": "乱",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 136,
+      "hanzi": "落",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 137,
+      "hanzi": "麻",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 138,
+      "hanzi": "冒",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 139,
+      "hanzi": "媒",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 140,
+      "hanzi": "每",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 141,
+      "hanzi": "美",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 142,
+      "hanzi": "迷",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 143,
+      "hanzi": "民",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 144,
+      "hanzi": "命",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 145,
+      "hanzi": "某",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 146,
+      "hanzi": "母",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 147,
+      "hanzi": "木",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "木",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 148,
+      "hanzi": "内",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "内",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 149,
+      "hanzi": "念",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "念",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 150,
+      "hanzi": "娘",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "娘",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 151,
+      "hanzi": "农",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "农",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 152,
+      "hanzi": "暖",
+      "source_pdf_page": 24,
+      "source_printed_page": 18,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "暖",
+        "source": {
+          "pdf_pages": [
+            24
+          ],
+          "book_pages": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "index": 153,
+      "hanzi": "拍",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 154,
+      "hanzi": "牌",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 155,
+      "hanzi": "派",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 156,
+      "hanzi": "判",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 157,
+      "hanzi": "胖",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 158,
+      "hanzi": "配",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 159,
+      "hanzi": "批",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 160,
+      "hanzi": "皮",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 161,
+      "hanzi": "啤",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 162,
+      "hanzi": "品",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 163,
+      "hanzi": "评",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 164,
+      "hanzi": "苹",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 165,
+      "hanzi": "破",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 166,
+      "hanzi": "齐",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 167,
+      "hanzi": "奇",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 168,
+      "hanzi": "器",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 169,
+      "hanzi": "强",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 170,
+      "hanzi": "桥",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 171,
+      "hanzi": "巧",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 172,
+      "hanzi": "切",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 173,
+      "hanzi": "亲",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 174,
+      "hanzi": "庆",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 175,
+      "hanzi": "区",
+      "source_pdf_page": 24,
+      "source_printed_page": 18
+    },
+    {
+      "index": 176,
+      "hanzi": "缺",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 177,
+      "hanzi": "裙",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 178,
+      "hanzi": "群",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 179,
+      "hanzi": "任",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 180,
+      "hanzi": "仍",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 181,
+      "hanzi": "容",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 182,
+      "hanzi": "赛",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 183,
+      "hanzi": "散",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 184,
+      "hanzi": "沙",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 185,
+      "hanzi": "衫",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 186,
+      "hanzi": "善",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 187,
+      "hanzi": "伤",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 188,
+      "hanzi": "设",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 189,
+      "hanzi": "社",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 190,
+      "hanzi": "深",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 191,
+      "hanzi": "神",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 192,
+      "hanzi": "升",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 193,
+      "hanzi": "胜",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 194,
+      "hanzi": "失",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 195,
+      "hanzi": "石",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 196,
+      "hanzi": "始",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 197,
+      "hanzi": "世",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 198,
+      "hanzi": "式",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 199,
+      "hanzi": "似",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 200,
+      "hanzi": "势",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 201,
+      "hanzi": "首",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 202,
+      "hanzi": "输",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 203,
+      "hanzi": "属",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 204,
+      "hanzi": "术",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 205,
+      "hanzi": "束",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 206,
+      "hanzi": "双",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 207,
+      "hanzi": "死",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 208,
+      "hanzi": "速",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 209,
+      "hanzi": "台",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 210,
+      "hanzi": "谈",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 211,
+      "hanzi": "汤",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 212,
+      "hanzi": "糖",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 213,
+      "hanzi": "甜",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 214,
+      "hanzi": "跳",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 215,
+      "hanzi": "痛",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 216,
+      "hanzi": "突",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 217,
+      "hanzi": "土",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 218,
+      "hanzi": "团",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 219,
+      "hanzi": "退",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 220,
+      "hanzi": "望",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 221,
+      "hanzi": "危",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 222,
+      "hanzi": "围",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 223,
+      "hanzi": "伟",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 224,
+      "hanzi": "卫",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 225,
+      "hanzi": "握",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 226,
+      "hanzi": "屋",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 227,
+      "hanzi": "武",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 228,
+      "hanzi": "舞",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 229,
+      "hanzi": "误",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 230,
+      "hanzi": "希",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 231,
+      "hanzi": "戏",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 232,
+      "hanzi": "显",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 233,
+      "hanzi": "险",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 234,
+      "hanzi": "线",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 235,
+      "hanzi": "乡",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 236,
+      "hanzi": "香",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 237,
+      "hanzi": "箱",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 238,
+      "hanzi": "象",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 239,
+      "hanzi": "消",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 240,
+      "hanzi": "效",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 241,
+      "hanzi": "血",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 242,
+      "hanzi": "形",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 243,
+      "hanzi": "幸",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 244,
+      "hanzi": "性",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 245,
+      "hanzi": "修",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 246,
+      "hanzi": "需",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 247,
+      "hanzi": "续",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 248,
+      "hanzi": "宣",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 249,
+      "hanzi": "训",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 250,
+      "hanzi": "压",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 251,
+      "hanzi": "烟",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 252,
+      "hanzi": "演",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 253,
+      "hanzi": "验",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 254,
+      "hanzi": "羊",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 255,
+      "hanzi": "义",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 256,
+      "hanzi": "艺",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 257,
+      "hanzi": "议",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 258,
+      "hanzi": "易",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 259,
+      "hanzi": "营",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 260,
+      "hanzi": "赢",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 261,
+      "hanzi": "泳",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 262,
+      "hanzi": "优",
+      "source_pdf_page": 25,
+      "source_printed_page": 19,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "优",
+        "source": {
+          "pdf_pages": [
+            25
+          ],
+          "book_pages": [
+            19
+          ]
+        }
+      }
+    },
+    {
+      "index": 263,
+      "hanzi": "邮",
+      "source_pdf_page": 25,
+      "source_printed_page": 19,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "邮",
+        "source": {
+          "pdf_pages": [
+            25
+          ],
+          "book_pages": [
+            19
+          ]
+        }
+      }
+    },
+    {
+      "index": 264,
+      "hanzi": "预",
+      "source_pdf_page": 25,
+      "source_printed_page": 19,
+      "ocr_hanzi": "优邮预约",
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": "优邮预约",
+        "corrected_value": "预",
+        "source": {
+          "pdf_pages": [
+            25
+          ],
+          "book_pages": [
+            19
+          ]
+        }
+      }
+    },
+    {
+      "index": 265,
+      "hanzi": "员",
+      "source_pdf_page": 25,
+      "source_printed_page": 19,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "员",
+        "source": {
+          "pdf_pages": [
+            25
+          ],
+          "book_pages": [
+            19
+          ]
+        }
+      }
+    },
+    {
+      "index": 266,
+      "hanzi": "约",
+      "source_pdf_page": 25,
+      "source_printed_page": 19,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "约",
+        "source": {
+          "pdf_pages": [
+            25
+          ],
+          "book_pages": [
+            19
+          ]
+        }
+      }
+    },
+    {
+      "index": 267,
+      "hanzi": "杂",
+      "source_pdf_page": 25,
+      "source_printed_page": 19,
+      "ocr_hanzi": null,
+      "correction_note": {
+        "type": "manual_pdf_patch",
+        "reason": "PaddleOCR-VL 受水印、表格跨页合并或形近字影响；该项已按本地 PDF 对应页定点复核后修正。",
+        "original_ocr_value": null,
+        "corrected_value": "杂",
+        "source": {
+          "pdf_pages": [
+            25
+          ],
+          "book_pages": [
+            19
+          ]
+        }
+      }
+    },
+    {
+      "index": 268,
+      "hanzi": "造",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 269,
+      "hanzi": "责",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 270,
+      "hanzi": "增",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 271,
+      "hanzi": "展",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 272,
+      "hanzi": "张",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 273,
+      "hanzi": "章",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 274,
+      "hanzi": "争",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 275,
+      "hanzi": "整",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 276,
+      "hanzi": "证",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 277,
+      "hanzi": "支",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 278,
+      "hanzi": "汁",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 279,
+      "hanzi": "值",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 280,
+      "hanzi": "职",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 281,
+      "hanzi": "止",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 282,
+      "hanzi": "指",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 283,
+      "hanzi": "至",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 284,
+      "hanzi": "志",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 285,
+      "hanzi": "制",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 286,
+      "hanzi": "终",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 287,
+      "hanzi": "种",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 288,
+      "hanzi": "众",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 289,
+      "hanzi": "猪",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 290,
+      "hanzi": "注",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 291,
+      "hanzi": "祝",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 292,
+      "hanzi": "抓",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 293,
+      "hanzi": "专",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 294,
+      "hanzi": "转",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 295,
+      "hanzi": "状",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 296,
+      "hanzi": "追",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 297,
+      "hanzi": "资",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 298,
+      "hanzi": "总",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 299,
+      "hanzi": "足",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    },
+    {
+      "index": 300,
+      "hanzi": "族",
+      "source_pdf_page": 25,
+      "source_printed_page": 19
+    }
+  ],
+  "verification": {
+    "status": "page_ranges_visually_verified_and_ocr_anomalies_corrected",
+    "index_sequence_complete": true,
+    "entry_count_matches_standard": true,
+    "manual_corrections": [
+      {
+        "index": 47,
+        "ocr_hanzi": "木",
+        "previous_generated_value": null,
+        "corrected_value": "范",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 48,
+        "ocr_hanzi": "内",
+        "previous_generated_value": null,
+        "corrected_value": "防",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 49,
+        "ocr_hanzi": "念",
+        "previous_generated_value": null,
+        "corrected_value": "访",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 50,
+        "ocr_hanzi": "娘",
+        "previous_generated_value": null,
+        "corrected_value": "啡",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 51,
+        "ocr_hanzi": "农",
+        "previous_generated_value": null,
+        "corrected_value": "费",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 52,
+        "ocr_hanzi": "暖",
+        "previous_generated_value": null,
+        "corrected_value": "丰",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 55,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "福",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 56,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "父",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 57,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "付",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 58,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "负",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 59,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "富",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 60,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "概",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 61,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "赶",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 111,
+        "ocr_hanzi": "目",
+        "previous_generated_value": null,
+        "corrected_value": "具",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 112,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "剧",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 113,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "据",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 114,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "决",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 115,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "绝",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 116,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "咖",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 117,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "恐",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 147,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "木",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 148,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "内",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 149,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "念",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 150,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "娘",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 151,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "农",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 152,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "暖",
+        "source_pdf_page": 24,
+        "source_printed_page": 18
+      },
+      {
+        "index": 262,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "优",
+        "source_pdf_page": 25,
+        "source_printed_page": 19
+      },
+      {
+        "index": 263,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "邮",
+        "source_pdf_page": 25,
+        "source_printed_page": 19
+      },
+      {
+        "index": 264,
+        "ocr_hanzi": "优邮预约",
+        "previous_generated_value": null,
+        "corrected_value": "预",
+        "source_pdf_page": 25,
+        "source_printed_page": 19
+      },
+      {
+        "index": 265,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "员",
+        "source_pdf_page": 25,
+        "source_printed_page": 19
+      },
+      {
+        "index": 266,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "约",
+        "source_pdf_page": 25,
+        "source_printed_page": 19
+      },
+      {
+        "index": 267,
+        "ocr_hanzi": null,
+        "previous_generated_value": null,
+        "corrected_value": "杂",
+        "source_pdf_page": 25,
+        "source_printed_page": 19
+      }
+    ],
+    "remaining_duplicate_characters": {}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@beike/dsh-client-ui-beike-lessons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "我的备课：每课一个课包。一节课是侧边栏里的一个工作区；“新建一节课”只填课名；助理的工具、小工具、课件和打印都跟着这个对话所在的那节课走（服务端核对）。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-workspace"]
+    }
+  }
+}

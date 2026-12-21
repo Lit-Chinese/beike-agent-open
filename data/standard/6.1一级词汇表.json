@@ -1,0 +1,4618 @@
+{
+  "schema_version": "1.0.0",
+  "document": {
+    "document_id": "GF-0025-2021",
+    "title": "国际中文教育中文水平等级标准",
+    "source_file": "data/raw/等级标准.pdf"
+  },
+  "crosscheck": {
+    "source_file": "<资料目录>/data/reference/hsk30.csv",
+    "source_repository": "https://github.com/ivankra/hsk30",
+    "source_raw_url": "https://raw.githubusercontent.com/ivankra/hsk30/master/hsk30.csv",
+    "usage": "用原PDF编号、OCR词形和官方WebPinyin字段校对词语及拼音；逐条页码仍取自本地PDF。"
+  },
+  "section": {
+    "section_id": "6.1",
+    "title": "一级词汇表",
+    "level_code": "1",
+    "entry_count": 500,
+    "source_pdf_pages": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "source_printed_pages": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ]
+  },
+  "entries": [
+    {
+      "index": 1,
+      "word": "爱",
+      "normalized_word": "爱",
+      "pinyin": "ài",
+      "normalized_pinyin": "ài",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 2,
+      "word": "爱好",
+      "normalized_word": "爱好",
+      "pinyin": "àihào",
+      "normalized_pinyin": "àihào",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 3,
+      "word": "八",
+      "normalized_word": "八",
+      "pinyin": "bā",
+      "normalized_pinyin": "bā",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 4,
+      "word": "爸爸｜爸",
+      "normalized_word": "爸爸|爸",
+      "pinyin": "bàba|bà",
+      "normalized_pinyin": "bàba|bà",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 5,
+      "word": "吧",
+      "normalized_word": "吧",
+      "pinyin": "ba",
+      "normalized_pinyin": "ba",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 6,
+      "word": "白（形）",
+      "normalized_word": "白",
+      "pinyin": "bái",
+      "normalized_pinyin": "bái",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 7,
+      "word": "白天",
+      "normalized_word": "白天",
+      "pinyin": "báitiān",
+      "normalized_pinyin": "báitiān",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 8,
+      "word": "百",
+      "normalized_word": "百",
+      "pinyin": "bǎi",
+      "normalized_pinyin": "bǎi",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 9,
+      "word": "班",
+      "normalized_word": "班",
+      "pinyin": "bān",
+      "normalized_pinyin": "bān",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 10,
+      "word": "半",
+      "normalized_word": "半",
+      "pinyin": "bàn",
+      "normalized_pinyin": "bàn",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 11,
+      "word": "半年",
+      "normalized_word": "半年",
+      "pinyin": "bàn nián",
+      "normalized_pinyin": "bàn nián",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 12,
+      "word": "半天",
+      "normalized_word": "半天",
+      "pinyin": "bàntiān",
+      "normalized_pinyin": "bàntiān",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 13,
+      "word": "帮",
+      "normalized_word": "帮",
+      "pinyin": "bāng",
+      "normalized_pinyin": "bāng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 14,
+      "word": "帮忙",
+      "normalized_word": "帮忙",
+      "pinyin": "bāng∥máng",
+      "normalized_pinyin": "bāngmáng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 15,
+      "word": "包",
+      "normalized_word": "包",
+      "pinyin": "bāo",
+      "normalized_pinyin": "bāo",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 16,
+      "word": "包子",
+      "normalized_word": "包子",
+      "pinyin": "bāozi",
+      "normalized_pinyin": "bāozi",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 17,
+      "word": "杯",
+      "normalized_word": "杯",
+      "pinyin": "bēi",
+      "normalized_pinyin": "bēi",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 18,
+      "word": "杯子",
+      "normalized_word": "杯子",
+      "pinyin": "bēizi",
+      "normalized_pinyin": "bēizi",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 19,
+      "word": "北",
+      "normalized_word": "北",
+      "pinyin": "běi",
+      "normalized_pinyin": "běi",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 20,
+      "word": "北边",
+      "normalized_word": "北边",
+      "pinyin": "běibian",
+      "normalized_pinyin": "běibian",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 21,
+      "word": "北京",
+      "normalized_word": "北京",
+      "pinyin": "Běijīng",
+      "normalized_pinyin": "Běijīng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 22,
+      "word": "本（量）",
+      "normalized_word": "本",
+      "pinyin": "běn",
+      "normalized_pinyin": "běn",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 23,
+      "word": "本子",
+      "normalized_word": "本子",
+      "pinyin": "běnzi",
+      "normalized_pinyin": "běnzi",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 24,
+      "word": "比",
+      "normalized_word": "比",
+      "pinyin": "bǐ",
+      "normalized_pinyin": "bǐ",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 25,
+      "word": "别（副）",
+      "normalized_word": "别",
+      "pinyin": "bié",
+      "normalized_pinyin": "bié",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 26,
+      "word": "别的",
+      "normalized_word": "别的",
+      "pinyin": "biéde",
+      "normalized_pinyin": "biéde",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 27,
+      "word": "别人",
+      "normalized_word": "别人",
+      "pinyin": "bié·rén",
+      "normalized_pinyin": "biérén",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 28,
+      "word": "病",
+      "normalized_word": "病",
+      "pinyin": "bìng",
+      "normalized_pinyin": "bìng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 29,
+      "word": "病人",
+      "normalized_word": "病人",
+      "pinyin": "bìngrén",
+      "normalized_pinyin": "bìngrén",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 30,
+      "word": "不大",
+      "normalized_word": "不大",
+      "pinyin": "bú dà",
+      "normalized_pinyin": "bù dà",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 31,
+      "word": "不对",
+      "normalized_word": "不对",
+      "pinyin": "búduì",
+      "normalized_pinyin": "bùduì",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 32,
+      "word": "不客气",
+      "normalized_word": "不客气",
+      "pinyin": "bú kèqì",
+      "normalized_pinyin": "bù kèqì",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 33,
+      "word": "不用",
+      "normalized_word": "不用",
+      "pinyin": "búyòng",
+      "normalized_pinyin": "bùyòng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 34,
+      "word": "不",
+      "normalized_word": "不",
+      "pinyin": "bù",
+      "normalized_pinyin": "bù",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 35,
+      "word": "菜",
+      "normalized_word": "菜",
+      "pinyin": "cài",
+      "normalized_pinyin": "cài",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 36,
+      "word": "茶",
+      "normalized_word": "茶",
+      "pinyin": "chá",
+      "normalized_pinyin": "chá",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 37,
+      "word": "差",
+      "normalized_word": "差",
+      "pinyin": "chà",
+      "normalized_pinyin": "chà",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 38,
+      "word": "常",
+      "normalized_word": "常",
+      "pinyin": "cháng",
+      "normalized_pinyin": "cháng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 39,
+      "word": "常常",
+      "normalized_word": "常常",
+      "pinyin": "chángcháng",
+      "normalized_pinyin": "chángcháng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 40,
+      "word": "唱",
+      "normalized_word": "唱",
+      "pinyin": "chàng",
+      "normalized_pinyin": "chàng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 41,
+      "word": "唱歌",
+      "normalized_word": "唱歌",
+      "pinyin": "chàng∥gē",
+      "normalized_pinyin": "chànggē",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 42,
+      "word": "车",
+      "normalized_word": "车",
+      "pinyin": "chē",
+      "normalized_pinyin": "chē",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 43,
+      "word": "车票",
+      "normalized_word": "车票",
+      "pinyin": "chēpiào",
+      "normalized_pinyin": "chēpiào",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 44,
+      "word": "车上",
+      "normalized_word": "车上",
+      "pinyin": "chē shang",
+      "normalized_pinyin": "chē shang",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 45,
+      "word": "车站",
+      "normalized_word": "车站",
+      "pinyin": "chēzhàn",
+      "normalized_pinyin": "chēzhàn",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 46,
+      "word": "吃",
+      "normalized_word": "吃",
+      "pinyin": "chī",
+      "normalized_pinyin": "chī",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 47,
+      "word": "吃饭",
+      "normalized_word": "吃饭",
+      "pinyin": "chī∥fàn",
+      "normalized_pinyin": "chīfàn",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 48,
+      "word": "出",
+      "normalized_word": "出",
+      "pinyin": "chū",
+      "normalized_pinyin": "chū",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 49,
+      "word": "出来",
+      "normalized_word": "出来",
+      "pinyin": "chū∥·lái",
+      "normalized_pinyin": "chūlái",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 50,
+      "word": "出去",
+      "normalized_word": "出去",
+      "pinyin": "chū∥·qù",
+      "normalized_pinyin": "chūqù",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 51,
+      "word": "穿",
+      "normalized_word": "穿",
+      "pinyin": "chuān",
+      "normalized_pinyin": "chuān",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 52,
+      "word": "床",
+      "normalized_word": "床",
+      "pinyin": "chuáng",
+      "normalized_pinyin": "chuáng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 53,
+      "word": "次（量）",
+      "normalized_word": "次",
+      "pinyin": "cì",
+      "normalized_pinyin": "cì",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 54,
+      "word": "从",
+      "normalized_word": "从",
+      "pinyin": "cóng",
+      "normalized_pinyin": "cóng",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 55,
+      "word": "错",
+      "normalized_word": "错",
+      "pinyin": "cuò",
+      "normalized_pinyin": "cuò",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 56,
+      "word": "打（动）",
+      "normalized_word": "打",
+      "pinyin": "dǎ",
+      "normalized_pinyin": "dǎ",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 57,
+      "word": "打车",
+      "normalized_word": "打车",
+      "pinyin": "dǎ∥chē",
+      "normalized_pinyin": "dǎchē",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 58,
+      "word": "打电话",
+      "normalized_word": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "normalized_pinyin": "dǎ diànhuà",
+      "source_pdf_page": 42,
+      "source_printed_page": 36
+    },
+    {
+      "index": 59,
+      "word": "打开",
+      "normalized_word": "打开",
+      "pinyin": "dǎ∥kāi",
+      "normalized_pinyin": "dǎkāi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 60,
+      "word": "打球",
+      "normalized_word": "打球",
+      "pinyin": "dǎ qiú",
+      "normalized_pinyin": "dǎ qiú",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 61,
+      "word": "大",
+      "normalized_word": "大",
+      "pinyin": "dà",
+      "normalized_pinyin": "dà",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 62,
+      "word": "大学",
+      "normalized_word": "大学",
+      "pinyin": "dàxué",
+      "normalized_pinyin": "dàxué",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 63,
+      "word": "大学生",
+      "normalized_word": "大学生",
+      "pinyin": "dàxuéshēng",
+      "normalized_pinyin": "dàxuéshēng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 64,
+      "word": "到",
+      "normalized_word": "到",
+      "pinyin": "dào",
+      "normalized_pinyin": "dào",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 65,
+      "word": "得到",
+      "normalized_word": "得到",
+      "pinyin": "dé∥dào",
+      "normalized_pinyin": "dédào",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 66,
+      "word": "地",
+      "normalized_word": "地",
+      "pinyin": "de",
+      "normalized_pinyin": "de",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 67,
+      "word": "的",
+      "normalized_word": "的",
+      "pinyin": "de",
+      "normalized_pinyin": "de",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 68,
+      "word": "等（动）",
+      "normalized_word": "等",
+      "pinyin": "děng",
+      "normalized_pinyin": "děng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 69,
+      "word": "地",
+      "normalized_word": "地",
+      "pinyin": "dì",
+      "normalized_pinyin": "dì",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 70,
+      "word": "地点",
+      "normalized_word": "地点",
+      "pinyin": "dìdiǎn",
+      "normalized_pinyin": "dìdiǎn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 71,
+      "word": "地方",
+      "normalized_word": "地方",
+      "pinyin": "dìfang",
+      "normalized_pinyin": "dìfang",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 72,
+      "word": "地上",
+      "normalized_word": "地上",
+      "pinyin": "dìshang",
+      "normalized_pinyin": "dìshang",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 73,
+      "word": "地图",
+      "normalized_word": "地图",
+      "pinyin": "dìtú",
+      "normalized_pinyin": "dìtú",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 74,
+      "word": "弟弟｜弟",
+      "normalized_word": "弟弟|弟",
+      "pinyin": "dìdi|dì",
+      "normalized_pinyin": "dìdi|dì",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 75,
+      "word": "第（第二）",
+      "normalized_word": "第（第二）",
+      "pinyin": "dì (dì-èr)",
+      "normalized_pinyin": "dì (dì-èr)",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 76,
+      "word": "点",
+      "normalized_word": "点",
+      "pinyin": "diǎn",
+      "normalized_pinyin": "diǎn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 77,
+      "word": "电",
+      "normalized_word": "电",
+      "pinyin": "diàn",
+      "normalized_pinyin": "diàn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 78,
+      "word": "电话",
+      "normalized_word": "电话",
+      "pinyin": "diànhuà",
+      "normalized_pinyin": "diànhuà",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 79,
+      "word": "电脑",
+      "normalized_word": "电脑",
+      "pinyin": "diànnǎo",
+      "normalized_pinyin": "diànnǎo",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 80,
+      "word": "电视",
+      "normalized_word": "电视",
+      "pinyin": "diànshì",
+      "normalized_pinyin": "diànshì",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 81,
+      "word": "电视机",
+      "normalized_word": "电视机",
+      "pinyin": "diànshìjī",
+      "normalized_pinyin": "diànshìjī",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 82,
+      "word": "电影",
+      "normalized_word": "电影",
+      "pinyin": "diànyǐng",
+      "normalized_pinyin": "diànyǐng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 83,
+      "word": "电影院",
+      "normalized_word": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "normalized_pinyin": "diànyǐngyuàn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 84,
+      "word": "东",
+      "normalized_word": "东",
+      "pinyin": "dōng",
+      "normalized_pinyin": "dōng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 85,
+      "word": "东边",
+      "normalized_word": "东边",
+      "pinyin": "dōngbian",
+      "normalized_pinyin": "dōngbian",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 86,
+      "word": "东西",
+      "normalized_word": "东西",
+      "pinyin": "dōngxi",
+      "normalized_pinyin": "dōngxi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 87,
+      "word": "动",
+      "normalized_word": "动",
+      "pinyin": "dòng",
+      "normalized_pinyin": "dòng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 88,
+      "word": "动作",
+      "normalized_word": "动作",
+      "pinyin": "dòngzuò",
+      "normalized_pinyin": "dòngzuò",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 89,
+      "word": "都",
+      "normalized_word": "都",
+      "pinyin": "dōu",
+      "normalized_pinyin": "dōu",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 90,
+      "word": "读",
+      "normalized_word": "读",
+      "pinyin": "dú",
+      "normalized_pinyin": "dú",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 91,
+      "word": "读书",
+      "normalized_word": "读书",
+      "pinyin": "dú∥shū",
+      "normalized_pinyin": "dúshū",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 92,
+      "word": "对（形）",
+      "normalized_word": "对",
+      "pinyin": "duì",
+      "normalized_pinyin": "duì",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 93,
+      "word": "对不起",
+      "normalized_word": "对不起",
+      "pinyin": "duìbuqǐ",
+      "normalized_pinyin": "duìbuqǐ",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 94,
+      "word": "多（形、代）",
+      "normalized_word": "多",
+      "pinyin": "duō",
+      "normalized_pinyin": "duō",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 95,
+      "word": "多少",
+      "normalized_word": "多少",
+      "pinyin": "duōshao",
+      "normalized_pinyin": "duōshao",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 96,
+      "word": "饿",
+      "normalized_word": "饿",
+      "pinyin": "è",
+      "normalized_pinyin": "è",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 97,
+      "word": "儿子",
+      "normalized_word": "儿子",
+      "pinyin": "érzi",
+      "normalized_pinyin": "érzi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 98,
+      "word": "二",
+      "normalized_word": "二",
+      "pinyin": "èr",
+      "normalized_pinyin": "èr",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 99,
+      "word": "饭",
+      "normalized_word": "饭",
+      "pinyin": "fàn",
+      "normalized_pinyin": "fàn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 100,
+      "word": "饭店",
+      "normalized_word": "饭店",
+      "pinyin": "fàndiàn",
+      "normalized_pinyin": "fàndiàn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 101,
+      "word": "房间",
+      "normalized_word": "房间",
+      "pinyin": "fángjiān",
+      "normalized_pinyin": "fángjiān",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 102,
+      "word": "房子",
+      "normalized_word": "房子",
+      "pinyin": "fángzi",
+      "normalized_pinyin": "fángzi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 103,
+      "word": "放",
+      "normalized_word": "放",
+      "pinyin": "fàng",
+      "normalized_pinyin": "fàng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 104,
+      "word": "放假",
+      "normalized_word": "放假",
+      "pinyin": "fàng∥jià",
+      "normalized_pinyin": "fàngjià",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 105,
+      "word": "放学",
+      "normalized_word": "放学",
+      "pinyin": "fàng∥xué",
+      "normalized_pinyin": "fàngxué",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 106,
+      "word": "飞",
+      "normalized_word": "飞",
+      "pinyin": "fēi",
+      "normalized_pinyin": "fēi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 107,
+      "word": "飞机",
+      "normalized_word": "飞机",
+      "pinyin": "fēijī",
+      "normalized_pinyin": "fēijī",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 108,
+      "word": "非常",
+      "normalized_word": "非常",
+      "pinyin": "fēicháng",
+      "normalized_pinyin": "fēicháng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 109,
+      "word": "分（名、量）",
+      "normalized_word": "分",
+      "pinyin": "fēn",
+      "normalized_pinyin": "fēn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 110,
+      "word": "风",
+      "normalized_word": "风",
+      "pinyin": "fēng",
+      "normalized_pinyin": "fēng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 111,
+      "word": "干",
+      "normalized_word": "干",
+      "pinyin": "gān",
+      "normalized_pinyin": "gān",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 112,
+      "word": "干净",
+      "normalized_word": "干净",
+      "pinyin": "gānjìng",
+      "normalized_pinyin": "gānjìng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 113,
+      "word": "干",
+      "normalized_word": "干",
+      "pinyin": "gàn",
+      "normalized_pinyin": "gàn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 114,
+      "word": "干什么",
+      "normalized_word": "干什么",
+      "pinyin": "gàn shénme",
+      "normalized_pinyin": "gàn shénme",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 115,
+      "word": "高",
+      "normalized_word": "高",
+      "pinyin": "gāo",
+      "normalized_pinyin": "gāo",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 116,
+      "word": "高兴",
+      "normalized_word": "高兴",
+      "pinyin": "gāoxìng",
+      "normalized_pinyin": "gāoxìng",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 117,
+      "word": "告诉",
+      "normalized_word": "告诉",
+      "pinyin": "gàosu",
+      "normalized_pinyin": "gàosu",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 118,
+      "word": "哥哥｜哥",
+      "normalized_word": "哥哥|哥",
+      "pinyin": "gēge|gē",
+      "normalized_pinyin": "gēge|gē",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 119,
+      "word": "歌",
+      "normalized_word": "歌",
+      "pinyin": "gē",
+      "normalized_pinyin": "gē",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 120,
+      "word": "个",
+      "normalized_word": "个",
+      "pinyin": "gè",
+      "normalized_pinyin": "gè",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 121,
+      "word": "给",
+      "normalized_word": "给",
+      "pinyin": "gěi",
+      "normalized_pinyin": "gěi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 122,
+      "word": "跟",
+      "normalized_word": "跟",
+      "pinyin": "gēn",
+      "normalized_pinyin": "gēn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 123,
+      "word": "工人",
+      "normalized_word": "工人",
+      "pinyin": "gōngrén",
+      "normalized_pinyin": "gōngrén",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 124,
+      "word": "工作",
+      "normalized_word": "工作",
+      "pinyin": "gōngzuò",
+      "normalized_pinyin": "gōngzuò",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 125,
+      "word": "关（动）",
+      "normalized_word": "关",
+      "pinyin": "guān",
+      "normalized_pinyin": "guān",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 126,
+      "word": "关上",
+      "normalized_word": "关上",
+      "pinyin": "guānshang",
+      "normalized_pinyin": "guānshang",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 127,
+      "word": "贵",
+      "normalized_word": "贵",
+      "pinyin": "guì",
+      "normalized_pinyin": "guì",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 128,
+      "word": "国",
+      "normalized_word": "国",
+      "pinyin": "guó",
+      "normalized_pinyin": "guó",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 129,
+      "word": "国家",
+      "normalized_word": "国家",
+      "pinyin": "guójiā",
+      "normalized_pinyin": "guójiā",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 130,
+      "word": "国外",
+      "normalized_word": "国外",
+      "pinyin": "guó wài",
+      "normalized_pinyin": "guó wài",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 131,
+      "word": "过",
+      "normalized_word": "过",
+      "pinyin": "guò",
+      "normalized_pinyin": "guò",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 132,
+      "word": "还",
+      "normalized_word": "还",
+      "pinyin": "hái",
+      "normalized_pinyin": "hái",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 133,
+      "word": "还是",
+      "normalized_word": "还是",
+      "pinyin": "háishi",
+      "normalized_pinyin": "háishi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 134,
+      "word": "还有",
+      "normalized_word": "还有",
+      "pinyin": "hái yǒu",
+      "normalized_pinyin": "hái yǒu",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 135,
+      "word": "孩子",
+      "normalized_word": "孩子",
+      "pinyin": "háizi",
+      "normalized_pinyin": "háizi",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 136,
+      "word": "汉语",
+      "normalized_word": "汉语",
+      "pinyin": "Hànyǔ",
+      "normalized_pinyin": "Hànyǔ",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 137,
+      "word": "汉字",
+      "normalized_word": "汉字",
+      "pinyin": "Hànzì",
+      "normalized_pinyin": "Hànzì",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 138,
+      "word": "好（形）",
+      "normalized_word": "好",
+      "pinyin": "hǎo",
+      "normalized_pinyin": "hǎo",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 139,
+      "word": "好吃",
+      "normalized_word": "好吃",
+      "pinyin": "hǎochī",
+      "normalized_pinyin": "hǎochī",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 140,
+      "word": "好看",
+      "normalized_word": "好看",
+      "pinyin": "hǎokàn",
+      "normalized_pinyin": "hǎokàn",
+      "source_pdf_page": 43,
+      "source_printed_page": 37
+    },
+    {
+      "index": 141,
+      "word": "好听",
+      "normalized_word": "好听",
+      "pinyin": "hǎotīng",
+      "normalized_pinyin": "hǎotīng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 142,
+      "word": "好玩儿",
+      "normalized_word": "好玩儿",
+      "pinyin": "hǎowánr",
+      "normalized_pinyin": "hǎowánr",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 143,
+      "word": "号",
+      "normalized_word": "号",
+      "pinyin": "hào",
+      "normalized_pinyin": "hào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 144,
+      "word": "喝",
+      "normalized_word": "喝",
+      "pinyin": "hē",
+      "normalized_pinyin": "hē",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 145,
+      "word": "和",
+      "normalized_word": "和",
+      "pinyin": "hé",
+      "normalized_pinyin": "hé",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 146,
+      "word": "很",
+      "normalized_word": "很",
+      "pinyin": "hěn",
+      "normalized_pinyin": "hěn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 147,
+      "word": "后",
+      "normalized_word": "后",
+      "pinyin": "hòu",
+      "normalized_pinyin": "hòu",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 148,
+      "word": "后边",
+      "normalized_word": "后边",
+      "pinyin": "hòubian",
+      "normalized_pinyin": "hòubian",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 149,
+      "word": "后天",
+      "normalized_word": "后天",
+      "pinyin": "hòutiān",
+      "normalized_pinyin": "hòutiān",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 150,
+      "word": "花（名）",
+      "normalized_word": "花",
+      "pinyin": "huā",
+      "normalized_pinyin": "huā",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 151,
+      "word": "话",
+      "normalized_word": "话",
+      "pinyin": "huà",
+      "normalized_pinyin": "huà",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 152,
+      "word": "坏",
+      "normalized_word": "坏",
+      "pinyin": "huài",
+      "normalized_pinyin": "huài",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 153,
+      "word": "还",
+      "normalized_word": "还",
+      "pinyin": "huán",
+      "normalized_pinyin": "huán",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 154,
+      "word": "回（动）",
+      "normalized_word": "回",
+      "pinyin": "huí",
+      "normalized_pinyin": "huí",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 155,
+      "word": "回答",
+      "normalized_word": "回答",
+      "pinyin": "huídá",
+      "normalized_pinyin": "huídá",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 156,
+      "word": "回到",
+      "normalized_word": "回到",
+      "pinyin": "huídào",
+      "normalized_pinyin": "huídào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 157,
+      "word": "回家",
+      "normalized_word": "回家",
+      "pinyin": "huí jiā",
+      "normalized_pinyin": "huí jiā",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 158,
+      "word": "回来",
+      "normalized_word": "回来",
+      "pinyin": "huí∥·lái",
+      "normalized_pinyin": "huílái",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 159,
+      "word": "回去",
+      "normalized_word": "回去",
+      "pinyin": "huí∥·qù",
+      "normalized_pinyin": "huíqù",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 160,
+      "word": "会（动）",
+      "normalized_word": "会",
+      "pinyin": "huì",
+      "normalized_pinyin": "huì",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 161,
+      "word": "火车",
+      "normalized_word": "火车",
+      "pinyin": "huǒchē",
+      "normalized_pinyin": "huǒchē",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 162,
+      "word": "机场",
+      "normalized_word": "机场",
+      "pinyin": "jīchǎng",
+      "normalized_pinyin": "jīchǎng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 163,
+      "word": "机票",
+      "normalized_word": "机票",
+      "pinyin": "jīpiào",
+      "normalized_pinyin": "jīpiào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 164,
+      "word": "鸡蛋",
+      "normalized_word": "鸡蛋",
+      "pinyin": "jīdàn",
+      "normalized_pinyin": "jīdàn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 165,
+      "word": "几",
+      "normalized_word": "几",
+      "pinyin": "jǐ",
+      "normalized_pinyin": "jǐ",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 166,
+      "word": "记",
+      "normalized_word": "记",
+      "pinyin": "jì",
+      "normalized_pinyin": "jì",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 167,
+      "word": "记得",
+      "normalized_word": "记得",
+      "pinyin": "jìde",
+      "normalized_pinyin": "jìde",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 168,
+      "word": "记住",
+      "normalized_word": "记住",
+      "pinyin": "jìzhù",
+      "normalized_pinyin": "jìzhù",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 169,
+      "word": "家",
+      "normalized_word": "家",
+      "pinyin": "jiā",
+      "normalized_pinyin": "jiā",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 170,
+      "word": "家里",
+      "normalized_word": "家里",
+      "pinyin": "jiā li",
+      "normalized_pinyin": "jiā li",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 171,
+      "word": "家人",
+      "normalized_word": "家人",
+      "pinyin": "jiārén",
+      "normalized_pinyin": "jiārén",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 172,
+      "word": "间",
+      "normalized_word": "间",
+      "pinyin": "jiān",
+      "normalized_pinyin": "jiān",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 173,
+      "word": "见",
+      "normalized_word": "见",
+      "pinyin": "jiàn",
+      "normalized_pinyin": "jiàn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 174,
+      "word": "见面",
+      "normalized_word": "见面",
+      "pinyin": "jiàn∥miàn",
+      "normalized_pinyin": "jiànmiàn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 175,
+      "word": "教",
+      "normalized_word": "教",
+      "pinyin": "jiāo",
+      "normalized_pinyin": "jiāo",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 176,
+      "word": "叫（动）",
+      "normalized_word": "叫",
+      "pinyin": "jiào",
+      "normalized_pinyin": "jiào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 177,
+      "word": "教学楼",
+      "normalized_word": "教学楼",
+      "pinyin": "jiàoxuélóu",
+      "normalized_pinyin": "jiàoxuélóu",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 178,
+      "word": "姐姐｜姐",
+      "normalized_word": "姐姐|姐",
+      "pinyin": "jiějie|jiě",
+      "normalized_pinyin": "jiějie|jiě",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 179,
+      "word": "介绍",
+      "normalized_word": "介绍",
+      "pinyin": "jièshào",
+      "normalized_pinyin": "jièshào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 180,
+      "word": "今年",
+      "normalized_word": "今年",
+      "pinyin": "jīnnián",
+      "normalized_pinyin": "jīnnián",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 181,
+      "word": "今天",
+      "normalized_word": "今天",
+      "pinyin": "jīntiān",
+      "normalized_pinyin": "jīntiān",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 182,
+      "word": "进",
+      "normalized_word": "进",
+      "pinyin": "jìn",
+      "normalized_pinyin": "jìn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 183,
+      "word": "进来",
+      "normalized_word": "进来",
+      "pinyin": "jìn∥·lái",
+      "normalized_pinyin": "jìnlái",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 184,
+      "word": "进去",
+      "normalized_word": "进去",
+      "pinyin": "jìn∥·qù",
+      "normalized_pinyin": "jìnqù",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 185,
+      "word": "九",
+      "normalized_word": "九",
+      "pinyin": "jiǔ",
+      "normalized_pinyin": "jiǔ",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 186,
+      "word": "就",
+      "normalized_word": "就",
+      "pinyin": "jiù",
+      "normalized_pinyin": "jiù",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 187,
+      "word": "觉得",
+      "normalized_word": "觉得",
+      "pinyin": "juéde",
+      "normalized_pinyin": "juéde",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 188,
+      "word": "开",
+      "normalized_word": "开",
+      "pinyin": "kāi",
+      "normalized_pinyin": "kāi",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 189,
+      "word": "开车",
+      "normalized_word": "开车",
+      "pinyin": "kāi∥chē",
+      "normalized_pinyin": "kāichē",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 190,
+      "word": "开会",
+      "normalized_word": "开会",
+      "pinyin": "kāi∥huì",
+      "normalized_pinyin": "kāihuì",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 191,
+      "word": "开玩笑",
+      "normalized_word": "开玩笑",
+      "pinyin": "kāi wánxiào",
+      "normalized_pinyin": "kāi wánxiào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 192,
+      "word": "看",
+      "normalized_word": "看",
+      "pinyin": "kàn",
+      "normalized_pinyin": "kàn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 193,
+      "word": "看病",
+      "normalized_word": "看病",
+      "pinyin": "kàn∥bìng",
+      "normalized_pinyin": "kànbìng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 194,
+      "word": "看到",
+      "normalized_word": "看到",
+      "pinyin": "kàndào",
+      "normalized_pinyin": "kàndào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 195,
+      "word": "看见",
+      "normalized_word": "看见",
+      "pinyin": "kàn∥jiàn",
+      "normalized_pinyin": "kànjiàn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 196,
+      "word": "考",
+      "normalized_word": "考",
+      "pinyin": "kǎo",
+      "normalized_pinyin": "kǎo",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 197,
+      "word": "考试",
+      "normalized_word": "考试",
+      "pinyin": "kǎo∥shì",
+      "normalized_pinyin": "kǎoshì",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 198,
+      "word": "渴",
+      "normalized_word": "渴",
+      "pinyin": "kě",
+      "normalized_pinyin": "kě",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 199,
+      "word": "课",
+      "normalized_word": "课",
+      "pinyin": "kè",
+      "normalized_pinyin": "kè",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 200,
+      "word": "课本",
+      "normalized_word": "课本",
+      "pinyin": "kèběn",
+      "normalized_pinyin": "kèběn",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 201,
+      "word": "课文",
+      "normalized_word": "课文",
+      "pinyin": "kèwén",
+      "normalized_pinyin": "kèwén",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 202,
+      "word": "口",
+      "normalized_word": "口",
+      "pinyin": "kǒu",
+      "normalized_pinyin": "kǒu",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 203,
+      "word": "块",
+      "normalized_word": "块",
+      "pinyin": "kuài",
+      "normalized_pinyin": "kuài",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 204,
+      "word": "快",
+      "normalized_word": "快",
+      "pinyin": "kuài",
+      "normalized_pinyin": "kuài",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 205,
+      "word": "来",
+      "normalized_word": "来",
+      "pinyin": "lái",
+      "normalized_pinyin": "lái",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 206,
+      "word": "来到",
+      "normalized_word": "来到",
+      "pinyin": "láidào",
+      "normalized_pinyin": "láidào",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 207,
+      "word": "老（形）",
+      "normalized_word": "老",
+      "pinyin": "lǎo",
+      "normalized_pinyin": "lǎo",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 208,
+      "word": "老人",
+      "normalized_word": "老人",
+      "pinyin": "lǎorén",
+      "normalized_pinyin": "lǎorén",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 209,
+      "word": "老师",
+      "normalized_word": "老师",
+      "pinyin": "lǎoshī",
+      "normalized_pinyin": "lǎoshī",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 210,
+      "word": "了",
+      "normalized_word": "了",
+      "pinyin": "le",
+      "normalized_pinyin": "le",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 211,
+      "word": "累",
+      "normalized_word": "累",
+      "pinyin": "lèi",
+      "normalized_pinyin": "lèi",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 212,
+      "word": "冷",
+      "normalized_word": "冷",
+      "pinyin": "lěng",
+      "normalized_pinyin": "lěng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 213,
+      "word": "里",
+      "normalized_word": "里",
+      "pinyin": "lǐ",
+      "normalized_pinyin": "lǐ",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 214,
+      "word": "里边",
+      "normalized_word": "里边",
+      "pinyin": "lǐbian",
+      "normalized_pinyin": "lǐbian",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 215,
+      "word": "两（数）",
+      "normalized_word": "两",
+      "pinyin": "liǎng",
+      "normalized_pinyin": "liǎng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 216,
+      "word": "零｜〇",
+      "normalized_word": "零|〇",
+      "pinyin": "líng|líng",
+      "normalized_pinyin": "líng|líng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 217,
+      "word": "六",
+      "normalized_word": "六",
+      "pinyin": "liù",
+      "normalized_pinyin": "liù",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 218,
+      "word": "楼",
+      "normalized_word": "楼",
+      "pinyin": "lóu",
+      "normalized_pinyin": "lóu",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 219,
+      "word": "楼上",
+      "normalized_word": "楼上",
+      "pinyin": "lóu shàng",
+      "normalized_pinyin": "lóu shàng",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 220,
+      "word": "楼下",
+      "normalized_word": "楼下",
+      "pinyin": "lóu xià",
+      "normalized_pinyin": "lóu xià",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 221,
+      "word": "路",
+      "normalized_word": "路",
+      "pinyin": "lù",
+      "normalized_pinyin": "lù",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 222,
+      "word": "路口",
+      "normalized_word": "路口",
+      "pinyin": "lùkǒu",
+      "normalized_pinyin": "lùkǒu",
+      "source_pdf_page": 44,
+      "source_printed_page": 38
+    },
+    {
+      "index": 223,
+      "word": "路上",
+      "normalized_word": "路上",
+      "pinyin": "lùshang",
+      "normalized_pinyin": "lùshang",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 224,
+      "word": "妈妈｜妈",
+      "normalized_word": "妈妈|妈",
+      "pinyin": "māma|mā",
+      "normalized_pinyin": "māma|mā",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 225,
+      "word": "马路",
+      "normalized_word": "马路",
+      "pinyin": "mǎlù",
+      "normalized_pinyin": "mǎlù",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 226,
+      "word": "马上",
+      "normalized_word": "马上",
+      "pinyin": "mǎshàng",
+      "normalized_pinyin": "mǎshàng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 227,
+      "word": "吗",
+      "normalized_word": "吗",
+      "pinyin": "ma",
+      "normalized_pinyin": "ma",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 228,
+      "word": "买",
+      "normalized_word": "买",
+      "pinyin": "mǎi",
+      "normalized_pinyin": "mǎi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 229,
+      "word": "慢",
+      "normalized_word": "慢",
+      "pinyin": "màn",
+      "normalized_pinyin": "màn",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 230,
+      "word": "忙",
+      "normalized_word": "忙",
+      "pinyin": "máng",
+      "normalized_pinyin": "máng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 231,
+      "word": "毛（量）",
+      "normalized_word": "毛",
+      "pinyin": "máo",
+      "normalized_pinyin": "máo",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 232,
+      "word": "没",
+      "normalized_word": "没",
+      "pinyin": "méi",
+      "normalized_pinyin": "méi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 233,
+      "word": "没关系",
+      "normalized_word": "没关系",
+      "pinyin": "méi guānxi",
+      "normalized_pinyin": "méi guānxi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 234,
+      "word": "没什么",
+      "normalized_word": "没什么",
+      "pinyin": "méi shénme",
+      "normalized_pinyin": "méi shénme",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 235,
+      "word": "没事儿",
+      "normalized_word": "没事儿",
+      "pinyin": "méi∥shìr",
+      "normalized_pinyin": "méishìr",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 236,
+      "word": "没有",
+      "normalized_word": "没有",
+      "pinyin": "méi·yǒu",
+      "normalized_pinyin": "méiyǒu",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 237,
+      "word": "妹妹｜妹",
+      "normalized_word": "妹妹|妹",
+      "pinyin": "mèimei|mèi",
+      "normalized_pinyin": "mèimei|mèi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 238,
+      "word": "门",
+      "normalized_word": "门",
+      "pinyin": "mén",
+      "normalized_pinyin": "mén",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 239,
+      "word": "门口",
+      "normalized_word": "门口",
+      "pinyin": "ménkǒu",
+      "normalized_pinyin": "ménkǒu",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 240,
+      "word": "门票",
+      "normalized_word": "门票",
+      "pinyin": "ménpiào",
+      "normalized_pinyin": "ménpiào",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 241,
+      "word": "们（朋友们）",
+      "normalized_word": "们（朋友们）",
+      "pinyin": "men (péngyoumen)",
+      "normalized_pinyin": "men (péngyoumen)",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 242,
+      "word": "米饭",
+      "normalized_word": "米饭",
+      "pinyin": "mǐfàn",
+      "normalized_pinyin": "mǐfàn",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 243,
+      "word": "面包",
+      "normalized_word": "面包",
+      "pinyin": "miànbāo",
+      "normalized_pinyin": "miànbāo",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 244,
+      "word": "面条儿",
+      "normalized_word": "面条儿",
+      "pinyin": "miàntiáor",
+      "normalized_pinyin": "miàntiáor",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 245,
+      "word": "名字",
+      "normalized_word": "名字",
+      "pinyin": "míngzi",
+      "normalized_pinyin": "míngzi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 246,
+      "word": "明白",
+      "normalized_word": "明白",
+      "pinyin": "míngbai",
+      "normalized_pinyin": "míngbai",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 247,
+      "word": "明年",
+      "normalized_word": "明年",
+      "pinyin": "míngnián",
+      "normalized_pinyin": "míngnián",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 248,
+      "word": "明天",
+      "normalized_word": "明天",
+      "pinyin": "míngtiān",
+      "normalized_pinyin": "míngtiān",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 249,
+      "word": "拿",
+      "normalized_word": "拿",
+      "pinyin": "ná",
+      "normalized_pinyin": "ná",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 250,
+      "word": "哪",
+      "normalized_word": "哪",
+      "pinyin": "nǎ",
+      "normalized_pinyin": "nǎ",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 251,
+      "word": "哪里",
+      "normalized_word": "哪里",
+      "pinyin": "nǎ·lǐ",
+      "normalized_pinyin": "nǎlǐ",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 252,
+      "word": "哪儿",
+      "normalized_word": "哪儿",
+      "pinyin": "nǎr",
+      "normalized_pinyin": "nǎr",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 253,
+      "word": "哪些",
+      "normalized_word": "哪些",
+      "pinyin": "nǎxiē",
+      "normalized_pinyin": "nǎxiē",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 254,
+      "word": "那（代）",
+      "normalized_word": "那",
+      "pinyin": "nà",
+      "normalized_pinyin": "nà",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 255,
+      "word": "那边",
+      "normalized_word": "那边",
+      "pinyin": "nàbiān",
+      "normalized_pinyin": "nàbiān",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 256,
+      "word": "那里",
+      "normalized_word": "那里",
+      "pinyin": "nà·lǐ",
+      "normalized_pinyin": "nàlǐ",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 257,
+      "word": "那儿",
+      "normalized_word": "那儿",
+      "pinyin": "nàr",
+      "normalized_pinyin": "nàr",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 258,
+      "word": "那些",
+      "normalized_word": "那些",
+      "pinyin": "nàxiē",
+      "normalized_pinyin": "nàxiē",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 259,
+      "word": "奶",
+      "normalized_word": "奶",
+      "pinyin": "nǎi",
+      "normalized_pinyin": "nǎi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 260,
+      "word": "奶奶",
+      "normalized_word": "奶奶",
+      "pinyin": "nǎinai",
+      "normalized_pinyin": "nǎinai",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 261,
+      "word": "男",
+      "normalized_word": "男",
+      "pinyin": "nán",
+      "normalized_pinyin": "nán",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 262,
+      "word": "男孩儿",
+      "normalized_word": "男孩儿",
+      "pinyin": "nánháir",
+      "normalized_pinyin": "nánháir",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 263,
+      "word": "男朋友",
+      "normalized_word": "男朋友",
+      "pinyin": "nánpéngyou",
+      "normalized_pinyin": "nánpéngyou",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 264,
+      "word": "男人",
+      "normalized_word": "男人",
+      "pinyin": "nánrén",
+      "normalized_pinyin": "nánrén",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 265,
+      "word": "男生",
+      "normalized_word": "男生",
+      "pinyin": "nánshēng",
+      "normalized_pinyin": "nánshēng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 266,
+      "word": "南",
+      "normalized_word": "南",
+      "pinyin": "nán",
+      "normalized_pinyin": "nán",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 267,
+      "word": "南边",
+      "normalized_word": "南边",
+      "pinyin": "nánbian",
+      "normalized_pinyin": "nánbian",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 268,
+      "word": "难",
+      "normalized_word": "难",
+      "pinyin": "nán",
+      "normalized_pinyin": "nán",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 269,
+      "word": "呢",
+      "normalized_word": "呢",
+      "pinyin": "ne",
+      "normalized_pinyin": "ne",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 270,
+      "word": "能",
+      "normalized_word": "能",
+      "pinyin": "néng",
+      "normalized_pinyin": "néng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 271,
+      "word": "你",
+      "normalized_word": "你",
+      "pinyin": "nǐ",
+      "normalized_pinyin": "nǐ",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 272,
+      "word": "你们",
+      "normalized_word": "你们",
+      "pinyin": "nǐmen",
+      "normalized_pinyin": "nǐmen",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 273,
+      "word": "年",
+      "normalized_word": "年",
+      "pinyin": "nián",
+      "normalized_pinyin": "nián",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 274,
+      "word": "您",
+      "normalized_word": "您",
+      "pinyin": "nín",
+      "normalized_pinyin": "nín",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 275,
+      "word": "牛奶",
+      "normalized_word": "牛奶",
+      "pinyin": "niúnǎi",
+      "normalized_pinyin": "niúnǎi",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 276,
+      "word": "女",
+      "normalized_word": "女",
+      "pinyin": "nǚ",
+      "normalized_pinyin": "nǚ",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 277,
+      "word": "女儿",
+      "normalized_word": "女儿",
+      "pinyin": "nǚ'ér",
+      "normalized_pinyin": "nǚ'ér",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 278,
+      "word": "女孩儿",
+      "normalized_word": "女孩儿",
+      "pinyin": "nǚháir",
+      "normalized_pinyin": "nǚháir",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 279,
+      "word": "女朋友",
+      "normalized_word": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "normalized_pinyin": "nǚpéngyou",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 280,
+      "word": "女人",
+      "normalized_word": "女人",
+      "pinyin": "nǚrén",
+      "normalized_pinyin": "nǚrén",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 281,
+      "word": "女生",
+      "normalized_word": "女生",
+      "pinyin": "nǚshēng",
+      "normalized_pinyin": "nǚshēng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 282,
+      "word": "旁边",
+      "normalized_word": "旁边",
+      "pinyin": "pángbiān",
+      "normalized_pinyin": "pángbiān",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 283,
+      "word": "跑",
+      "normalized_word": "跑",
+      "pinyin": "pǎo",
+      "normalized_pinyin": "pǎo",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 284,
+      "word": "朋友",
+      "normalized_word": "朋友",
+      "pinyin": "péngyou",
+      "normalized_pinyin": "péngyou",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 285,
+      "word": "票",
+      "normalized_word": "票",
+      "pinyin": "piào",
+      "normalized_pinyin": "piào",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 286,
+      "word": "七",
+      "normalized_word": "七",
+      "pinyin": "qī",
+      "normalized_pinyin": "qī",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 287,
+      "word": "起",
+      "normalized_word": "起",
+      "pinyin": "qǐ",
+      "normalized_pinyin": "qǐ",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 288,
+      "word": "起床",
+      "normalized_word": "起床",
+      "pinyin": "qǐ∥chuáng",
+      "normalized_pinyin": "qǐchuáng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 289,
+      "word": "起来",
+      "normalized_word": "起来",
+      "pinyin": "qǐ∥·lái",
+      "normalized_pinyin": "qǐlái",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 290,
+      "word": "汽车",
+      "normalized_word": "汽车",
+      "pinyin": "qìchē",
+      "normalized_pinyin": "qìchē",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 291,
+      "word": "前",
+      "normalized_word": "前",
+      "pinyin": "qián",
+      "normalized_pinyin": "qián",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 292,
+      "word": "前边",
+      "normalized_word": "前边",
+      "pinyin": "qiánbian",
+      "normalized_pinyin": "qiánbian",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 293,
+      "word": "前天",
+      "normalized_word": "前天",
+      "pinyin": "qiántiān",
+      "normalized_pinyin": "qiántiān",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 294,
+      "word": "钱",
+      "normalized_word": "钱",
+      "pinyin": "qián",
+      "normalized_pinyin": "qián",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 295,
+      "word": "钱包",
+      "normalized_word": "钱包",
+      "pinyin": "qiánbāo",
+      "normalized_pinyin": "qiánbāo",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 296,
+      "word": "请",
+      "normalized_word": "请",
+      "pinyin": "qǐng",
+      "normalized_pinyin": "qǐng",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 297,
+      "word": "请假",
+      "normalized_word": "请假",
+      "pinyin": "qǐng∥jià",
+      "normalized_pinyin": "qǐngjià",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 298,
+      "word": "请进",
+      "normalized_word": "请进",
+      "pinyin": "qǐng jìn",
+      "normalized_pinyin": "qǐng jìn",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 299,
+      "word": "请问",
+      "normalized_word": "请问",
+      "pinyin": "qǐngwèn",
+      "normalized_pinyin": "qǐngwèn",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 300,
+      "word": "请坐",
+      "normalized_word": "请坐",
+      "pinyin": "qǐng zuò",
+      "normalized_pinyin": "qǐng zuò",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 301,
+      "word": "球",
+      "normalized_word": "球",
+      "pinyin": "qiú",
+      "normalized_pinyin": "qiú",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 302,
+      "word": "去",
+      "normalized_word": "去",
+      "pinyin": "qù",
+      "normalized_pinyin": "qù",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 303,
+      "word": "去年",
+      "normalized_word": "去年",
+      "pinyin": "qùnián",
+      "normalized_pinyin": "qùnián",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 304,
+      "word": "热",
+      "normalized_word": "热",
+      "pinyin": "rè",
+      "normalized_pinyin": "rè",
+      "source_pdf_page": 45,
+      "source_printed_page": 39
+    },
+    {
+      "index": 305,
+      "word": "人",
+      "normalized_word": "人",
+      "pinyin": "rén",
+      "normalized_pinyin": "rén",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 306,
+      "word": "认识",
+      "normalized_word": "认识",
+      "pinyin": "rènshi",
+      "normalized_pinyin": "rènshi",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 307,
+      "word": "认真",
+      "normalized_word": "认真",
+      "pinyin": "rènzhēn",
+      "normalized_pinyin": "rènzhēn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 308,
+      "word": "日",
+      "normalized_word": "日",
+      "pinyin": "rì",
+      "normalized_pinyin": "rì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 309,
+      "word": "日期",
+      "normalized_word": "日期",
+      "pinyin": "rìqī",
+      "normalized_pinyin": "rìqī",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 310,
+      "word": "肉",
+      "normalized_word": "肉",
+      "pinyin": "ròu",
+      "normalized_pinyin": "ròu",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 311,
+      "word": "三",
+      "normalized_word": "三",
+      "pinyin": "sān",
+      "normalized_pinyin": "sān",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 312,
+      "word": "山",
+      "normalized_word": "山",
+      "pinyin": "shān",
+      "normalized_pinyin": "shān",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 313,
+      "word": "商场",
+      "normalized_word": "商场",
+      "pinyin": "shāngchǎng",
+      "normalized_pinyin": "shāngchǎng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 314,
+      "word": "商店",
+      "normalized_word": "商店",
+      "pinyin": "shāngdiàn",
+      "normalized_pinyin": "shāngdiàn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 315,
+      "word": "上",
+      "normalized_word": "上",
+      "pinyin": "shàng",
+      "normalized_pinyin": "shàng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 316,
+      "word": "上班",
+      "normalized_word": "上班",
+      "pinyin": "shàng∥bān",
+      "normalized_pinyin": "shàngbān",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 317,
+      "word": "上边",
+      "normalized_word": "上边",
+      "pinyin": "shàngbian",
+      "normalized_pinyin": "shàngbian",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 318,
+      "word": "上车",
+      "normalized_word": "上车",
+      "pinyin": "shàng chē",
+      "normalized_pinyin": "shàng chē",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 319,
+      "word": "上次",
+      "normalized_word": "上次",
+      "pinyin": "shàng cì",
+      "normalized_pinyin": "shàng cì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 320,
+      "word": "上课",
+      "normalized_word": "上课",
+      "pinyin": "shàng∥kè",
+      "normalized_pinyin": "shàngkè",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 321,
+      "word": "上网",
+      "normalized_word": "上网",
+      "pinyin": "shàng∥wǎng",
+      "normalized_pinyin": "shàngwǎng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 322,
+      "word": "上午",
+      "normalized_word": "上午",
+      "pinyin": "shàngwǔ",
+      "normalized_pinyin": "shàngwǔ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 323,
+      "word": "上学",
+      "normalized_word": "上学",
+      "pinyin": "shàng∥xué",
+      "normalized_pinyin": "shàngxué",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 324,
+      "word": "少",
+      "normalized_word": "少",
+      "pinyin": "shǎo",
+      "normalized_pinyin": "shǎo",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 325,
+      "word": "谁",
+      "normalized_word": "谁",
+      "pinyin": "shéi/shuí",
+      "normalized_pinyin": "shéi/shuí",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 326,
+      "word": "身上",
+      "normalized_word": "身上",
+      "pinyin": "shēnshang",
+      "normalized_pinyin": "shēnshang",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 327,
+      "word": "身体",
+      "normalized_word": "身体",
+      "pinyin": "shēntǐ",
+      "normalized_pinyin": "shēntǐ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 328,
+      "word": "什么",
+      "normalized_word": "什么",
+      "pinyin": "shénme",
+      "normalized_pinyin": "shénme",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 329,
+      "word": "生病",
+      "normalized_word": "生病",
+      "pinyin": "shēng∥bìng",
+      "normalized_pinyin": "shēngbìng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 330,
+      "word": "生气",
+      "normalized_word": "生气",
+      "pinyin": "shēng∥qì",
+      "normalized_pinyin": "shēngqì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 331,
+      "word": "生日",
+      "normalized_word": "生日",
+      "pinyin": "shēngrì",
+      "normalized_pinyin": "shēngrì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 332,
+      "word": "十",
+      "normalized_word": "十",
+      "pinyin": "shí",
+      "normalized_pinyin": "shí",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 333,
+      "word": "时候",
+      "normalized_word": "时候",
+      "pinyin": "shíhou",
+      "normalized_pinyin": "shíhou",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 334,
+      "word": "时间",
+      "normalized_word": "时间",
+      "pinyin": "shíjiān",
+      "normalized_pinyin": "shíjiān",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 335,
+      "word": "事",
+      "normalized_word": "事",
+      "pinyin": "shì",
+      "normalized_pinyin": "shì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 336,
+      "word": "试",
+      "normalized_word": "试",
+      "pinyin": "shì",
+      "normalized_pinyin": "shì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 337,
+      "word": "是",
+      "normalized_word": "是",
+      "pinyin": "shì",
+      "normalized_pinyin": "shì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 338,
+      "word": "是不是",
+      "normalized_word": "是不是",
+      "pinyin": "shì bu shì",
+      "normalized_pinyin": "shì bu shì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 339,
+      "word": "手",
+      "normalized_word": "手",
+      "pinyin": "shǒu",
+      "normalized_pinyin": "shǒu",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 340,
+      "word": "手机",
+      "normalized_word": "手机",
+      "pinyin": "shǒujī",
+      "normalized_pinyin": "shǒujī",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 341,
+      "word": "书",
+      "normalized_word": "书",
+      "pinyin": "shū",
+      "normalized_pinyin": "shū",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 342,
+      "word": "书包",
+      "normalized_word": "书包",
+      "pinyin": "shūbāo",
+      "normalized_pinyin": "shūbāo",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 343,
+      "word": "书店",
+      "normalized_word": "书店",
+      "pinyin": "shūdiàn",
+      "normalized_pinyin": "shūdiàn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 344,
+      "word": "树",
+      "normalized_word": "树",
+      "pinyin": "shù",
+      "normalized_pinyin": "shù",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 345,
+      "word": "水",
+      "normalized_word": "水",
+      "pinyin": "shuǐ",
+      "normalized_pinyin": "shuǐ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 346,
+      "word": "水果",
+      "normalized_word": "水果",
+      "pinyin": "shuǐguǒ",
+      "normalized_pinyin": "shuǐguǒ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 347,
+      "word": "睡",
+      "normalized_word": "睡",
+      "pinyin": "shuì",
+      "normalized_pinyin": "shuì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 348,
+      "word": "睡觉",
+      "normalized_word": "睡觉",
+      "pinyin": "shuì∥jiào",
+      "normalized_pinyin": "shuìjiào",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 349,
+      "word": "说",
+      "normalized_word": "说",
+      "pinyin": "shuō",
+      "normalized_pinyin": "shuō",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 350,
+      "word": "说话",
+      "normalized_word": "说话",
+      "pinyin": "shuō∥huà",
+      "normalized_pinyin": "shuōhuà",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 351,
+      "word": "四",
+      "normalized_word": "四",
+      "pinyin": "sì",
+      "normalized_pinyin": "sì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 352,
+      "word": "送",
+      "normalized_word": "送",
+      "pinyin": "sòng",
+      "normalized_pinyin": "sòng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 353,
+      "word": "岁",
+      "normalized_word": "岁",
+      "pinyin": "suì",
+      "normalized_pinyin": "suì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 354,
+      "word": "他",
+      "normalized_word": "他",
+      "pinyin": "tā",
+      "normalized_pinyin": "tā",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 355,
+      "word": "他们",
+      "normalized_word": "他们",
+      "pinyin": "tāmen",
+      "normalized_pinyin": "tāmen",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 356,
+      "word": "她",
+      "normalized_word": "她",
+      "pinyin": "tā",
+      "normalized_pinyin": "tā",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 357,
+      "word": "她们",
+      "normalized_word": "她们",
+      "pinyin": "tāmen",
+      "normalized_pinyin": "tāmen",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 358,
+      "word": "太",
+      "normalized_word": "太",
+      "pinyin": "tài",
+      "normalized_pinyin": "tài",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 359,
+      "word": "天",
+      "normalized_word": "天",
+      "pinyin": "tiān",
+      "normalized_pinyin": "tiān",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 360,
+      "word": "天气",
+      "normalized_word": "天气",
+      "pinyin": "tiānqì",
+      "normalized_pinyin": "tiānqì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 361,
+      "word": "听",
+      "normalized_word": "听",
+      "pinyin": "tīng",
+      "normalized_pinyin": "tīng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 362,
+      "word": "听到",
+      "normalized_word": "听到",
+      "pinyin": "tīngdào",
+      "normalized_pinyin": "tīngdào",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 363,
+      "word": "听见",
+      "normalized_word": "听见",
+      "pinyin": "tīng∥jiàn",
+      "normalized_pinyin": "tīngjiàn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 364,
+      "word": "听写",
+      "normalized_word": "听写",
+      "pinyin": "tīngxiě",
+      "normalized_pinyin": "tīngxiě",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 365,
+      "word": "同学",
+      "normalized_word": "同学",
+      "pinyin": "tóngxué",
+      "normalized_pinyin": "tóngxué",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 366,
+      "word": "图书馆",
+      "normalized_word": "图书馆",
+      "pinyin": "túshūguǎn",
+      "normalized_pinyin": "túshūguǎn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 367,
+      "word": "外",
+      "normalized_word": "外",
+      "pinyin": "wài",
+      "normalized_pinyin": "wài",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 368,
+      "word": "外边",
+      "normalized_word": "外边",
+      "pinyin": "wàibian",
+      "normalized_pinyin": "wàibian",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 369,
+      "word": "外国",
+      "normalized_word": "外国",
+      "pinyin": "wàiguó",
+      "normalized_pinyin": "wàiguó",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 370,
+      "word": "外语",
+      "normalized_word": "外语",
+      "pinyin": "wàiyǔ",
+      "normalized_pinyin": "wàiyǔ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 371,
+      "word": "玩儿",
+      "normalized_word": "玩儿",
+      "pinyin": "wánr",
+      "normalized_pinyin": "wánr",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 372,
+      "word": "晚",
+      "normalized_word": "晚",
+      "pinyin": "wǎn",
+      "normalized_pinyin": "wǎn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 373,
+      "word": "晚饭",
+      "normalized_word": "晚饭",
+      "pinyin": "wǎnfàn",
+      "normalized_pinyin": "wǎnfàn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 374,
+      "word": "晚上",
+      "normalized_word": "晚上",
+      "pinyin": "wǎnshang",
+      "normalized_pinyin": "wǎnshang",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 375,
+      "word": "网上",
+      "normalized_word": "网上",
+      "pinyin": "wǎng shang",
+      "normalized_pinyin": "wǎng shang",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 376,
+      "word": "网友",
+      "normalized_word": "网友",
+      "pinyin": "wǎngyǒu",
+      "normalized_pinyin": "wǎngyǒu",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 377,
+      "word": "忘",
+      "normalized_word": "忘",
+      "pinyin": "wàng",
+      "normalized_pinyin": "wàng",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 378,
+      "word": "忘记",
+      "normalized_word": "忘记",
+      "pinyin": "wàngjì",
+      "normalized_pinyin": "wàngjì",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 379,
+      "word": "问",
+      "normalized_word": "问",
+      "pinyin": "wèn",
+      "normalized_pinyin": "wèn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 380,
+      "word": "我",
+      "normalized_word": "我",
+      "pinyin": "wǒ",
+      "normalized_pinyin": "wǒ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 381,
+      "word": "我们",
+      "normalized_word": "我们",
+      "pinyin": "wǒmen",
+      "normalized_pinyin": "wǒmen",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 382,
+      "word": "五",
+      "normalized_word": "五",
+      "pinyin": "wǔ",
+      "normalized_pinyin": "wǔ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 383,
+      "word": "午饭",
+      "normalized_word": "午饭",
+      "pinyin": "wǔfàn",
+      "normalized_pinyin": "wǔfàn",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 384,
+      "word": "西",
+      "normalized_word": "西",
+      "pinyin": "xī",
+      "normalized_pinyin": "xī",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 385,
+      "word": "西边",
+      "normalized_word": "西边",
+      "pinyin": "xībian",
+      "normalized_pinyin": "xībian",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 386,
+      "word": "洗",
+      "normalized_word": "洗",
+      "pinyin": "xǐ",
+      "normalized_pinyin": "xǐ",
+      "source_pdf_page": 46,
+      "source_printed_page": 40
+    },
+    {
+      "index": 387,
+      "word": "洗手间",
+      "normalized_word": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "normalized_pinyin": "xǐshǒujiān",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 388,
+      "word": "喜欢",
+      "normalized_word": "喜欢",
+      "pinyin": "xǐhuan",
+      "normalized_pinyin": "xǐhuan",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 389,
+      "word": "下（名、动）",
+      "normalized_word": "下",
+      "pinyin": "xià",
+      "normalized_pinyin": "xià",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 390,
+      "word": "下班",
+      "normalized_word": "下班",
+      "pinyin": "xià∥bān",
+      "normalized_pinyin": "xiàbān",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 391,
+      "word": "下边",
+      "normalized_word": "下边",
+      "pinyin": "xiàbian",
+      "normalized_pinyin": "xiàbian",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 392,
+      "word": "下车",
+      "normalized_word": "下车",
+      "pinyin": "xià chē",
+      "normalized_pinyin": "xià chē",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 393,
+      "word": "下次",
+      "normalized_word": "下次",
+      "pinyin": "xià cì",
+      "normalized_pinyin": "xià cì",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 394,
+      "word": "下课",
+      "normalized_word": "下课",
+      "pinyin": "xià∥kè",
+      "normalized_pinyin": "xiàkè",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 395,
+      "word": "下午",
+      "normalized_word": "下午",
+      "pinyin": "xiàwǔ",
+      "normalized_pinyin": "xiàwǔ",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 396,
+      "word": "下雨",
+      "normalized_word": "下雨",
+      "pinyin": "xià yǔ",
+      "normalized_pinyin": "xià yǔ",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 397,
+      "word": "先",
+      "normalized_word": "先",
+      "pinyin": "xiān",
+      "normalized_pinyin": "xiān",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 398,
+      "word": "先生",
+      "normalized_word": "先生",
+      "pinyin": "xiānsheng",
+      "normalized_pinyin": "xiānsheng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 399,
+      "word": "现在",
+      "normalized_word": "现在",
+      "pinyin": "xiànzài",
+      "normalized_pinyin": "xiànzài",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 400,
+      "word": "想",
+      "normalized_word": "想",
+      "pinyin": "xiǎng",
+      "normalized_pinyin": "xiǎng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 401,
+      "word": "小",
+      "normalized_word": "小",
+      "pinyin": "xiǎo",
+      "normalized_pinyin": "xiǎo",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 402,
+      "word": "小孩儿",
+      "normalized_word": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "normalized_pinyin": "xiǎoháir",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 403,
+      "word": "小姐",
+      "normalized_word": "小姐",
+      "pinyin": "xiǎojiě",
+      "normalized_pinyin": "xiǎojiě",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 404,
+      "word": "小朋友",
+      "normalized_word": "小朋友",
+      "pinyin": "xiǎopéngyǒu",
+      "normalized_pinyin": "xiǎopéngyǒu",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 405,
+      "word": "小时",
+      "normalized_word": "小时",
+      "pinyin": "xiǎoshí",
+      "normalized_pinyin": "xiǎoshí",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 406,
+      "word": "小学",
+      "normalized_word": "小学",
+      "pinyin": "xiǎoxué",
+      "normalized_pinyin": "xiǎoxué",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 407,
+      "word": "小学生",
+      "normalized_word": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "normalized_pinyin": "xiǎoxuéshēng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 408,
+      "word": "笑",
+      "normalized_word": "笑",
+      "pinyin": "xiào",
+      "normalized_pinyin": "xiào",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 409,
+      "word": "写",
+      "normalized_word": "写",
+      "pinyin": "xiě",
+      "normalized_pinyin": "xiě",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 410,
+      "word": "谢谢",
+      "normalized_word": "谢谢",
+      "pinyin": "xièxie",
+      "normalized_pinyin": "xièxie",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 411,
+      "word": "新",
+      "normalized_word": "新",
+      "pinyin": "xīn",
+      "normalized_pinyin": "xīn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 412,
+      "word": "新年",
+      "normalized_word": "新年",
+      "pinyin": "xīnnián",
+      "normalized_pinyin": "xīnnián",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 413,
+      "word": "星期",
+      "normalized_word": "星期",
+      "pinyin": "xīngqī",
+      "normalized_pinyin": "xīngqī",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 414,
+      "word": "星期日",
+      "normalized_word": "星期日",
+      "pinyin": "xīngqīrì",
+      "normalized_pinyin": "xīngqīrì",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 415,
+      "word": "星期天",
+      "normalized_word": "星期天",
+      "pinyin": "xīngqītiān",
+      "normalized_pinyin": "xīngqītiān",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 416,
+      "word": "行",
+      "normalized_word": "行",
+      "pinyin": "xíng",
+      "normalized_pinyin": "xíng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 417,
+      "word": "休息",
+      "normalized_word": "休息",
+      "pinyin": "xiūxi",
+      "normalized_pinyin": "xiūxi",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 418,
+      "word": "学",
+      "normalized_word": "学",
+      "pinyin": "xué",
+      "normalized_pinyin": "xué",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 419,
+      "word": "学生",
+      "normalized_word": "学生",
+      "pinyin": "xué·shēng",
+      "normalized_pinyin": "xuéshēng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 420,
+      "word": "学习",
+      "normalized_word": "学习",
+      "pinyin": "xuéxí",
+      "normalized_pinyin": "xuéxí",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 421,
+      "word": "学校",
+      "normalized_word": "学校",
+      "pinyin": "xuéxiào",
+      "normalized_pinyin": "xuéxiào",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 422,
+      "word": "学院",
+      "normalized_word": "学院",
+      "pinyin": "xuéyuàn",
+      "normalized_pinyin": "xuéyuàn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 423,
+      "word": "要（动）",
+      "normalized_word": "要",
+      "pinyin": "yào",
+      "normalized_pinyin": "yào",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 424,
+      "word": "爷爷",
+      "normalized_word": "爷爷",
+      "pinyin": "yéye",
+      "normalized_pinyin": "yéye",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 425,
+      "word": "也",
+      "normalized_word": "也",
+      "pinyin": "yě",
+      "normalized_pinyin": "yě",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 426,
+      "word": "页",
+      "normalized_word": "页",
+      "pinyin": "yè",
+      "normalized_pinyin": "yè",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 427,
+      "word": "一",
+      "normalized_word": "一",
+      "pinyin": "yī",
+      "normalized_pinyin": "yī",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 428,
+      "word": "衣服",
+      "normalized_word": "衣服",
+      "pinyin": "yīfu",
+      "normalized_pinyin": "yīfu",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 429,
+      "word": "医生",
+      "normalized_word": "医生",
+      "pinyin": "yīshēng",
+      "normalized_pinyin": "yīshēng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 430,
+      "word": "医院",
+      "normalized_word": "医院",
+      "pinyin": "yīyuàn",
+      "normalized_pinyin": "yīyuàn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 431,
+      "word": "一半",
+      "normalized_word": "一半",
+      "pinyin": "yíbàn",
+      "normalized_pinyin": "yībàn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 432,
+      "word": "一会儿",
+      "normalized_word": "一会儿",
+      "pinyin": "yíhuìr",
+      "normalized_pinyin": "yīhuìr",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 433,
+      "word": "一块儿",
+      "normalized_word": "一块儿",
+      "pinyin": "yíkuàir",
+      "normalized_pinyin": "yīkuàir",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 434,
+      "word": "一下儿",
+      "normalized_word": "一下儿",
+      "pinyin": "yíxiàr",
+      "normalized_pinyin": "yīxiàr",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 435,
+      "word": "一样",
+      "normalized_word": "一样",
+      "pinyin": "yíyàng",
+      "normalized_pinyin": "yīyàng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 436,
+      "word": "一边",
+      "normalized_word": "一边",
+      "pinyin": "yìbiān",
+      "normalized_pinyin": "yībiān",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 437,
+      "word": "一点儿",
+      "normalized_word": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "normalized_pinyin": "yīdiǎnr",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 438,
+      "word": "一起",
+      "normalized_word": "一起",
+      "pinyin": "yìqǐ",
+      "normalized_pinyin": "yīqǐ",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 439,
+      "word": "一些",
+      "normalized_word": "一些",
+      "pinyin": "yìxiē",
+      "normalized_pinyin": "yīxiē",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 440,
+      "word": "用",
+      "normalized_word": "用",
+      "pinyin": "yòng",
+      "normalized_pinyin": "yòng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 441,
+      "word": "有",
+      "normalized_word": "有",
+      "pinyin": "yǒu",
+      "normalized_pinyin": "yǒu",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 442,
+      "word": "有的",
+      "normalized_word": "有的",
+      "pinyin": "yǒude",
+      "normalized_pinyin": "yǒude",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 443,
+      "word": "有名",
+      "normalized_word": "有名",
+      "pinyin": "yǒu∥míng",
+      "normalized_pinyin": "yǒumíng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 444,
+      "word": "有时候｜有时",
+      "normalized_word": "有时候|有时",
+      "pinyin": "yǒushíhou|yǒushí",
+      "normalized_pinyin": "yǒushíhou|yǒushí",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 445,
+      "word": "有（一）些",
+      "normalized_word": "有（一）些",
+      "pinyin": "yǒu(yì)xiē",
+      "normalized_pinyin": "yǒu(yī)xiē",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 446,
+      "word": "有用",
+      "normalized_word": "有用",
+      "pinyin": "yǒuyòng",
+      "normalized_pinyin": "yǒuyòng",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 447,
+      "word": "右",
+      "normalized_word": "右",
+      "pinyin": "yòu",
+      "normalized_pinyin": "yòu",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 448,
+      "word": "右边",
+      "normalized_word": "右边",
+      "pinyin": "yòubian",
+      "normalized_pinyin": "yòubian",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 449,
+      "word": "雨",
+      "normalized_word": "雨",
+      "pinyin": "yǔ",
+      "normalized_pinyin": "yǔ",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 450,
+      "word": "元",
+      "normalized_word": "元",
+      "pinyin": "yuán",
+      "normalized_pinyin": "yuán",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 451,
+      "word": "远",
+      "normalized_word": "远",
+      "pinyin": "yuǎn",
+      "normalized_pinyin": "yuǎn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 452,
+      "word": "月",
+      "normalized_word": "月",
+      "pinyin": "yuè",
+      "normalized_pinyin": "yuè",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 453,
+      "word": "再",
+      "normalized_word": "再",
+      "pinyin": "zài",
+      "normalized_pinyin": "zài",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 454,
+      "word": "再见",
+      "normalized_word": "再见",
+      "pinyin": "zàijiàn",
+      "normalized_pinyin": "zàijiàn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 455,
+      "word": "在",
+      "normalized_word": "在",
+      "pinyin": "zài",
+      "normalized_pinyin": "zài",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 456,
+      "word": "在家",
+      "normalized_word": "在家",
+      "pinyin": "zàijiā",
+      "normalized_pinyin": "zàijiā",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 457,
+      "word": "早",
+      "normalized_word": "早",
+      "pinyin": "zǎo",
+      "normalized_pinyin": "zǎo",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 458,
+      "word": "早饭",
+      "normalized_word": "早饭",
+      "pinyin": "zǎofàn",
+      "normalized_pinyin": "zǎofàn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 459,
+      "word": "早上",
+      "normalized_word": "早上",
+      "pinyin": "zǎoshang",
+      "normalized_pinyin": "zǎoshang",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 460,
+      "word": "怎么",
+      "normalized_word": "怎么",
+      "pinyin": "zěnme",
+      "normalized_pinyin": "zěnme",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 461,
+      "word": "站（名）",
+      "normalized_word": "站",
+      "pinyin": "zhàn",
+      "normalized_pinyin": "zhàn",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 462,
+      "word": "找",
+      "normalized_word": "找",
+      "pinyin": "zhǎo",
+      "normalized_pinyin": "zhǎo",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 463,
+      "word": "找到",
+      "normalized_word": "找到",
+      "pinyin": "zhǎodào",
+      "normalized_pinyin": "zhǎodào",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 464,
+      "word": "这",
+      "normalized_word": "这",
+      "pinyin": "zhè",
+      "normalized_pinyin": "zhè",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 465,
+      "word": "这边",
+      "normalized_word": "这边",
+      "pinyin": "zhèbiān",
+      "normalized_pinyin": "zhèbiān",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 466,
+      "word": "这里",
+      "normalized_word": "这里",
+      "pinyin": "zhè·lǐ",
+      "normalized_pinyin": "zhèlǐ",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 467,
+      "word": "这儿",
+      "normalized_word": "这儿",
+      "pinyin": "zhèr",
+      "normalized_pinyin": "zhèr",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 468,
+      "word": "这些",
+      "normalized_word": "这些",
+      "pinyin": "zhèxiē",
+      "normalized_pinyin": "zhèxiē",
+      "source_pdf_page": 47,
+      "source_printed_page": 41
+    },
+    {
+      "index": 469,
+      "word": "着",
+      "normalized_word": "着",
+      "pinyin": "zhe",
+      "normalized_pinyin": "zhe",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 470,
+      "word": "真",
+      "normalized_word": "真",
+      "pinyin": "zhēn",
+      "normalized_pinyin": "zhēn",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 471,
+      "word": "真的",
+      "normalized_word": "真的",
+      "pinyin": "zhēn de",
+      "normalized_pinyin": "zhēn de",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 472,
+      "word": "正（副）",
+      "normalized_word": "正",
+      "pinyin": "zhèng",
+      "normalized_pinyin": "zhèng",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 473,
+      "word": "正在",
+      "normalized_word": "正在",
+      "pinyin": "zhèngzài",
+      "normalized_pinyin": "zhèngzài",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 474,
+      "word": "知道",
+      "normalized_word": "知道",
+      "pinyin": "zhī·dào",
+      "normalized_pinyin": "zhīdào",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 475,
+      "word": "知识",
+      "normalized_word": "知识",
+      "pinyin": "zhīshi",
+      "normalized_pinyin": "zhīshi",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 476,
+      "word": "中",
+      "normalized_word": "中",
+      "pinyin": "zhōng",
+      "normalized_pinyin": "zhōng",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 477,
+      "word": "中国",
+      "normalized_word": "中国",
+      "pinyin": "Zhōngguó",
+      "normalized_pinyin": "Zhōngguó",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 478,
+      "word": "中间",
+      "normalized_word": "中间",
+      "pinyin": "zhōngjiān",
+      "normalized_pinyin": "zhōngjiān",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 479,
+      "word": "中文",
+      "normalized_word": "中文",
+      "pinyin": "Zhōngwén",
+      "normalized_pinyin": "Zhōngwén",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 480,
+      "word": "中午",
+      "normalized_word": "中午",
+      "pinyin": "zhōngwǔ",
+      "normalized_pinyin": "zhōngwǔ",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 481,
+      "word": "中学",
+      "normalized_word": "中学",
+      "pinyin": "zhōngxué",
+      "normalized_pinyin": "zhōngxué",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 482,
+      "word": "中学生",
+      "normalized_word": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "normalized_pinyin": "zhōngxuéshēng",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 483,
+      "word": "重",
+      "normalized_word": "重",
+      "pinyin": "zhòng",
+      "normalized_pinyin": "zhòng",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 484,
+      "word": "重要",
+      "normalized_word": "重要",
+      "pinyin": "zhòngyào",
+      "normalized_pinyin": "zhòngyào",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 485,
+      "word": "住",
+      "normalized_word": "住",
+      "pinyin": "zhù",
+      "normalized_pinyin": "zhù",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 486,
+      "word": "准备",
+      "normalized_word": "准备",
+      "pinyin": "zhǔnbèi",
+      "normalized_pinyin": "zhǔnbèi",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 487,
+      "word": "桌子",
+      "normalized_word": "桌子",
+      "pinyin": "zhuōzi",
+      "normalized_pinyin": "zhuōzi",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 488,
+      "word": "字",
+      "normalized_word": "字",
+      "pinyin": "zì",
+      "normalized_pinyin": "zì",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 489,
+      "word": "子（桌子）",
+      "normalized_word": "子（桌子）",
+      "pinyin": "zi (zhuōzi)",
+      "normalized_pinyin": "zi (zhuōzi)",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 490,
+      "word": "走",
+      "normalized_word": "走",
+      "pinyin": "zǒu",
+      "normalized_pinyin": "zǒu",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 491,
+      "word": "走路",
+      "normalized_word": "走路",
+      "pinyin": "zǒu∥lù",
+      "normalized_pinyin": "zǒulù",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 492,
+      "word": "最",
+      "normalized_word": "最",
+      "pinyin": "zuì",
+      "normalized_pinyin": "zuì",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 493,
+      "word": "最好",
+      "normalized_word": "最好",
+      "pinyin": "zuìhǎo",
+      "normalized_pinyin": "zuìhǎo",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 494,
+      "word": "最后",
+      "normalized_word": "最后",
+      "pinyin": "zuìhòu",
+      "normalized_pinyin": "zuìhòu",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 495,
+      "word": "昨天",
+      "normalized_word": "昨天",
+      "pinyin": "zuótiān",
+      "normalized_pinyin": "zuótiān",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 496,
+      "word": "左",
+      "normalized_word": "左",
+      "pinyin": "zuǒ",
+      "normalized_pinyin": "zuǒ",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 497,
+      "word": "左边",
+      "normalized_word": "左边",
+      "pinyin": "zuǒbian",
+      "normalized_pinyin": "zuǒbian",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 498,
+      "word": "坐",
+      "normalized_word": "坐",
+      "pinyin": "zuò",
+      "normalized_pinyin": "zuò",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 499,
+      "word": "坐下",
+      "normalized_word": "坐下",
+      "pinyin": "zuò xia",
+      "normalized_pinyin": "zuò xia",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    },
+    {
+      "index": 500,
+      "word": "做",
+      "normalized_word": "做",
+      "pinyin": "zuò",
+      "normalized_pinyin": "zuò",
+      "source_pdf_page": 48,
+      "source_printed_page": 42
+    }
+  ],
+  "verification": {
+    "status": "page_ranges_visually_verified_and_content_crosschecked",
+    "index_sequence_complete": true,
+    "entry_count_matches_standard": true,
+    "page_range_vision_ocr": [
+      {
+        "pdf_page": 42,
+        "printed_page": 36,
+        "start_index": 1,
+        "end_index": 58,
+        "recognized_index_count": 57,
+        "expected_index_count": 58,
+        "coverage": 0.9828
+      },
+      {
+        "pdf_page": 43,
+        "printed_page": 37,
+        "start_index": 59,
+        "end_index": 140,
+        "recognized_index_count": 82,
+        "expected_index_count": 82,
+        "coverage": 1.0
+      },
+      {
+        "pdf_page": 44,
+        "printed_page": 38,
+        "start_index": 141,
+        "end_index": 222,
+        "recognized_index_count": 82,
+        "expected_index_count": 82,
+        "coverage": 1.0
+      },
+      {
+        "pdf_page": 45,
+        "printed_page": 39,
+        "start_index": 223,
+        "end_index": 304,
+        "recognized_index_count": 82,
+        "expected_index_count": 82,
+        "coverage": 1.0
+      },
+      {
+        "pdf_page": 46,
+        "printed_page": 40,
+        "start_index": 305,
+        "end_index": 386,
+        "recognized_index_count": 82,
+        "expected_index_count": 82,
+        "coverage": 1.0
+      },
+      {
+        "pdf_page": 47,
+        "printed_page": 41,
+        "start_index": 387,
+        "end_index": 468,
+        "recognized_index_count": 82,
+        "expected_index_count": 82,
+        "coverage": 1.0
+      },
+      {
+        "pdf_page": 48,
+        "printed_page": 42,
+        "start_index": 469,
+        "end_index": 500,
+        "recognized_index_count": 32,
+        "expected_index_count": 32,
+        "coverage": 1.0
+      }
+    ],
+    "reference_vs_local_pdf_ocr": {
+      "compared_entry_count": 418,
+      "matched_entry_count": 418,
+      "match_ratio": 1.0,
+      "mismatch_count": 0,
+      "mismatches": [],
+      "mismatch_resolution": "无差异项。"
+    }
+  }
+}

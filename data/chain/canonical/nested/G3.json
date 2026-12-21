@@ -1,0 +1,687 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "G3",
+  "node_name": "唤起先前知识",
+  "fixed_question": "本课怎样唤起学生已有的相关知识？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [
+    {
+      "gate_id": "G3.gate.content",
+      "question": "本课要唤起的旧知属于哪一类？",
+      "kind": "exclusive_route",
+      "routes": [
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G3.Q.phonetic_ref"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G3.Q1"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "G3.Q1",
+      "question": "本课从哪里调学生的旧知？",
+      "required": true,
+      "level": 2,
+      "parent": "G3.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "G3.c01",
+          "label": "做法 G3.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G3.Q.review.channel",
+            "G3.Q.review.scope"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G3.c02",
+          "label": "做法 G3.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G3.Q1.recall.type"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G3.c03",
+          "label": "做法 G3.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G3.Q1.experience.source"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q2",
+      "question": "唤起要不要前移到课前或活动开始之前？",
+      "required": false,
+      "level": 2,
+      "parent": "G3.fixed_question",
+      "orthogonal_to": "G3.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "G3.c04",
+      "options": [
+        {
+          "label": "做法 G3.Q2-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q2-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q2-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q2-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.phonetic_ref",
+      "question": "用什么已有的声音经验给目标音定位？",
+      "level": 2,
+      "parent": "G3.fixed_question",
+      "gated_by": "G3.gate.content",
+      "canonical_id": "G3.c05",
+      "options": [
+        {
+          "label": "做法 G3.Q.phonetic_ref-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.phonetic_ref-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.bridge",
+      "question": "从复习怎么过渡到新内容？",
+      "required": false,
+      "level": 2,
+      "parent": "G3.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.bridge-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.bridge-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.bridge-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.bridge-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.bridge-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.grammar.when",
+      "question": "语法复习随做还是集中做？",
+      "required": false,
+      "level": 2,
+      "parent": "G3.fixed_question",
+      "orthogonal_to": "G3.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.grammar.when-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.grammar.when-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "G3.Q1.experience.source",
+      "question": "调用哪一类课外经验？",
+      "level": 3,
+      "parent_q": "G3.Q1",
+      "triggered_by": "G3.c03",
+      "options": [
+        {
+          "label": "做法 G3.Q1.experience.source-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G3.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.experience.source-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G3.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.experience.source-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G3.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.experience.source-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G3.c03",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q1.recall.type",
+      "question": "唤回哪一类旧知？",
+      "required": false,
+      "level": 3,
+      "parent_q": "G3.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q1.recall.type-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.type-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.type-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q1.recall.cue",
+      "question": "用什么线索把旧知勾出来？",
+      "required": false,
+      "level": 4,
+      "parent_q": "G3.Q1.recall.type",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q1.recall.cue-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.cue-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.cue-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.cue-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.cue-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q1.recall.cue-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.review.channel",
+      "question": "课前复习用什么通道核验？",
+      "required": false,
+      "level": 3,
+      "parent_q": "G3.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.review.channel-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.channel-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G3.Q.dictation.unit"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.channel-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.channel-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.channel-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.channel-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.review.scope",
+      "question": "复习覆盖哪一级语言单位？",
+      "required": false,
+      "level": 3,
+      "parent_q": "G3.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.review.scope-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.scope-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.scope-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.review.openness",
+      "question": "复习作答允许多自由？",
+      "required": false,
+      "level": 4,
+      "parent_q": "G3.Q.review.channel",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.review.openness-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.openness-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.review.openness-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.dictation.unit",
+      "question": "听写以什么为单位？",
+      "required": false,
+      "level": 4,
+      "parent_q": "G3.Q.review.channel",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.dictation.unit-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.dictation.unit-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.dictation.unit-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.dictation.unit-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G3.Q.recall.direction",
+      "question": "回想按哪个方向检索？",
+      "required": false,
+      "level": 5,
+      "parent_q": "G3.Q1.recall.cue",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G3.Q.recall.direction-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.recall.direction-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.recall.direction-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G3.Q.recall.direction-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

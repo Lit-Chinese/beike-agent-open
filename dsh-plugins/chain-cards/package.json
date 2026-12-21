@@ -1,0 +1,17 @@
+{
+  "name": "@beike/dsh-client-ui-chain-cards",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "备课思维链卡片：把教案智能体走图的每一步画成带时间、标签、对应教案小节的一行，点开看做法对照和依据。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-tool", "@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-sidebar"]
+    }
+  }
+}

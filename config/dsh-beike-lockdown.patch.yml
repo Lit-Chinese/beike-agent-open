@@ -1,0 +1,33 @@
+# 自己注册的账号用的收紧配置（用户自己注册，只看得见自己的课）。启动器在 BEIKE_LOCKDOWN=1 时加上这一层。
+#
+# 网址是公网的，谁都能注册进来。dsh 网页版是给一个人在自己电脑上用的，下面这些能直接在服务器上执行命令、装代码，
+# 或者改系统设置；负责人自己的账号（root）不受影响，注册进来的学生都关掉：
+#   终端（侧栏里开一个服务器上的命令行）
+#   插件管理（装插件就是在服务器上跑别人的代码，也能停掉我们的插件）
+#   自动化任务（定时让智能体自己干活）
+#   设置热重载（hmr：设置文件一改就生效；注册账号的设置文件每次启动前重写，运行中改了不许生效）
+#   “更多”菜单里的浏览插件、创造模式（让智能体现写一个插件装上）；它要用插件管理的界面，插件管理关了它不关，整个页面打不开
+# 模式里的命令行、后台任务和技能也去掉（启动器生成配置时删）：教案出 Word、课件、打印材料都走我们自己的工具，用不着命令行；
+# 留着的话，智能体能在服务器上读到模型密钥。
+- id: terminal-controller
+  disabled: true
+- id: ui-sidebar-terminal
+  disabled: true
+- id: plugin-manager
+  disabled: true
+- id: ui-plugin-manager
+  disabled: true
+- id: ui-settings-plugins
+  disabled: true
+- id: ui-settings-plugin-inventory
+  disabled: true
+- id: entry-customization
+  disabled: true
+- id: schedule
+  disabled: true
+- id: ui-schedule
+  disabled: true
+- id: ui-settings-shell
+  disabled: true
+- id: hmr
+  disabled: true

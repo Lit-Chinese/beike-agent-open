@@ -1,0 +1,465 @@
+"""样张数据：《今天几号》30 页、覆盖 23 种页型、槽位全部填好（给版式、导出和质检测试用）。"""
+from __future__ import annotations
+
+from pptkit.ppt_outline_contract import freeze_outline_contract
+
+WORDS = [
+    {"hanzi": "请", "pinyin": "qǐng", "pos": "动", "gloss": "v. please; to invite"},
+    {"hanzi": "问", "pinyin": "wèn", "pos": "动", "gloss": "v. to ask"},
+    {"hanzi": "今天", "pinyin": "jīntiān", "pos": "名", "gloss": "n. today"},
+    {"hanzi": "号", "pinyin": "hào", "pos": "名", "gloss": "n. date; number"},
+    {"hanzi": "月", "pinyin": "yuè", "pos": "名", "gloss": "n. month; moon"},
+    {"hanzi": "星期", "pinyin": "xīngqī", "pos": "名", "gloss": "n. week"},
+]
+
+BLUEPRINT = {
+    "deckKey": "TPL-JTJH",
+    "title": "今天几号",
+    "lessonLabel": "第1课 · 今天几号",
+    "requirement": "综合课模板系统首个样板",
+    "createdAt": "2026-07-30T09:00:00+08:00",
+    "coverageRequirements": [
+        {"coverageRef": f"vocab_{word}", "status": "required"}
+        for word in ("请", "问", "今天", "号", "月", "星期")
+    ]
+    + [
+        {"coverageRef": "grammar_date", "status": "required"},
+        {"coverageRef": "grammar_nominal", "status": "required"},
+        {"coverageRef": "text_date_dialogue", "status": "required"},
+        {"coverageRef": "task_birthday_survey", "status": "required"},
+    ],
+    "pages": [
+        {
+            "key": "cover",
+            "template": "cover",
+            "title": "封面",
+            "notes": "开场问候后直接板书课题，先不解释，留悬念。",
+            "slots": {
+                "title": "今天几号",
+                "titleEn": "What is the date today?",
+                "kicker": "国际中文 · 综合课 · 第 1 课",
+                "byline": "执教：________　日期：____月____日",
+            },
+        },
+        {
+            "key": "objectives",
+            "template": "objectives",
+            "title": "教学内容与目标",
+            "notes": "20 秒带读一遍即可，不逐条解释，学生有整体预期就够。",
+            "slots": {
+                "vocabHead": "生词 · 6 个",
+                "vocabBody": "请　问　今天\n号　月　星期",
+                "grammarHead": "语法 · 2 项",
+                "grammarBody": "日期的表达\n名词谓语句",
+                "textHead": "课文 · 1 段",
+                "textBody": "问日期的对话\n（4 句）",
+                "goal": "学完这课，你能说出今天的日期，也能开口问别人。",
+            },
+        },
+        {
+            "key": "warmup",
+            "template": "warmup",
+            "title": "情境导入",
+            "notes": "指着教室日历连问三个问题，最后一个问题引出课题。",
+            "slots": {
+                "imagePrompt": "教室墙上的日历特写，日期清晰",
+                "questions": ["今天你有课吗？", "现在是几月？", "今天……几号？"],
+            },
+        },
+        {
+            "key": "sec-vocab",
+            "template": "section",
+            "title": "第一部分 · 生词",
+            "notes": "章节页停留 3 秒，口播：我们先学六个新词。",
+            "slots": {"module": "vocab", "part": "第一部分 · PART 1", "title": "生词", "titleEn": "New Words"},
+        },
+        {
+            "key": "vocab-overview",
+            "template": "vocab_overview",
+            "title": "生词总览",
+            "notes": "整体带读两遍：先看拼音读，再盖住拼音读。",
+            "coverageRefs": [
+                "vocab_请",
+                "vocab_问",
+                "vocab_今天",
+                "vocab_号",
+                "vocab_月",
+                "vocab_星期",
+            ],
+            "slots": {"words": WORDS},
+        },
+        {
+            "key": "word-qing",
+            "template": "vocab_word",
+            "title": "生词：请",
+            "notes": "先做手势（请进/请坐）再出字，动作先于语言。",
+            "slots": {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "pos": "动",
+                "meaning": "礼貌地请求、邀请",
+                "gloss": "v. please; to invite",
+                "imagePrompt": "主人打开门做“请进”手势",
+                "examples": [
+                    {"zh": "请进。", "pinyin": "Qǐng jìn."},
+                    {"zh": "请坐。", "pinyin": "Qǐng zuò."},
+                ],
+            },
+        },
+        {
+            "key": "word-qing-ex",
+            "template": "vocab_example",
+            "title": "请 · 例句",
+            "notes": "第三句是功能句，全班齐读后马上让两个学生用它问名字。",
+            "slots": {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "examples": [
+                    {"zh": "请进。", "pinyin": "Qǐng jìn."},
+                    {"zh": "请坐。", "pinyin": "Qǐng zuò."},
+                    {"zh": "请问，你叫什么名字？", "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?"},
+                ],
+            },
+        },
+        {
+            "key": "word-jintian",
+            "template": "vocab_word",
+            "title": "生词：今天",
+            "notes": "指日历上的今天，对比昨天/明天的位置（只指不讲）。",
+            "slots": {
+                "hanzi": "今天",
+                "pinyin": "jīntiān",
+                "pos": "名",
+                "meaning": "说话时的这一天",
+                "gloss": "n. today",
+                "imagePrompt": "日历上圈出今天的日期",
+                "examples": [
+                    {"zh": "今天星期一。", "pinyin": "Jīntiān xīngqīyī."},
+                    {"zh": "今天很热。", "pinyin": "Jīntiān hěn rè."},
+                ],
+            },
+        },
+        {
+            "key": "word-hao",
+            "template": "vocab_word",
+            "title": "生词：号",
+            "notes": "用今天的真实日期造第一个例句，学生更有感。",
+            "slots": {
+                "hanzi": "号",
+                "pinyin": "hào",
+                "pos": "名",
+                "meaning": "一个月里的某一天",
+                "gloss": "n. date; number",
+                "imagePrompt": "台历翻到某月某号的特写",
+                "examples": [
+                    {"zh": "今天是五月一号。", "pinyin": "Jīntiān shì wǔ yuè yī hào."},
+                    {"zh": "我的房间是十号。", "pinyin": "Wǒ de fángjiān shì shí hào."},
+                ],
+            },
+        },
+        {
+            "key": "word-yue",
+            "template": "vocab_word",
+            "title": "生词：月",
+            "notes": "带读一月到十二月，手打节拍，两遍。",
+            "slots": {
+                "hanzi": "月",
+                "pinyin": "yuè",
+                "pos": "名",
+                "meaning": "一年有十二个月",
+                "gloss": "n. month; moon",
+                "imagePrompt": "十二个月份的年历一览",
+                "examples": [
+                    {"zh": "一月，二月，三月。", "pinyin": "yī yuè, èr yuè, sān yuè."},
+                    {"zh": "今天是八月十五号。", "pinyin": "Jīntiān shì bā yuè shíwǔ hào."},
+                ],
+            },
+        },
+        {
+            "key": "word-xingqi",
+            "template": "vocab_word",
+            "title": "生词：星期",
+            "notes": "星期一到星期日连读，注意“星期日/星期天”两说都对。",
+            "slots": {
+                "hanzi": "星期",
+                "pinyin": "xīngqī",
+                "pos": "名",
+                "meaning": "七天为一个星期",
+                "gloss": "n. week",
+                "imagePrompt": "一周七天的课程表",
+                "examples": [
+                    {"zh": "星期一，星期二。", "pinyin": "xīngqīyī, xīngqī èr."},
+                    {"zh": "这个星期我很忙。", "pinyin": "Zhège xīngqī wǒ hěn máng."},
+                ],
+            },
+        },
+        {
+            "key": "vocab-review",
+            "template": "vocab_review",
+            "title": "生词复习",
+            "notes": "两人一组互查后，教师随机点三张卡抢答。",
+            "slots": {
+                "instruction": "看字读词：两人一组，互相检查",
+                "words": WORDS,
+            },
+        },
+        {
+            "key": "sec-grammar",
+            "template": "section",
+            "title": "第二部分 · 语法",
+            "notes": "口播：会读词了，现在把它们连成话。",
+            "slots": {"module": "grammar", "part": "第二部分 · PART 2", "title": "语法", "titleEn": "Grammar"},
+        },
+        {
+            "key": "gp-date",
+            "template": "grammar_point",
+            "title": "语法：日期的表达",
+            "notes": "公式出来后马上用今天的真实日期演示一遍。",
+            "coverageRefs": ["grammar_date"],
+            "slots": {
+                "title": "日期的表达：月、日/号、星期",
+                "titleEn": "Date expression: month, day, day of the week",
+                "formulas": [["月", "＋", "日／号"], ["星期", "＋", "数字"]],
+                "explain": "说日期，从大到小：先说月，再说号。\n口语里常用“号”，书面语用“日”。",
+            },
+        },
+        {
+            "key": "gx-date",
+            "template": "grammar_example",
+            "title": "日期表达 · 例句",
+            "notes": "读完三句，把第②句里的日期换成学生的生日再问一轮。",
+            "slots": {
+                "point": "日期的表达 · 例句",
+                "examples": [
+                    {"zh": "今天是三月八号，星期一。", "pinyin": "Jīntiān shì sān yuè bā hào, xīngqīyī."},
+                    {"zh": "我的生日是五月一号。", "pinyin": "Wǒ de shēngrì shì wǔ yuè yī hào."},
+                    {"zh": "九月一号我们上课。", "pinyin": "Jiǔ yuè yī hào wǒmen shàngkè."},
+                ],
+            },
+        },
+        {
+            "key": "gp-nominal",
+            "template": "grammar_point",
+            "title": "语法：名词谓语句",
+            "notes": "强调：说日期、星期、年龄时，“是”常常不说。",
+            "coverageRefs": ["grammar_nominal"],
+            "slots": {
+                "title": "名词谓语句：今天星期一",
+                "titleEn": "Sentences with a nominal predicate",
+                "formulas": [["今天", "＋", "星期一"], ["我", "＋", "二十岁"]],
+                "explain": "名词直接当谓语，中间不用“是”。\n常用来说：时间、日期、年龄、价格。",
+            },
+        },
+        {
+            "key": "gc-date",
+            "template": "grammar_check",
+            "title": "正误辨析",
+            "notes": "先让学生举手判断，再齐读左边的正确句。",
+            "slots": {
+                "title": "对不对？——日期这样说",
+                "good": ["今天是九月一号。", "今天星期三。"],
+                "bad": ["今天是号一九月。", "今天是星期三号。"],
+            },
+        },
+        {
+            "key": "sec-text",
+            "template": "section",
+            "title": "第三部分 · 课文",
+            "notes": "口播：现在听两个人真的在问日期。",
+            "slots": {"module": "text", "part": "第三部分 · PART 3", "title": "课文", "titleEn": "Text"},
+        },
+        {
+            "key": "dialogue",
+            "template": "text_dialogue",
+            "title": "课文：今天几号？",
+            "notes": "先整体听一遍（教师读或放音频），再分角色两遍，男女生互换。",
+            "coverageRefs": ["text_date_dialogue"],
+            "slots": {
+                "lines": [
+                    {"speaker": "A", "zh": "请问，今天几号？", "pinyin": "Qǐngwèn, jīntiān jǐ hào?"},
+                    {"speaker": "B", "zh": "今天九月一号。", "pinyin": "Jīntiān jiǔ yuè yī hào."},
+                    {"speaker": "A", "zh": "今天星期几？", "pinyin": "Jīntiān xīngqī jǐ?"},
+                    {"speaker": "B", "zh": "星期三。", "pinyin": "Xīngqīsān."},
+                ],
+            },
+        },
+        {
+            "key": "drill",
+            "template": "drill",
+            "title": "控制性操练",
+            "notes": "替换词逐个点亮，节奏快，每个词全班问答一遍。",
+            "slots": {
+                "instruction": "替换练习：同桌轮流问答",
+                "pattern1Q": "A：今天几号？",
+                "pattern1A": "B：今天是____号。",
+                "substitutions1": ["五月一号", "八月十五号", "九月一号"],
+                "pattern2": "A：今天星期几？　B：星期____。",
+                "substitutions2": ["一", "二", "三", "五", "日"],
+            },
+        },
+        {
+            "key": "activity",
+            "template": "activity",
+            "title": "交际活动：生日调查",
+            "notes": "限时 8 分钟；报告环节每人只说一句，控制节奏。",
+            "coverageRefs": ["task_birthday_survey"],
+            "slots": {
+                "title": "小调查：生日是几月几号？",
+                "minutes": 8,
+                "steps": [
+                    "问三个同学：你的生日是几月几号？",
+                    "把名字和日期记在纸上。",
+                    "向大家报告你的发现。",
+                ],
+                "reportLine": "____的生日是____月____号。",
+            },
+        },
+        {
+            "key": "phonetics-third-tone",
+            "template": "phonetics_focus",
+            "title": "语音要点：第三声",
+            "notes": "教师先示范完整第三声，再让学生观察手势跟读；音频素材可在生成后替换。",
+            "slots": {
+                "title": "第三声：先降后升",
+                "symbol": "ǎ",
+                "symbolLabel": "第三声",
+                "rule": "先降后升，声音低而稳",
+                "articulationTip": "先把声音压低，再自然抬起，不要突然上扬。",
+                "examples": [
+                    {"pinyin": "hǎo", "hanzi": "好"},
+                    {"pinyin": "jǐ", "hanzi": "几"},
+                    {"pinyin": "nǐ", "hanzi": "你"},
+                    {"pinyin": "wǔ", "hanzi": "五"},
+                ],
+            },
+        },
+        {
+            "key": "phonetics-contrast",
+            "template": "phonetics_contrast",
+            "title": "辨音操练",
+            "notes": "先只听不看，再显示词义核对；最后任选一组让学生开口。",
+            "slots": {
+                "title": "听辨：第三声和第四声",
+                "instruction": "听一听，指出你听到的是哪一个词",
+                "pairs": [
+                    {"left": "mǎi", "right": "mài", "cue": "买 / 卖"},
+                    {"left": "jiǎng", "right": "jiàng", "cue": "讲 / 降"},
+                    {"left": "wǔ", "right": "wù", "cue": "五 / 误"},
+                ],
+                "outputPrompt": "任选一组，先读再造一个短句",
+            },
+        },
+        {
+            "key": "text-reading",
+            "template": "text_reading",
+            "title": "课文整体阅读",
+            "notes": "先默读找日期，再听教师朗读；关键词只帮助定位，不代替全文理解。",
+            "slots": {
+                "title": "课文：开学第一天",
+                "paragraphs": [
+                    "今天是九月一号，星期三。李老师和同学们在教室里见面。",
+                    "李老师问：“今天几号？”大家一起回答：“今天九月一号。”",
+                ],
+                "keywords": ["今天", "九月一号", "星期三", "教室"],
+            },
+        },
+        {
+            "key": "text-comprehension",
+            "template": "text_comprehension",
+            "title": "课文理解",
+            "notes": "学生先独立定位原文，再同桌核对；教师只追问证据所在句。",
+            "slots": {
+                "title": "读懂课文了吗？",
+                "instruction": "回到课文中找答案，并画出依据",
+                "questions": [
+                    "今天是几月几号？",
+                    "今天星期几？",
+                    "谁在教室里见面？",
+                    "大家怎样回答老师？",
+                ],
+                "evidencePrompt": "请用课文里的原句说明",
+            },
+        },
+        {
+            "key": "semi-open-practice",
+            "template": "semi_open_practice",
+            "title": "半开放操练",
+            "notes": "允许学生选择真实日期；完成三轮后，请一组脱离提示展示。",
+            "slots": {
+                "title": "换一个日期，再问一次",
+                "instruction": "根据提示和同桌完成三轮真实问答",
+                "model": "A：今天几号？　B：今天是九月一号。",
+                "prompts": ["你的生日", "下一次中文课", "一个重要节日"],
+                "outputLine": "________是____月____号，星期____。",
+            },
+        },
+        {
+            "key": "assessment",
+            "template": "assessment",
+            "title": "课堂检测",
+            "notes": "答案：1-B，2-A，3-B。学生独立作答后再同桌说明理由。",
+            "slots": {
+                "title": "两分钟课堂检测",
+                "instruction": "独立选择正确答案，再向同桌说明理由",
+                "items": [
+                    {"prompt": "“September 1st”怎么说？", "choices": ["一号九月", "九月一号", "九月星期一"]},
+                    {"prompt": "“今天星期三”对吗？", "choices": ["对", "不对"]},
+                    {"prompt": "问日期应该说哪一句？", "choices": ["今天好吗？", "今天几号？", "今天谁来？"]},
+                ],
+                "checkPrompt": "完成后，用完整句说明你的答案",
+            },
+        },
+        {
+            "key": "role-play",
+            "template": "role_play",
+            "title": "角色扮演",
+            "notes": "先给两分钟准备，再抽两组展示；检查是否问清日期并复述确认。",
+            "slots": {
+                "title": "角色扮演：预约第一次见面",
+                "scenario": "你们要约时间见面，需要确认日期和星期。",
+                "minutes": 6,
+                "roles": [
+                    {
+                        "name": "学生 A",
+                        "task": "提出两个可见面的日期",
+                        "mustUse": "几月几号、星期几",
+                    },
+                    {
+                        "name": "学生 B",
+                        "task": "选择一个日期并复述确认",
+                        "mustUse": "今天、号、星期",
+                    },
+                ],
+                "outcome": "共同确定一个见面日期，并向全班报告。",
+            },
+        },
+        {
+            "key": "culture-compare",
+            "template": "culture_compare",
+            "title": "文化比较",
+            "notes": "不预设哪种表达更好，引导学生发现顺序差异及其可能造成的误解。",
+            "slots": {
+                "title": "日期表达小比较",
+                "leftTitle": "中文里的常见表达",
+                "leftPoints": ["通常先说年，再说月和日", "口语常用“号”", "星期一般放在日期后"],
+                "rightTitle": "你熟悉的表达",
+                "rightPoints": ["月份和日期的顺序可能不同", "数字日期容易产生歧义", "正式场合写法可能不同"],
+                "discussionQuestion": "怎样说，才能让不同文化背景的人都听明白？",
+            },
+        },
+        {
+            "key": "summary",
+            "template": "summary",
+            "title": "总结与退出卡",
+            "notes": "退出卡每人写一句，下课前交给教师，作为学习证据。",
+            "slots": {
+                "vocabLine": "生词：请、问、今天、号、月、星期",
+                "grammarLine": "语法：日期的表达 · 名词谓语句",
+                "commLine": "交际：会问、也会说今天的日期",
+                "exitLine": "今天是____月____号，星期____。",
+            },
+        },
+    ],
+}
+
+OUTLINE_CONTRACT = freeze_outline_contract(BLUEPRINT)

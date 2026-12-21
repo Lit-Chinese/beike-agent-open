@@ -1,0 +1,515 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "DC5",
+  "node_name": "开发评价工具或评价证据",
+  "fixed_question": "证明本课目标达成的评价证据是什么？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [
+    {
+      "gate_id": "DC5.gate.content",
+      "question": "本课要取证的目标里包含什么？",
+      "kind": "parallel_route",
+      "routes": [
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC5.Q.form"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC5.Q1"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "DC5.Q1",
+      "question": "用什么产出作为达成证据？",
+      "required": true,
+      "level": 2,
+      "parent": "DC5.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC5.c01",
+          "label": "做法 DC5.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC5.Q1.drill.medium"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC5.c02",
+          "label": "做法 DC5.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC5.Q1.retell.instrument"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC5.c03",
+          "label": "做法 DC5.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC5.Q1.task.evidence"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC5.Q2",
+      "question": "产出本身之外，还收集什么作为证据？",
+      "required": false,
+      "level": 2,
+      "parent": "DC5.fixed_question",
+      "orthogonal_to": "DC5.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC5.c04",
+          "label": "做法 DC5.Q2-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC5.Q2.participation.instrument"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC5.c05",
+          "label": "做法 DC5.Q2-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "scope_load",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC5.Q.form",
+      "question": "汉字与语音用什么方式取证？",
+      "level": 2,
+      "parent": "DC5.fixed_question",
+      "gated_by": "DC5.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC5.c06",
+          "label": "做法 DC5.Q.form-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC5.Q.form.mode"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC5.c07",
+          "label": "做法 DC5.Q.form-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "DC5.Q1.drill.medium",
+      "question": "受控作答用什么载体、答案空间开到多大？",
+      "level": 3,
+      "parent_q": "DC5.Q1",
+      "triggered_by": "DC5.c01",
+      "options": [
+        {
+          "label": "做法 DC5.Q1.drill.medium-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.drill.medium-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.drill.medium-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.drill.medium-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c01",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC5.Q1.retell.instrument",
+      "question": "复述与理解证据用哪种取证设计？",
+      "level": 3,
+      "parent_q": "DC5.Q1",
+      "triggered_by": "DC5.c02",
+      "options": [
+        {
+          "label": "做法 DC5.Q1.retell.instrument-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.retell.instrument-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.retell.instrument-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.retell.instrument-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.retell.instrument-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c02",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC5.Q1.task.evidence",
+      "question": "任务成果证据看什么？",
+      "level": 3,
+      "parent_q": "DC5.Q1",
+      "triggered_by": "DC5.c03",
+      "options": [
+        {
+          "label": "做法 DC5.Q1.task.evidence-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.task.evidence-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.task.evidence-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.task.evidence-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q1.task.evidence-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c03",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC5.Q2.participation.instrument",
+      "question": "参与证据用什么工具记录？",
+      "level": 3,
+      "parent_q": "DC5.Q2",
+      "triggered_by": "DC5.c04",
+      "options": [
+        {
+          "label": "做法 DC5.Q2.participation.instrument-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q2.participation.instrument-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q2.participation.instrument-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q2.participation.instrument-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q2.participation.instrument-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c04",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC5.Q.form.mode",
+      "question": "字音证据具体用哪一种任务收集？",
+      "level": 3,
+      "parent_q": "DC5.Q.form",
+      "triggered_by": "DC5.c06",
+      "options": [
+        {
+          "label": "做法 DC5.Q.form.mode-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC5.Q.form.mode-8（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC5.c06",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

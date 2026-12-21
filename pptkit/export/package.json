@@ -1,0 +1,9 @@
+{
+  "name": "beike-pptkit-export",
+  "private": true,
+  "type": "module",
+  "description": "课件导出：场景 JSON → 可编辑 PPTX。只依赖 pptxgenjs，纯 JavaScript，不用编译。",
+  "dependencies": {
+    "pptxgenjs": "4.0.1"
+  }
+}

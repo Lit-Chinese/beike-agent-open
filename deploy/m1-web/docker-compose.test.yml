@@ -1,0 +1,42 @@
+# 测试副本：换 dsh 版本、上新功能之前先在这里试，正式那一套（docker-compose.yml，8095）不动。
+#
+#   程序用 /srv/beike-dsh-m1/test-app（正式 app 的一份拷贝，新补丁先打到这里）
+#   数据用 /srv/beike-dsh-m1/state-test（正式 state 的一份拷贝，试坏了不影响正式那一套）
+#   端口只开在服务器本机 127.0.0.1:8096，从 Mac 走 SSH 隧道看：
+#     ssh -N -L 8096:127.0.0.1:8096 beike-server     （开着这个终端窗口，再用浏览器开 http://localhost:8096）
+#
+#   cd /srv/beike-dsh-m1/test-app/beike-dsh/deploy/m1-web
+#   docker compose -p beike-dsh-m1-test -f docker-compose.test.yml up -d
+#   docker compose -p beike-dsh-m1-test -f docker-compose.test.yml down
+services:
+  web:
+    image: beike-dsh-m1:504a01a
+    container_name: beike-dsh-m1-test
+    restart: 'no'
+    init: true
+    env_file:
+      - /srv/beike-dsh-m1/secrets.env
+    environment:
+      BEIKE_DSH_HOME: /srv/state/home
+      BEIKE_TASKS_DIR: /srv/state/tasks
+      BEIKE_TASK_ROOT: /srv/state/chain-runtime
+      BEIKE_OFFICE_RUNTIME: ''
+      BEIKE_OWNER_ID: demo
+      BEIKE_TASK_ID: demo-lesson
+      BEIKE_GATE_DIR: /srv/state/gate
+      BEIKE_WEB_TOKEN_FILE: /srv/state/home/.beike-web-token
+      BEIKE_GATE_REGISTER: '1'
+      BEIKE_MAX_RUNNING: '2'
+      BEIKE_IDLE_MINUTES: '30'
+    command:
+      - sh
+      - -c
+      - >-
+        node /srv/app/beike-dsh/deploy/m1-web/gate.mjs 3091 3090 &
+        exec node /srv/app/beike-dsh/scripts/run_beike_web.mjs --host 127.0.0.1 --port 3090
+    ports:
+      - 127.0.0.1:8096:3091
+    volumes:
+      - /srv/beike-dsh-m1/test-app:/srv/app:ro
+      - /srv/beike-dsh-m1/state-test:/srv/state
+    mem_limit: 3g

@@ -1,0 +1,10 @@
+{
+  "name": "@beike/dsh-beike-guard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "生图把关：一轮里生到第 7 张先问老师要不要接着生成；连着两次没画成就停下，不再换说法接着试。",
+  "exports": {
+    ".": "./lib/index.js"
+  }
+}

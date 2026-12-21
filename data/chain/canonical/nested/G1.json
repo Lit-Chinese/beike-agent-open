@@ -1,0 +1,573 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "G1",
+  "node_name": "引起注意",
+  "fixed_question": "本课引起注意的方式是什么？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [],
+  "questions": [
+    {
+      "q_id": "G1.Q0",
+      "question": "上课先做哪一种组织与情绪唤起动作？",
+      "required": false,
+      "level": 2,
+      "parent": "G1.fixed_question",
+      "orthogonal_to": "G1.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "G1.c01",
+      "options": [
+        {
+          "label": "做法 G1.Q0-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q0-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q0-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c01",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q1",
+      "question": "本课用什么钩子把学生的注意力引向新内容？",
+      "required": true,
+      "level": 2,
+      "parent": "G1.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "G1.c02",
+          "label": "做法 G1.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G1.Q1.experience.source"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G1.c03",
+          "label": "做法 G1.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G1.Q1.suspense.form"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G1.c04",
+          "label": "做法 G1.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "goal_alignment",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "G1.Q1.novelty.form"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G1.c05",
+          "label": "做法 G1.Q1-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "G1.Q1.lowbar.material"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q.entry",
+      "question": "新课从哪个信息起点进入？",
+      "required": false,
+      "level": 2,
+      "parent": "G1.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G1.Q.entry-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.entry-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.entry-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.entry-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.entry-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q.attention.get",
+      "question": "开课时怎么把注意力收拢？",
+      "required": false,
+      "level": 2,
+      "parent": "G1.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G1.Q.attention.get-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.attention.get-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.attention.get-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.attention.get-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q.attention.keep",
+      "question": "课中靠什么把注意力维持住？",
+      "required": false,
+      "level": 2,
+      "parent": "G1.fixed_question",
+      "orthogonal_to": "G1.Q0",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G1.Q.attention.keep-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.attention.keep-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q.attention.keep-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "G1.Q1.experience.source",
+      "question": "从哪一类已知经验切进去？",
+      "level": 3,
+      "parent_q": "G1.Q1",
+      "triggered_by": "G1.c02",
+      "options": [
+        {
+          "label": "做法 G1.Q1.experience.source-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.experience.source-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.experience.source-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.experience.source-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c02",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q1.suspense.form",
+      "question": "悬念用什么形态给？",
+      "level": 3,
+      "parent_q": "G1.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "G1.c03",
+      "options": [
+        {
+          "label": "做法 G1.Q1.suspense.form-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.suspense.form-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.suspense.form-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.suspense.form-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c03",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q1.novelty.form",
+      "question": "用哪一种新鲜刺激？",
+      "level": 3,
+      "parent_q": "G1.Q1",
+      "triggered_by": "G1.c04",
+      "guard": {
+        "kind": "goal_alignment",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "label": "做法 G1.Q1.novelty.form-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "scope_load",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G1.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.novelty.form-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.novelty.form-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G1.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.novelty.form-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.novelty.form-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.novelty.form-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.novelty.form-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G1.Q1.lowbar.material",
+      "question": "用什么低门槛材料造出即时成就？",
+      "level": 3,
+      "parent_q": "G1.Q1",
+      "triggered_by": "G1.c05",
+      "options": [
+        {
+          "label": "做法 G1.Q1.lowbar.material-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.lowbar.material-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.lowbar.material-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G1.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.lowbar.material-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "scope_load",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G1.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.lowbar.material-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G1.Q1.lowbar.material-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G1.c05",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

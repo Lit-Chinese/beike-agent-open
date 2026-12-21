@@ -1,0 +1,367 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "DC8",
+  "node_name": "形成性评价",
+  "fixed_question": "本课靠什么证据判断这堂课是否奏效？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [
+    {
+      "gate_id": "DC8.gate.taught",
+      "question": "这堂课已经真的上过了吗？",
+      "kind": "precondition_judgement",
+      "routes": [
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC8.Q1"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC8.Q1"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC8.Q1"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "DC8.Q1",
+      "question": "这次的形成性证据从哪里取？",
+      "required": true,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "kind": "multi_select",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC8.c01",
+          "label": "做法 DC8.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC8.c02",
+          "label": "做法 DC8.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC8.c03",
+          "label": "做法 DC8.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC8.c04",
+          "label": "做法 DC8.Q1-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC8.Q1.grade.credit"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC8.Q2",
+      "question": "拿到的这条证据，允许它支撑多强的结论？",
+      "required": true,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "orthogonal_to": "DC8.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC8.Q2-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC8.c03",
+            "DC8.c01"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q2-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC8.c02"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q2-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC8.c04"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q2-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC8.c04"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC8.Q1.f13",
+      "question": "教学试用反馈的调查形式",
+      "required": false,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC8.Q1.f13-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q1.f13-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC8.Q1.f132",
+      "question": "课堂观察的记录格式",
+      "required": false,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC8.Q1.f132-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q1.f132-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC8.Q.purpose",
+      "question": "随堂检测是为了什么？",
+      "required": false,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "orthogonal_to": "DC8.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC8.Q.purpose-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q.purpose-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC8.Q.evidence.channel",
+      "question": "当次学习的反馈从哪里取证？",
+      "required": false,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC8.Q.evidence.channel-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q.evidence.channel-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q.evidence.channel-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC8.Q.student.voice",
+      "question": "怎么听学生对这节课的意见？",
+      "required": false,
+      "level": 2,
+      "parent": "DC8.fixed_question",
+      "orthogonal_to": "DC8.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC8.Q.student.voice-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q.student.voice-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q.student.voice-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "DC8.Q1.grade.credit",
+      "question": "卷面之外的表现要不要进分数、怎么进？",
+      "level": 3,
+      "parent_q": "DC8.Q1",
+      "triggered_by": "DC8.c04",
+      "options": [
+        {
+          "label": "做法 DC8.Q1.grade.credit-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "fairness",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC8.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC8.Q1.grade.credit-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC8.c04",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# 跑测试要的（在 requirements.txt 之上）
+#   python3 -m pip install -r requirements-dev.txt
+-r requirements.txt
+pytest==9.1.1           # pptkit/tests 用 pytest；tests/ 用标准库 unittest

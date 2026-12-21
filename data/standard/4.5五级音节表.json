@@ -1,0 +1,619 @@
+{
+  "schema_version": "1.0.0",
+  "document": {
+    "document_id": "GF-0025-2021",
+    "title": "国际中文教育中文水平等级标准",
+    "source_file": "data/raw/等级标准.pdf",
+    "source_ocr": "<原始资料>/等级标准.pdf_by_PaddleOCR-VL-1.6.json"
+  },
+  "section": {
+    "section_id": "4.5",
+    "title": "五级音节表",
+    "level_code": "5",
+    "entry_count": 98,
+    "source_pdf_pages": [
+      18,
+      19
+    ],
+    "source_printed_pages": [
+      12,
+      13
+    ]
+  },
+  "entries": [
+    {
+      "index": 1,
+      "syllable": "bá",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 2,
+      "syllable": "bàng",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 3,
+      "syllable": "bí",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 4,
+      "syllable": "bīn",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 5,
+      "syllable": "bǐng",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 6,
+      "syllable": "bó",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 7,
+      "syllable": "cāi",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 8,
+      "syllable": "chā",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 9,
+      "syllable": "chāi",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 10,
+      "syllable": "chái",
+      "source_pdf_page": 18,
+      "source_printed_page": 12
+    },
+    {
+      "index": 11,
+      "syllable": "chóu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 12,
+      "syllable": "chǒu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 13,
+      "syllable": "chòu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 14,
+      "syllable": "chuǎng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 15,
+      "syllable": "cōng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 16,
+      "syllable": "cuì",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 17,
+      "syllable": "dāi",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 18,
+      "syllable": "dǎn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 19,
+      "syllable": "dǎng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 20,
+      "syllable": "diū",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 21,
+      "syllable": "duī",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 22,
+      "syllable": "dūn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 23,
+      "syllable": "duǒ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 24,
+      "syllable": "fá",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 25,
+      "syllable": "gǎo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 26,
+      "syllable": "gēng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 27,
+      "syllable": "gōu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 28,
+      "syllable": "guǐ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 29,
+      "syllable": "gǔn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 30,
+      "syllable": "guō",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 31,
+      "syllable": "hè",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 32,
+      "syllable": "hèn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 33,
+      "syllable": "hóu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 34,
+      "syllable": "hǔ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 35,
+      "syllable": "huāng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 36,
+      "syllable": "huǐ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 37,
+      "syllable": "ké",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 38,
+      "syllable": "kěn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 39,
+      "syllable": "kuǎn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 40,
+      "syllable": "kuáng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 41,
+      "syllable": "kuī",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 42,
+      "syllable": "lǎn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 43,
+      "syllable": "làn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 44,
+      "syllable": "lǎng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 45,
+      "syllable": "láo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 46,
+      "syllable": "lòu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 47,
+      "syllable": "luó",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 48,
+      "syllable": "mà",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 49,
+      "syllable": "mián",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 50,
+      "syllable": "miǎo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 51,
+      "syllable": "mǐn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 52,
+      "syllable": "mú",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 53,
+      "syllable": "nài",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 54,
+      "syllable": "nàn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 55,
+      "syllable": "ǒu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 56,
+      "syllable": "pēn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 57,
+      "syllable": "pén",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 58,
+      "syllable": "pǐ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 59,
+      "syllable": "pīn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 60,
+      "syllable": "pín",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 61,
+      "syllable": "pō",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 62,
+      "syllable": "pú",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 63,
+      "syllable": "qiàn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 64,
+      "syllable": "qiāng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 65,
+      "syllable": "qiǎng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 66,
+      "syllable": "qiāo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 67,
+      "syllable": "qín",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 68,
+      "syllable": "quàn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 69,
+      "syllable": "rǎn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 70,
+      "syllable": "rǎo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 71,
+      "syllable": "rào",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 72,
+      "syllable": "rěn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 73,
+      "syllable": "rēng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 74,
+      "syllable": "ruǎn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 75,
+      "syllable": "rùn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 76,
+      "syllable": "sǎ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 77,
+      "syllable": "shǎ",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 78,
+      "syllable": "shé",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 79,
+      "syllable": "shě",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 80,
+      "syllable": "shuāi",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 81,
+      "syllable": "shuò",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 82,
+      "syllable": "sōu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 83,
+      "syllable": "sǔn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 84,
+      "syllable": "tǎn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 85,
+      "syllable": "táo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 86,
+      "syllable": "tōu",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 87,
+      "syllable": "tù",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 88,
+      "syllable": "xiáng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 89,
+      "syllable": "xióng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 90,
+      "syllable": "yāng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 91,
+      "syllable": "yǎo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 92,
+      "syllable": "yōng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 93,
+      "syllable": "zāi",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 94,
+      "syllable": "zāo",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 95,
+      "syllable": "zèng",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 96,
+      "syllable": "zhāi",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 97,
+      "syllable": "zhěn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    },
+    {
+      "index": 98,
+      "syllable": "zūn",
+      "source_pdf_page": 19,
+      "source_printed_page": 13
+    }
+  ],
+  "verification": {
+    "status": "visually_verified",
+    "index_sequence_complete": true,
+    "entry_count_matches_standard": true,
+    "manual_corrections": []
+  }
+}

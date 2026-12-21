@@ -1,0 +1,17 @@
+{
+  "name": "@beike/dsh-client-ui-beike-modes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "模式两级选择：第一级“简单任务 / 复杂任务”，选了复杂任务再选“教案 / PPT / 游戏”。替换 dsh 新会话页上的模式选择框。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-agent-preset"]
+    }
+  }
+}

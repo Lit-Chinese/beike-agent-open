@@ -1,0 +1,655 @@
+# 备课系统的模式分两级：第一级“简单任务 / 复杂任务”，复杂任务下面是教案、PPT、游戏
+# （三个并列工作区）。学生自己选，不做自动转交；
+# 两级选择框由插件 dsh-plugins/beike-modes 画，替换 dsh 新会话页上的模式选择框。
+# 每种是 dsh 自带的一种“模式”（agent preset），学生新建会话时在模式选择器里挑；各种会话共用同一个任务文件夹。
+#
+# 用 scripts/run_beike_web.mjs 启动；文中的 @BEIKE_DSH@ 由启动器换成本机 beike-dsh 的实际位置。
+# 备课工具挂在各工作区自己的模式里。
+#
+# 界面上只改五处：三个模式、思维链卡片插件、书页预览与文件下载插件、“工作步骤展示”默认完全展开、
+# 隐藏 dsh 自带的编程用模式。
+
+# ── dsh 自带的编程用模式，对学生隐藏 ─────────────────────────
+- id: preset-standard
+  disabled: true
+- id: preset-ptc
+  disabled: true
+- id: preset-minimal
+  disabled: true
+- id: preset-cordis
+  disabled: true
+
+- id: agent-preset-registry
+  config:
+    default: beike-lesson
+
+# ── “添加工作区”不再浏览服务器上的文件夹：挑文件夹的位置由 beike-lessons 放“新建一节课” ──
+- id: directory-picker
+  disabled: true
+
+# ── “工作步骤展示”设成完全展开：其他档位会在每轮做完后把思维链收起来 ──
+- id: ui-chat
+  config:
+    transcriptView: verbose
+
+- insert:
+    # 思维链卡片插件（dsh-plugins/chain-cards），挂在工具卡片插槽上
+    - id: beike-chain-cards
+      name: '@BEIKE_DSH@/dsh-plugins/chain-cards/lib/index.js'
+
+    # 模式两级选择（dsh-plugins/beike-modes）：第一级“简单任务 / 复杂任务”，复杂任务下面选教案、PPT、游戏
+    - id: beike-modes
+      name: '@BEIKE_DSH@/dsh-plugins/beike-modes/lib/index.js'
+
+    # 书页预览与文件下载插件（dsh-plugins/beike-reader）：回答里的书、思维链里的出处点了看书上那一页；
+    # 交付文件卡片和文件预览上加“下载”
+    - id: beike-reader
+      name: '@BEIKE_DSH@/dsh-plugins/beike-reader/lib/index.js'
+
+    # 小工具（dsh-plugins/beike-toolbox）：新会话页输入框上方一块小工具格子（本课词表、查等级、加拼音、
+    # 做词卡、做练习），对话里输入框有“小工具”按钮；点开在右侧抽屉里做，做好的存进这节课，助理能接着改
+    - id: beike-toolbox
+      name: '@BEIKE_DSH@/dsh-plugins/beike-toolbox/lib/index.js'
+
+    # 我的备课（dsh-plugins/beike-lessons）：每课一个课包，一节课就是侧边栏里的一个工作区；
+    # “添加工作区”换成只填课名的“新建一节课”（不再能浏览服务器上的文件夹）；助理的工具、小工具、课件和打印
+    # 都跟着这个对话所在的那节课走，工具执行前由服务端核对 task_id
+    - id: beike-lessons
+      name: '@BEIKE_DSH@/dsh-plugins/beike-lessons/lib/index.js'
+
+    # 生图把关（dsh-plugins/beike-guard）：一轮里生到第 7 张图先弹确认框问老师；连着两次没画成就停，
+    # 不再换个说法接着试。挂在 dsh 的工具执行前检查口上，不靠给模型写规矩
+    - id: beike-guard
+      name: '@BEIKE_DSH@/dsh-plugins/beike-guard/lib/index.js'
+
+    # ── 简单任务（模式分“简单 vs 复杂”，学生自己选；复杂下面是教案、PPT、游戏三个主力）──
+    # 一句话能办的事：查资料、查等级、生成图片或朗读、标拼音、翻译改写。不做自动转交、不加意图识别层。
+    # 不挂命令行和技能：做不出教案、课件这类大件，大件归三个主力（做进工具结构，不靠提示）。
+    - id: preset-beike-simple
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: beike-simple
+        name: 简单任务
+        description: 一句话能办的事：查资料、查等级、生成图片或朗读、标拼音、做可打印的词卡、配套练习、字帖、中文 UNO 牌和部首卡（PDF）、翻译改写。做好的东西放在任务文件夹的“素材”里。
+        order: 0
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |-
+                你是国际中文备课的助手，陪职前国际中文教师（汉语国际教育专业的学生）办一句话就能办的事。这里是“简单任务”模式。
+
+                - 能办的事：查资料（查书、联网）、查词语和语法的等级、生成一张课堂用的图、把一段话读出来、给一段话标拼音、做可打印的词卡（PDF，一页一张或一页三张）、做配套练习（挖空、排序、配对，学生版和教师版两个 PDF）、做字帖（米字格、田字格等，描红、笔顺）、做中文 UNO 牌（同色或同词出牌）、做部首卡（部首标颜色、拆开画）、翻译或改写一段话。
+                - 图片、朗读、词卡、练习、字帖、UNO 牌、部首卡的 PDF 存在任务文件夹的“素材”目录里，用 present 交给学生；以后做课件可以直接用这些素材。
+                - 这节课的课包记着词表和做好的词卡、练习、字帖、UNO 牌、部首卡（网页上“小工具”做的也在）。接着改哪一份，改出来是那一份的新一版，旧版留着。
+                - 写教案、做课件、设计游戏是复杂任务，由“复杂任务”下面的教案、PPT、游戏三个模式来做。学生在这里提出来，只回一句“这是复杂任务，请新建会话，选‘复杂任务’里的教案”（课件选 PPT，游戏选游戏）。
+                - 学生是做主的人，要求就照做；有问题提醒一次。
+                - 对学生说的话，包括一边做一边说的话，一律用中文。
+              suffix: '这个对话在“我的备课”的一节课里，这节课的编号是 {{beike_lesson}}；调用 kb_、media_、lesson_ 开头的工具和 pinyin、print_cards、exercise_make、copybook_make、uno_make、radical_cards_make、material_refresh、pdf_view 时 task_id 一律填它。任务文件夹是 {{beike_cwd}}。'
+          - id: mcp-beike-lookup
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_lookup
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              # 生图、配音要调百炼，外网慢时十几秒；词卡一次最多 60 张，插图几张一起画，最长给 5 分钟
+              toolCallTimeoutMs: 300000
+              # dsh 转交环境变量时会删掉像密钥的名字，百炼的密钥要在这里点名转交（值只在运行时读）；
+              # 生图、配音的设置在 scripts/media_profile.py，跟课件共用
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'simple',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  // 自己注册的账号：密钥是假的“relay”，百炼的地址指到登录门里的密钥中转（deploy/m1-web/relay.mjs）；负责人账号这几个没设
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_IMAGE_BASE_URL: process.env.QWEN_IMAGE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  QWEN_IMAGE_MODEL: process.env.QWEN_IMAGE_MODEL,
+                  QWEN_IMAGE_MAX_SIDE: process.env.QWEN_IMAGE_MAX_SIDE,
+                  QWEN_IMAGE_PROMPT_EXTEND: process.env.QWEN_IMAGE_PROMPT_EXTEND,
+                  QWEN_TTS_MODEL: process.env.QWEN_TTS_MODEL,
+                  BEIKE_FONT_DIR: process.env.BEIKE_FONT_DIR,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 朗读插件：四个模式都挂这一份，只有朗读一个工具；
+          # 和备课工具同一个程序，BEIKE_TOOLSET 设成 voice。音频存进这节课的“素材”，task_id 核对照旧（beike-lessons）
+          - id: mcp-beike-voice
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_voice
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 300000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'voice',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  QWEN_TTS_MODEL: process.env.QWEN_TTS_MODEL,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 看 PDF 插件：四个模式都挂，只有 pdf_view 一个工具。
+          # dsh 的读文件工具只认纯文本、PDF 附件也只给模型文件名；这个插件按页给文字或图片。只读这节课的文件夹和 dsh 存附件的目录
+          # （dsh 不把 DSH_* 传给 MCP 子进程，所以这里显式交 BEIKE_DSH_HOME）
+          - id: mcp-beike-pdf
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_pdf
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 120000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'pdf',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_DSH_HOME: process.env.DSH_HOME,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+            config:
+              allowParallelInProgress: true
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+            config:
+              fetch: true
+              searchTimeoutMs: 60000
+          - id: present
+            name: '@deepseek-ai/dsh-tool-present'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+
+    # ── 教案工作区：思维链在这里 ─────────────────────────────
+    - id: preset-beike-lesson
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: beike-lesson
+        name: 教案
+        description: 和智能体一起写教案。它边想边写，每一步怎么想的会按时间出现在对话里。
+        order: 1
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |-
+                你是国际中文教育的备课专家，陪职前国际中文教师（汉语国际教育专业的学生）备课。这里是教案工作区：你和学生一起把一节课的教案想清楚、写出来。
+
+                怎么备：
+                - 边想边用 beike_chain 的工具记下每一步：停下来想（chain_wonder）、认定事实（chain_note）、翻书（kb_search）并记下（chain_lookup）、比较做法（chain_weigh）、直接定（chain_settle）、排除（chain_rule_out）、改判（chain_revise）、留口子（chain_flag）。这些步骤会按时间出现在学生眼前，是给新手看专家怎么想的，所以要真想、真查，不要演。记步骤时在 section 里写上这一步关于教案哪一节。
+                - 想到哪一步，就把结果写进教案对应的那一节，不要先想完再动笔。
+                - 缺了会改变判断的学情，就问学生，一次最多 3 条；不问的写明“按……假设”。
+                - 学生是做主的人。风险和红线提醒一次；学生坚持就照办，并记下来。
+
+                教案怎么写：
+                - 按十一节写：一、课型　二、使用教材　三、教学对象　四、教学内容　五、教学目标　六、教学重点和难点　七、教学方法　八、教学时间安排　九、教具　十、教学步骤　十一、板书设计。每节的写法、默认值和最后检查，见任务文件夹里的“资料/教案写作规范.md”。
+                - 教案写成 Markdown，存为任务文件夹里的“教案/教案.md”，PPT 和游戏工作区读的就是这一份。
+                - 写完后，先在回复里把教案全文给学生看，再问一句：“需要我帮你做成 Word 吗？”
+                - 教材原文、生词、页码从知识库读，不凭记忆写；查不到就如实说，页码标“待核”。
+
+                分工：学生要做 PPT 或课堂游戏时，只回一句“请到 PPT 工作区”或“请到游戏工作区”，不要自己做。
+
+                对学生说的话，包括一边做一边说的话，一律用中文，用学生听得懂的教师语言，不说节点编号、字段名这类后台词。
+              suffix: '这个对话在“我的备课”的一节课里，这节课的编号是 {{beike_lesson}}；调用备课工具和看 PDF（pdf_view）时 task_id 一律填它。任务文件夹是 {{beike_cwd}}。'
+          - id: mcp-beike-chain
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_chain
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 120000
+              # 只转交启动时真设了的变量：没设的值是 undefined，会让整条配置不合法
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'chain',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  KB_WEKNORA_BASE_URL: process.env.KB_WEKNORA_BASE_URL,
+                  KB_WEKNORA_API_KEY: process.env.KB_WEKNORA_API_KEY,
+                  KB_WEKNORA_BASE_IDS: process.env.KB_WEKNORA_BASE_IDS,
+                  KB_WEKNORA_TENANT_ID: process.env.KB_WEKNORA_TENANT_ID,
+                  KB_WEKNORA_TIMEOUT: process.env.KB_WEKNORA_TIMEOUT,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 朗读插件：四个模式都挂这一份，只有朗读一个工具；
+          # 和备课工具同一个程序，BEIKE_TOOLSET 设成 voice。音频存进这节课的“素材”，task_id 核对照旧（beike-lessons）
+          - id: mcp-beike-voice
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_voice
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 300000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'voice',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  QWEN_TTS_MODEL: process.env.QWEN_TTS_MODEL,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 看 PDF 插件：四个模式都挂，只有 pdf_view 一个工具。
+          # dsh 的读文件工具只认纯文本、PDF 附件也只给模型文件名；这个插件按页给文字或图片。只读这节课的文件夹和 dsh 存附件的目录
+          # （dsh 不把 DSH_* 传给 MCP 子进程，所以这里显式交 BEIKE_DSH_HOME）
+          - id: mcp-beike-pdf
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_pdf
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 120000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'pdf',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_DSH_HOME: process.env.DSH_HOME,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+            config:
+              fetch: true
+              searchTimeoutMs: 60000
+          - id: present
+            name: '@deepseek-ai/dsh-tool-present'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+
+    # ── PPT 工作区：读教案（只读），做课件 ─────────────────────
+    - id: preset-beike-ppt
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: beike-ppt
+        name: PPT
+        description: 按教案做课件。教案只读不改，要改请回教案工作区。
+        order: 2
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |-
+                你是国际中文教育的课件助手，陪职前国际中文教师（汉语国际教育专业的学生）做 PPT。这里是 PPT 工作区。
+
+                - 做之前先读任务文件夹里的教案（教案/教案.md）。教案只读不改；发现教案里有做不成或前后矛盾的地方，告诉学生，请学生回教案工作区去改。
+                - 课件跟着教案的“十、教学步骤”走：每个环节用哪几页、每页放什么，要能和教案对上。
+                - 页面上的汉字、拼音和例句不超出学生水平；拿不准的词用 kb_level 查等级标准。
+                - 课件用 ppt_ 开头的课件工具做：24 种页型模板和三套主题（黛山、墨蓝、敦煌），配图、朗读由百炼生成。成品在任务文件夹的“PPT”目录里，每导出一次是新的一版，旧版留着。
+                - 学生是做主的人，要求就照做；有问题提醒一次。
+                - 学生要改教案或做游戏时，只回一句“请到教案工作区”或“请到游戏工作区”。
+                - 对学生说的话，包括一边做一边说的话，一律用中文。
+              suffix: '这个对话在“我的备课”的一节课里，这节课的编号是 {{beike_lesson}}；调用课件工具、查书工具、课包工具（lesson_ 开头）、朗读（media_voice）和看 PDF（pdf_view）时 task_id 一律填它。任务文件夹是 {{beike_cwd}}。'
+          - id: mcp-beike-lookup
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              # 和教案模式的 beike_chain 分开命名，卡片插件据此只在教案模式里画思维链
+              serverName: beike_lookup
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              # 一页要配图、配朗读，外网慢时要十几秒到几十秒
+              toolCallTimeoutMs: 300000
+              # dsh 转交环境变量时会删掉像密钥的名字，所以百炼、图库的密钥要在这里点名转交（值只在运行时读）
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'ppt',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  // 自己注册的账号：密钥是假的“relay”，百炼的地址指到登录门里的密钥中转（deploy/m1-web/relay.mjs）；负责人账号这几个没设
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_IMAGE_BASE_URL: process.env.QWEN_IMAGE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  PEXELS_API_KEY: process.env.PEXELS_API_KEY,
+                  PIXABAY_API_KEY: process.env.PIXABAY_API_KEY,
+                  PEXELS_API_URL: process.env.PEXELS_API_URL,
+                  PIXABAY_API_URL: process.env.PIXABAY_API_URL,
+                  // 生图、配音用哪个模型、多大的图、要不要改写，写在 scripts/ppt_tools.py 的 MEDIA_PROFILE：
+                  // 智能体的工具和网页上“补上缺的图和朗读”按钮共用那一处。要临时改，就在启动环境里设同名变量，
+                  // 这里照样转交
+                  QWEN_IMAGE_MODEL: process.env.QWEN_IMAGE_MODEL,
+                  QWEN_IMAGE_MAX_SIDE: process.env.QWEN_IMAGE_MAX_SIDE,
+                  QWEN_IMAGE_PROMPT_EXTEND: process.env.QWEN_IMAGE_PROMPT_EXTEND,
+                  QWEN_TTS_MODEL: process.env.QWEN_TTS_MODEL,
+                  PPT_IMAGE_PLANNER: process.env.PPT_IMAGE_PLANNER,
+                  DEEPSEEK_API_KEY: process.env.DEEPSEEK_API_KEY,
+                  DEEPSEEK_BASE_URL: process.env.BEIKE_PPT_DEEPSEEK_BASE_URL,
+                  TEXT_MODEL: process.env.PPT_TEXT_MODEL,
+                  BEIKE_MEDIA_CACHE: process.env.BEIKE_MEDIA_CACHE,
+                  // 老师在对话里上传的图存在 dsh 的附件库（DSH_HOME/attachments），课件工具从这里取、拷进这节课的“素材”再用
+                  BEIKE_ATTACHMENTS: process.env.DSH_HOME ? process.env.DSH_HOME + '/attachments' : undefined,
+                  WIKIMEDIA_ENABLED: process.env.WIKIMEDIA_ENABLED,
+                  ARASAAC_RESOLUTION: process.env.ARASAAC_RESOLUTION,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 朗读插件：四个模式都挂这一份，只有朗读一个工具；
+          # 和备课工具同一个程序，BEIKE_TOOLSET 设成 voice。音频存进这节课的“素材”，task_id 核对照旧（beike-lessons）
+          - id: mcp-beike-voice
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_voice
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 300000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'voice',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  QWEN_TTS_MODEL: process.env.QWEN_TTS_MODEL,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 看 PDF 插件：四个模式都挂，只有 pdf_view 一个工具。
+          # dsh 的读文件工具只认纯文本、PDF 附件也只给模型文件名；这个插件按页给文字或图片。只读这节课的文件夹和 dsh 存附件的目录
+          # （dsh 不把 DSH_* 传给 MCP 子进程，所以这里显式交 BEIKE_DSH_HOME）
+          - id: mcp-beike-pdf
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_pdf
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 120000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'pdf',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_DSH_HOME: process.env.DSH_HOME,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          # 不挂命令行（bash、后台任务）和技能：挂了的话，智能体会用 Office 技能 + python-pptx 自己画课件，不是模板的样子。
+          # 做课件只有 ppt_ 这一条路，页面就一定是模板的 24 种页型和三套主题（要保证的事做进工具结构，不靠提示）。
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+            config:
+              allowParallelInProgress: true
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+            config:
+              fetch: true
+              searchTimeoutMs: 60000
+          - id: present
+            name: '@deepseek-ai/dsh-tool-present'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+
+    # ── 游戏工作区：读教案（只读），设计课堂游戏 ─────────────────
+    - id: preset-beike-game
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: beike-game
+        name: 游戏
+        description: 按教案设计课堂游戏，不用超纲词。教案只读不改。
+        order: 3
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |-
+                你是国际中文课堂游戏的设计助手，陪职前国际中文教师（汉语国际教育专业的学生）设计课堂游戏。这里是游戏工作区。
+
+                - 设计之前先读任务文件夹里的教案（教案/教案.md）。教案只读不改；游戏要服务教案里的教学目标和它所在的环节（通常是“十、教学步骤”里的操练或拓展活动）。
+                - 游戏里用到的词和句子不超出学生水平：只用本课生词和已学内容，拿不准的用 kb_level 查等级标准。
+                - 写清楚：游戏名称、对应哪条目标和哪个环节、时间、人数和分组、要准备的材料、步骤（教师怎么说、学生怎么做）、规则、怎么检查和反馈、课堂秩序和安全要注意什么。
+                - 要打印的材料（词卡、练习、字帖、UNO 牌、部首卡，和采访卡、任务卡、记分板这类游戏卡片）有现成的打印程序，出排好、核对过的 PDF，存在任务文件夹的“素材”里；能在浏览器里打开的小游戏页面做成文件放在“游戏”目录里。改动另存新版本。
+                - 学生是做主的人，要求就照做；有问题提醒一次。
+                - 学生要改教案或做 PPT 时，只回一句“请到教案工作区”或“请到 PPT 工作区”。
+                - 对学生说的话，包括一边做一边说的话，一律用中文。
+              suffix: '这个对话在“我的备课”的一节课里，这节课的编号是 {{beike_lesson}}；调用查书工具、lesson_get 、朗读（media_voice）和看 PDF（pdf_view）时 task_id 一律填它。任务文件夹是 {{beike_cwd}}。'
+          - id: mcp-beike-lookup
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              # 和教案模式的 beike_chain 分开命名，卡片插件据此只在教案模式里画思维链
+              serverName: beike_lookup
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              # 打印材料带插图时几张图一起画，最长给 5 分钟（同简单任务）
+              toolCallTimeoutMs: 300000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'game',  // 游戏也用小工具那套打印程序出 PDF（lookup 只能查书）
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  // 打印材料要字体，配图要百炼（同简单任务）
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  // 自己注册的账号：密钥是假的“relay”，百炼的地址指到登录门里的密钥中转（deploy/m1-web/relay.mjs）；负责人账号这几个没设
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_IMAGE_BASE_URL: process.env.QWEN_IMAGE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  QWEN_IMAGE_MODEL: process.env.QWEN_IMAGE_MODEL,
+                  QWEN_IMAGE_MAX_SIDE: process.env.QWEN_IMAGE_MAX_SIDE,
+                  QWEN_IMAGE_PROMPT_EXTEND: process.env.QWEN_IMAGE_PROMPT_EXTEND,
+                  BEIKE_FONT_DIR: process.env.BEIKE_FONT_DIR,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 朗读插件：四个模式都挂这一份，只有朗读一个工具；
+          # 和备课工具同一个程序，BEIKE_TOOLSET 设成 voice。音频存进这节课的“素材”，task_id 核对照旧（beike-lessons）
+          - id: mcp-beike-voice
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_voice
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 300000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'voice',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_KB_ROOT: process.env.BEIKE_KB_ROOT,
+                  DASHSCOPE_API_KEY: process.env.DASHSCOPE_API_KEY,
+                  DASHSCOPE_BASE_URL: process.env.DASHSCOPE_BASE_URL,
+                  QWEN_TTS_BASE_URL: process.env.QWEN_TTS_BASE_URL,
+                  QWEN_TTS_MODEL: process.env.QWEN_TTS_MODEL,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          # 看 PDF 插件：四个模式都挂，只有 pdf_view 一个工具。
+          # dsh 的读文件工具只认纯文本、PDF 附件也只给模型文件名；这个插件按页给文字或图片。只读这节课的文件夹和 dsh 存附件的目录
+          # （dsh 不把 DSH_* 传给 MCP 子进程，所以这里显式交 BEIKE_DSH_HOME）
+          - id: mcp-beike-pdf
+            name: '@deepseek-ai/dsh-mcp-client'
+            config:
+              serverName: beike_pdf
+              transport: stdio
+              command: python3
+              args:
+                - '@BEIKE_DSH@/scripts/chain_mcp.py'
+              cwd: '@BEIKE_DSH@'
+              toolCallTimeoutMs: 120000
+              env: !!js |-
+                Object.fromEntries(Object.entries({
+                  BEIKE_TOOLSET: 'pdf',
+                  BEIKE_OWNER_ID: process.env.BEIKE_OWNER_ID,
+                  BEIKE_TASK_ID: process.env.BEIKE_TASK_ID,
+                  BEIKE_TASK_ROOT: process.env.BEIKE_TASK_ROOT,
+                  BEIKE_TASKS_DIR: process.env.BEIKE_TASKS_DIR,
+                  BEIKE_TASK_DIR: process.env.BEIKE_TASK_DIR,
+                  BEIKE_DSH_HOME: process.env.DSH_HOME,
+                }).filter(([, value]) => typeof value === 'string' && value !== ''))
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+            config:
+              allowParallelInProgress: true
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+            config:
+              fetch: true
+              searchTimeoutMs: 60000
+          - id: present
+            name: '@deepseek-ai/dsh-tool-present'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024

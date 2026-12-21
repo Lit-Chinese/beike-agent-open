@@ -1,0 +1,1150 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "DC2",
+  "node_name": "进行教学分析",
+  "fixed_question": "本课进行的教学分析是什么？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [
+    {
+      "gate_id": "DC2.gate.content",
+      "question": "本课教学分析的对象是什么内容？",
+      "kind": "exclusive_route",
+      "routes": [
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC2.Q.hanzi"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC2.Q.phonetic"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC2.Q1"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "DC2.Q1",
+      "question": "本课的内容分析停在哪一层？",
+      "required": true,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC2.c01",
+          "label": "做法 DC2.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "DC2.Q1.scope.split",
+            "DC2.Q.scope.expand",
+            "DC2.Q.prereq"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC2.c02",
+          "label": "做法 DC2.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC2.Q1.seq.order",
+            "DC2.Q.vocab.order",
+            "DC2.Q.grammar.spread"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC2.c03",
+          "label": "做法 DC2.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC2.Q1.item.lens",
+            "DC2.Q.grammar.contrast.timing"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q2",
+      "question": "本课的难点从哪一侧定位？",
+      "required": true,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "orthogonal_to": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC2.c04",
+          "label": "做法 DC2.Q2-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC2.Q2.mat.mismatch"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC2.c05",
+          "label": "做法 DC2.Q2-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC2.Q2.err.attribution"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q3",
+      "question": "实施前还要把哪些设计拿出来审一遍？",
+      "required": false,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "orthogonal_to": "DC2.Q1",
+      "select": "multi",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC2.c06",
+          "label": "做法 DC2.Q3-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "DC2.Q3.act.type"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC2.c07",
+          "label": "做法 DC2.Q3-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC2.c08",
+          "label": "做法 DC2.Q3-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC2.Q3.media.failure"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.hanzi",
+      "question": "本课要教的字按什么标准选出来？",
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "gated_by": "DC2.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "DC2.c09",
+      "spawns": [
+        "DC2.Q.hanzi.ratio",
+        "DC2.Q.hanzi.grain"
+      ],
+      "options": [
+        {
+          "label": "做法 DC2.Q.hanzi-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "scope_load",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.phonetic",
+      "question": "语音内容按什么单位组织序列？",
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "gated_by": "DC2.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "DC2.c10",
+      "guard": {
+        "kind": "level_boundary",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "label": "做法 DC2.Q.phonetic-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c10",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.phonetic-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c10",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q1.seq.order.f13",
+      "question": "本课生词的组织与排列依据",
+      "required": false,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC2.Q1.seq.order.f13-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.seq.order.f13-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.seq.order.f13-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.seq.order.f13-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.phonetic.f14",
+      "question": "一组易混音在什么时候放到一起对比？",
+      "required": false,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC2.Q.phonetic.f14-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.phonetic.f14-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q1.f14",
+      "question": "学生临场问到本课目标之外的内容，处置到哪一档？",
+      "required": false,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC2.Q1.f14-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.f14-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.f14-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q2.writing.grain",
+      "question": "写作水平停滞时，这一轮的着力点放在词句准确性上，还是放在篇章引导上？",
+      "required": false,
+      "level": 2,
+      "parent": "DC2.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC2.Q2.writing.grain-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.writing.grain-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "DC2.Q1.scope.split",
+      "question": "按什么把本课内容切开？",
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c01",
+      "options": [
+        {
+          "label": "做法 DC2.Q1.scope.split-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.scope.split-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.scope.split-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.scope.split-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.scope.split-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q1.seq.order",
+      "question": "生词、语法、课文按什么顺序推进？",
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c02",
+      "options": [
+        {
+          "label": "做法 DC2.Q1.seq.order-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.seq.order-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.seq.order-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c02",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q1.item.lens",
+      "question": "从哪个角度拆这个语言点？",
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c03",
+      "options": [
+        {
+          "label": "做法 DC2.Q1.item.lens-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.item.lens-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.item.lens-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.item.lens-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q1.item.lens-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c03",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q2.mat.mismatch",
+      "question": "材料难度与学生水平不匹配时，改哪一头？",
+      "level": 3,
+      "parent_q": "DC2.Q2",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c04",
+      "options": [
+        {
+          "label": "做法 DC2.Q2.mat.mismatch-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.mat.mismatch-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.mat.mismatch-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.mat.mismatch-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c04",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q2.err.attribution",
+      "question": "偏误先往哪一侧查？",
+      "level": 3,
+      "parent_q": "DC2.Q2",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c05",
+      "options": [
+        {
+          "label": "做法 DC2.Q2.err.attribution-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.err.attribution-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.err.attribution-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q2.err.attribution-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c05",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q3.act.type",
+      "question": "本次活动是复练型还是激活型？",
+      "level": 3,
+      "parent_q": "DC2.Q3",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c06",
+      "options": [
+        {
+          "label": "做法 DC2.Q3.act.type-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q3.act.type-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c06",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q3.media.failure",
+      "question": "设备或多媒体出问题时走哪条路？",
+      "level": 3,
+      "parent_q": "DC2.Q3",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c08",
+      "options": [
+        {
+          "label": "做法 DC2.Q3.media.failure-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c08",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q3.media.failure-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c08",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q3.media.failure-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c08",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.hanzi.ratio",
+      "question": "认、写、打各占多大比例？",
+      "level": 2,
+      "orthogonal_to": "DC2.Q.hanzi",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c09",
+      "options": [
+        {
+          "label": "做法 DC2.Q.hanzi.ratio-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi.ratio-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi.ratio-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi.ratio-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.hanzi.grain",
+      "question": "字形分析从哪一级入手、规则讲到多细？",
+      "level": 2,
+      "orthogonal_to": "DC2.Q.hanzi",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "DC2.c09",
+      "options": [
+        {
+          "label": "做法 DC2.Q.hanzi.grain-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi.grain-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi.grain-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.hanzi.grain-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "scope_load",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC2.c09",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.phonetic.effort",
+      "question": "各个音素的讲练投入怎么分？",
+      "required": false,
+      "level": 3,
+      "parent_q": "DC2.Q.phonetic",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC2.Q.phonetic.effort-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.phonetic.effort-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.scope.expand",
+      "question": "本课内容往外扩到什么边界？",
+      "required": false,
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC2.Q.scope.expand-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.scope.expand-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.scope.expand-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.scope.expand-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.prereq",
+      "question": "已学过的和还缺的先决内容怎么处理？",
+      "required": false,
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC2.Q.prereq-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.prereq-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.vocab.order",
+      "question": "本课生词按什么排列？",
+      "required": false,
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC2.Q.vocab.order-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.vocab.order-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.vocab.order-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.vocab.order-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.grammar.spread",
+      "question": "规则讲练是集中还是分散？",
+      "required": false,
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC2.Q.grammar.spread-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.grammar.spread-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC2.Q.grammar.contrast.timing",
+      "question": "近义语法什么时候拿出来辨析？",
+      "required": false,
+      "level": 3,
+      "parent_q": "DC2.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC2.Q.grammar.contrast.timing-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC2.Q.grammar.contrast.timing-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

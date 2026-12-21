@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__ · VR 场景</title>
+<!-- 备课智能体“VR 场景课件”（scripts/vr_scene.py）做的：一个文件就能打开，图片、three.js 都在里面，不联网。
+     互动是写好的几块积木（scripts/vr_activities.py）：观察、探索、对话、小测、连词成句、选词填空、购物、挑战。 -->
+<style>
+  :root { --gold: #f2b632; --ink: #1f2a33; --panel: rgba(18, 28, 36, .82); --ok: #4caf7d; --bad: #e5675a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; color: #fff; user-select: none; }
+  button { font: inherit; }
+  #stage { position: fixed; inset: 0; cursor: grab; }
+  #stage.dragging { cursor: grabbing; }
+  .glass { background: var(--panel); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; }
+  #title { position: fixed; left: 16px; top: 16px; padding: 10px 14px; max-width: 30vw; }
+  #title small { display: block; font-size: 11px; letter-spacing: 2px; color: #b9c6cf; }
+  #title b { font-size: 17px; }
+  #title .meta { margin-top: 4px; font-size: 13px; color: var(--gold); }
+  #steps { position: fixed; left: 50%; top: 16px; transform: translateX(-50%); display: flex; gap: 2px; padding: 4px; max-width: calc(100vw - 2 * min(30vw, 260px) - 90px); overflow-x: auto; }
+  #steps button { flex: none; border: 0; border-radius: 9px; padding: 7px 12px; font-size: 14px; color: #cfd8de; background: transparent; cursor: pointer; white-space: nowrap; }
+  #steps button.on { background: #fff; color: var(--ink); font-weight: 600; }
+  #steps button .n { display: inline-block; width: 18px; height: 18px; line-height: 18px; border-radius: 50%; background: rgba(255,255,255,.18); font-size: 11px; margin-right: 6px; text-align: center; }
+  #steps button.on .n { background: var(--gold); color: var(--ink); }
+  #steps button.done .n { background: var(--ok); color: #fff; }
+  #tools { position: fixed; right: 16px; top: 16px; display: flex; flex-direction: column; gap: 6px; }   /* 竖着放在右边，不跟步骤条抢地方 */
+  #tools button { width: 38px; height: 38px; border: 0; border-radius: 10px; background: var(--panel); color: #fff; font-size: 15px; cursor: pointer; }
+  #tools button.on { background: var(--gold); color: var(--ink); }
+  .spot { position: fixed; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; cursor: pointer; transition: opacity .2s; }
+  .spot .dot { width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: var(--ink); font-weight: 700; display: grid; place-items: center; animation: pulse 2s infinite, breathe 2s ease-in-out infinite; }
+  .spot.seen .dot { background: #fff; animation: breathe 3.2s ease-in-out infinite; box-shadow: 0 0 10px 2px rgba(255,255,255,.55); }
+  .spot:hover .dot { transform: scale(1.18); animation-play-state: paused; }
+  .spot .tag { margin-top: 6px; padding: 3px 9px; border-radius: 8px; background: var(--panel); font-size: 13px; white-space: nowrap; }
+  .spot .tag:empty, .spot.target .tag { display: none; }
+  .spot.hidden { opacity: 0; pointer-events: none; }
+  .spot.target .dot { background: #fff; color: transparent; animation: none; width: 22px; height: 22px; opacity: .55; }
+  .spot.guide::before { content: "▼"; position: absolute; top: -34px; color: var(--gold); font-size: 22px; animation: bounce 1s infinite; text-shadow: 0 2px 4px #000; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(242,182,50,.7); } 70% { box-shadow: 0 0 0 14px rgba(242,182,50,0); } 100% { box-shadow: 0 0 0 0 rgba(242,182,50,0); } }
+  @keyframes breathe { 0%, 100% { transform: scale(1); filter: brightness(1); } 50% { transform: scale(1.12); filter: brightness(1.18) drop-shadow(0 0 6px rgba(242,182,50,.9)); } }
+  #compass { position: fixed; right: 8px; bottom: 16px; width: 56px; height: 56px; cursor: pointer; filter: drop-shadow(0 1px 3px #000a); }
+  #compass .ring { fill: var(--panel); stroke: rgba(255,255,255,.35); stroke-width: 1.5; }
+  #compass .cone { fill: rgba(242,182,50,.45); }
+  #compass .front { fill: #fff; font-size: 9px; text-anchor: middle; }
+  #compass .d { fill: var(--gold); } #compass .d.seen { fill: #fff; } #compass .d.guide { fill: var(--ok); }
+  @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  #task { position: fixed; left: 16px; bottom: 16px; width: min(440px, calc(100% - 32px)); padding: 14px 16px; }
+  #task .k { font-size: 11px; letter-spacing: 2px; color: var(--gold); }
+  #task .t { font-size: 15px; margin: 6px 0 8px; line-height: 1.5; }
+  #task .bar { height: 6px; background: rgba(255,255,255,.15); border-radius: 3px; overflow: hidden; }
+  #task .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s; }
+  .btn { margin-top: 10px; margin-right: 6px; border: 0; border-radius: 8px; padding: 8px 14px; font-size: 14px; background: var(--gold); color: var(--ink); cursor: pointer; }
+  .btn.ghost { background: rgba(255,255,255,.14); color: #fff; }
+  #card { position: fixed; right: 66px; bottom: 16px; width: min(340px, calc(100% - 32px)); padding: 18px; display: none; z-index: 12; }   /* 盖在圆点上面 */
+  #card .hz { font-size: 44px; font-weight: 700; letter-spacing: 4px; }
+  #card .py { font-size: 20px; color: var(--gold); margin: 2px 0 4px; }
+  #card .en { color: #b9c6cf; font-size: 14px; }
+  .line { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: rgba(255,255,255,.07); cursor: pointer; }
+  .line .s { font-size: 17px; }
+  .p { font-size: 13px; color: #b9c6cf; }
+  #card .m3d { position: relative; height: 170px; margin: 10px 0 4px; border-radius: 10px; background: radial-gradient(circle at 50% 40%, #f6f8fa, #c9d4dc); cursor: grab; touch-action: none; overflow: hidden; }
+  #card .m3d canvas { display: block; width: 100%; height: 100%; }
+  #card .m3d .tip { position: absolute; left: 8px; bottom: 6px; font-size: 11px; color: #5d6b75; pointer-events: none; }
+  body.big #card .m3d { height: 220px; }
+  #card .close { position: absolute; right: 12px; top: 10px; cursor: pointer; color: #b9c6cf; }
+  .speak { display: inline-block; margin-left: 8px; cursor: pointer; font-size: 18px; }
+  #toast { position: fixed; left: 50%; top: 110px; transform: translateX(-50%); padding: 8px 16px; display: none; font-size: 15px; z-index: 30; }
+  #hint { position: fixed; left: 50%; top: 66px; transform: translateX(-50%); font-size: 12px; color: #fffd; text-shadow: 0 1px 3px #000; white-space: nowrap; }
+  #coord { position: fixed; pointer-events: none; padding: 3px 8px; border-radius: 6px; background: #000c; font-size: 12px; display: none; z-index: 40; }
+  /* 弹窗 */
+  #modal { position: fixed; inset: 0; display: none; place-items: center; background: rgba(0,0,0,.45); z-index: 20; }
+  #modal.open { display: grid; }
+  #modal .box { width: min(560px, calc(100% - 32px)); max-height: 82vh; overflow: auto; padding: 22px; animation: popin .25s ease-out; }
+  #modal h3 { margin: 0 0 12px; font-size: 18px; color: var(--gold); }
+  #modal .x { float: right; cursor: pointer; color: #b9c6cf; }
+  @keyframes popin { from { transform: scale(.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .shake { animation: shake .35s; }
+  @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+  .zh { font-size: 18px; } .zh + .p { margin-top: 2px; }
+  .choice { display: block; width: 100%; text-align: left; margin-top: 8px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); color: #fff; cursor: pointer; }
+  .choice.right { background: rgba(76,175,125,.35); border-color: var(--ok); }
+  .choice.wrong { background: rgba(229,103,90,.3); border-color: var(--bad); }
+  .bubble { margin: 10px 0; padding: 10px 12px; border-radius: 12px; max-width: 85%; background: rgba(255,255,255,.1); }
+  .bubble.me { margin-left: auto; background: rgba(242,182,50,.22); border: 1px dashed var(--gold); }
+  .bubble .who { font-size: 12px; color: #b9c6cf; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; min-height: 44px; padding: 8px; border-radius: 10px; }
+  .chips.slot { background: rgba(255,255,255,.08); border: 1px dashed rgba(255,255,255,.3); }
+  .chip { padding: 8px 12px; border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; font-size: 17px; text-align: center; }
+  .chip .p { color: #5b6b75; font-size: 11px; }
+  .chip.used { opacity: .25; pointer-events: none; }
+  .blank { display: inline-block; min-width: 52px; border-bottom: 2px solid var(--gold); text-align: center; color: var(--gold); }
+  #basket { position: fixed; right: 66px; top: 66px; width: 250px; padding: 12px 14px; display: none; font-size: 14px; z-index: 12; }
+  #basket .row { display: flex; justify-content: space-between; margin-top: 4px; }
+  #basket .ok { color: var(--ok); } #basket .miss { color: #b9c6cf; }
+  .stepper { display: flex; align-items: center; gap: 14px; margin: 14px 0; font-size: 22px; }
+  .stepper button { width: 40px; height: 40px; border-radius: 50%; border: 0; font-size: 22px; cursor: pointer; }
+  .money { font-size: 22px; width: 120px; padding: 6px 10px; border-radius: 8px; border: 0; }
+  .cert { text-align: center; } .cert .big { font-size: 46px; color: var(--gold); }
+  .burst { position: fixed; pointer-events: none; font-size: 22px; z-index: 50; animation: fly 1s ease-out forwards; }
+  @keyframes fly { to { transform: translate(var(--dx), var(--dy)) rotate(240deg); opacity: 0; } }
+  body.big #card .hz { font-size: 60px; } body.big .zh, body.big .line .s { font-size: 24px; } body.big #task .t { font-size: 19px; } body.big .chip { font-size: 22px; }
+  @media (max-width: 720px) {
+    #title { padding: 6px 10px; max-width: 34vw; } #title b { font-size: 14px; } #title small { display: none; }
+    #steps { top: 64px; max-width: 92vw; } #steps button { padding: 6px 8px; font-size: 13px; }
+    #tools button { width: 30px; height: 30px; font-size: 13px; } #tools { gap: 3px; right: 8px; } #card, #basket { right: 46px; }
+    #hint { display: none; } #card .hz { font-size: 34px; } #basket { top: 108px; width: 200px; }
+    #compass { width: 40px; height: 40px; right: 4px; }
+  }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="title" class="glass"><small>VR 场景课件</small><b id="titleText"></b><div class="meta"><span id="stars">★ 0</span> <span id="clock"></span></div></div>
+<div id="steps" class="glass"></div>
+<div id="tools">
+  <button id="auto" title="自动环视">⟲</button>
+  <button id="zin" title="放大">＋</button>
+  <button id="zout" title="缩小">－</button>
+  <button id="reset" title="复位">⌂</button>
+  <button id="tpy" title="显示拼音">拼</button>
+  <button id="ten" title="显示英文">EN</button>
+  <button id="tbig" title="投影用大字">大</button>
+  <button id="voice" class="on" title="朗读和音效">🔊</button>
+  <button id="pin" title="看位置（老师调整圆点用）">📍</button>
+  <button id="tfx" title="动效：纵深、飘云、光点（电脑卡就关掉）">✨</button>
+  <button id="full" title="全屏">⛶</button>
+</div>
+<div id="task" class="glass"><div class="k"></div><div class="t"></div><div class="bar"><i></i></div><div class="acts"></div></div>
+<div id="card" class="glass"><span class="close">✕</span><div class="body"></div></div>
+<div id="basket" class="glass"></div>
+<div id="modal"><div class="box glass"></div></div>
+<div id="toast" class="glass"></div>
+<div id="coord"></div>
+<svg id="compass" viewBox="-30 -30 60 60" aria-label="朝向"><title>朝向：黄色扇形是现在看的方向，点一下转回正前方</title>
+  <circle class="ring" r="28"/><g class="view"><path class="cone" d="M0 0 L-12 -24 A27 27 0 0 1 12 -24 Z"/></g><g class="dots"></g><text class="front" y="-17">前</text></svg>
+<div id="hint"></div>
+<script>/*THREE*/</script>
+<script>window.SCENE_IMAGE = "/*IMAGE*/"; window.SCENE_DEPTH = "/*DEPTH*/";</script>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent)
+const PY = DATA.pinyin || {}
+const SET = Object.assign({ show_pinyin: true, show_english: true, big_text: false, timer: false, guide: true, effects: true }, DATA.settings || {})
+if (window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches) SET.effects = false   // 系统设了“减少动态效果”：不晃不飘
+document.getElementById('titleText').textContent = DATA.title
+document.title = DATA.title + ' · VR 场景'
+const $ = s => document.querySelector(s)
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
+function zh(text, cls) {   // 一段中文，下面一行拼音（老师关了拼音就不显示）
+  const box = el('div', cls || ''); box.appendChild(el('div', 'zh', text))
+  const p = SET.show_pinyin && PY[text]; if (p) box.appendChild(el('div', 'p', p))
+  return box
+}
+
+// ── 场景：左右接得上的 2:1 图铺成一整圈（360°×180°），接不上的老图铺成 180°×90° 的半球，从里面看 ──
+const WRAP = !!DATA.wrap
+const H_SPAN = WRAP ? 2 * Math.PI : Math.PI, V_SPAN = WRAP ? Math.PI : Math.PI / 2
+const FOV0 = WRAP ? 90 : 70, FOV_MIN = WRAP ? 40 : 30, FOV_MAX = WRAP ? 105 : 90   // 一整圈时同一张图摊得更开，默认看宽一点
+$('#hint').textContent = (WRAP ? '按住拖动转一整圈' : '按住拖动环顾四周') + " · 滚轮放大缩小 · 点黄色圆点"
+const stage = $('#stage')
+const renderer = new THREE.WebGLRenderer({ antialias: true })
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+stage.appendChild(renderer.domElement)
+const scene = new THREE.Scene()
+const camera = new THREE.PerspectiveCamera(70, 1, 0.1, 100)
+const R = 10, PHI0 = -Math.PI / 2 - H_SPAN / 2, THETA0 = Math.PI / 2 - V_SPAN / 2   // 图的正中间在正前方
+const tex = new THREE.TextureLoader().load(window.SCENE_IMAGE)
+if ('colorSpace' in tex) tex.colorSpace = THREE.SRGBColorSpace; else tex.encoding = THREE.sRGBEncoding
+const HAS_DEPTH = !!(DATA.depth && window.SCENE_DEPTH)
+// 三次元（写实照片）：光点在照片里像镜头上的灰，少放、放淡；画的软云盖在真天空上显假，不飘云
+const PHOTO = DATA.style === '三次元'
+const dome = new THREE.Mesh(new THREE.SphereGeometry(R, HAS_DEPTH ? 256 : WRAP ? 128 : 96, HAS_DEPTH ? 128 : WRAP ? 64 : 48, PHI0, H_SPAN, THETA0, V_SPAN),
+  new THREE.MeshBasicMaterial({ map: tex, side: THREE.BackSide }))
+dome.scale.x = -1
+scene.add(dome)
+function dirOf(u, v) { const phi = PHI0 + u * H_SPAN, theta = THETA0 + v * V_SPAN; return new THREE.Vector3(R * Math.cos(phi) * Math.sin(theta), R * Math.cos(theta), R * Math.sin(phi) * Math.sin(theta)) }
+
+// ── 纵深（转动视角时近处的东西移动得比远处快）：深度图（白近黑远）把球面推近拉远，镜头再轻轻晃 ──
+// 深度图是 vr_scene.py 让 wan2.7-image 画的；没有就是平的球面，只剩光点有远近
+const NEAR = 3   // 最白（最近）的地方离镜头 R/(1+NEAR)＝2.5，最黑（天空）在 R＝10
+let depthPx = null, depthW = 0, depthH = 0, sky = 0
+function depthAt(u, v) {
+  if (!depthPx) return 0
+  const x = Math.min(depthW - 1, Math.max(0, Math.round(u * (depthW - 1)))), y = Math.min(depthH - 1, Math.max(0, Math.round(v * (depthH - 1))))
+  return depthPx[(y * depthW + x) * 4] / 255
+}
+const distAt = (u, v) => R / (1 + NEAR * depthAt(u, v))
+if (HAS_DEPTH) {
+  const img = new Image()
+  img.onload = () => {
+    const cv = document.createElement('canvas'); cv.width = depthW = img.width; cv.height = depthH = img.height
+    const ctx = cv.getContext('2d'); if (!ctx) return
+    ctx.drawImage(img, 0, 0); depthPx = ctx.getImageData(0, 0, depthW, depthH).data
+    const pos = dome.geometry.attributes.position, uv = dome.geometry.attributes.uv
+    for (let i = 0; i < pos.count; i++) {
+      const k = distAt(uv.getX(i), 1 - uv.getY(i)) / R
+      pos.setXYZ(i, pos.getX(i) * k, pos.getY(i) * k, pos.getZ(i) * k)
+    }
+    pos.needsUpdate = true; dome.geometry.computeBoundingSphere()
+    for (const s of spots) s.pos = dirOf(s.x / 100, s.y / 100).multiplyScalar(distAt(s.x / 100, s.y / 100) / R)   // 圆点贴在东西上
+    let n = 0, far = 0   // 上面三分之一几乎全黑：露天（有天空）——飘云
+    for (let y = 0; y < depthH / 3; y += 4) for (let x = 0; x < depthW; x += 4) { n++; if (depthPx[(y * depthW + x) * 4] < 16) far++ }
+    sky = far / n
+    if (sky > 0.25 && !PHOTO) makeClouds()
+  }
+  img.src = window.SCENE_DEPTH
+}
+
+// ── 动效：光点（离镜头近，转起来比画面挪得多）、天上飘云、阳光时明时暗 ──────────────
+const fx = { cam: new THREE.Vector3(), mouse: { x: 0, y: 0 }, prevYaw: 0, swing: 0, t0: performance.now(), clouds: null, motes: null }
+addEventListener('pointermove', e => { fx.mouse.x = e.clientX / innerWidth * 2 - 1; fx.mouse.y = e.clientY / innerHeight * 2 - 1 })
+function softDot() {
+  const cv = document.createElement('canvas'); cv.width = cv.height = 64
+  const ctx = cv.getContext('2d'); if (!ctx) return null
+  const g = ctx.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,250,230,1)'); g.addColorStop(0.4, 'rgba(255,240,200,.5)'); g.addColorStop(1, 'rgba(255,240,200,0)')
+  ctx.fillStyle = g; ctx.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(cv)
+}
+function makeMotes() {
+  const n = PHOTO ? 60 : 160, p = new Float32Array(n * 3), seed = new Float32Array(n)
+  for (let i = 0; i < n; i++) {   // 散在镜头周围 1.2—6 远的一圈里，高低在眼睛上下
+    const a = Math.random() * Math.PI * 2, r = 1.2 + Math.random() * 4.8
+    p[i * 3] = Math.cos(a) * r; p[i * 3 + 1] = -1.2 + Math.random() * 3; p[i * 3 + 2] = Math.sin(a) * r; seed[i] = Math.random() * 100
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3))
+  const m = new THREE.PointsMaterial({ size: PHOTO ? 0.06 : 0.09, map: softDot(), transparent: true, opacity: PHOTO ? 0.4 : 0.85, depthWrite: false, sizeAttenuation: true, color: 0xfff3d6 })
+  const pts = new THREE.Points(g, m); scene.add(pts); fx.motes = { pts, seed, base: p.slice() }
+}
+function makeClouds() {
+  const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 256
+  const ctx = cv.getContext('2d'); if (!ctx) return
+  for (let i = 0; i < 70; i++) {   // 一团团软白云，左右首尾相接（画两遍错开一整宽）
+    const x = Math.random() * 1024, y = 40 + Math.random() * 150, r = 20 + Math.random() * 60
+    for (const dx of [0, -1024, 1024]) {
+      const g = ctx.createRadialGradient(x + dx, y, 0, x + dx, y, r); g.addColorStop(0, 'rgba(255,255,255,.55)'); g.addColorStop(1, 'rgba(255,255,255,0)')
+      ctx.fillStyle = g; ctx.fillRect(x + dx - r, y - r, r * 2, r * 2)
+    }
+  }
+  const tex2 = new THREE.CanvasTexture(cv); tex2.wrapS = THREE.RepeatWrapping
+  const m = new THREE.MeshBasicMaterial({ map: tex2, transparent: true, depthWrite: false, side: THREE.BackSide, opacity: 0.8 })
+  // 比天空近一点（R×0.97）：比它近的摊位、人会把云挡住，云只飘在天上
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(R * 0.97, 64, 16, PHI0, H_SPAN, 0, Math.PI * 0.42), m)
+  mesh.scale.x = -1; mesh.visible = SET.effects; scene.add(mesh); fx.clouds = { mesh, tex: tex2 }
+}
+makeMotes()
+function effectsOn(on) { if (fx.motes) fx.motes.pts.visible = on; if (fx.clouds) fx.clouds.mesh.visible = on; if (!on) fx.cam.set(0, 0, 0) }
+effectsOn(SET.effects)
+function stepEffects(now, dt, dir) {
+  if (!SET.effects) { camera.position.set(0, 0, 0); dome.material.color?.setScalar?.(1); return }
+  const t = (now - fx.t0) / 1000
+  // 镜头轻轻晃：跟着鼠标（像探头看）、跟着转动（往转的反方向甩一点）、没人动时慢慢“呼吸”。有深度时幅度大些
+  const amp = HAS_DEPTH && depthPx ? 0.15 : 0.08   // 再大近处会被拉出一道道（0.38 就会）
+  const dyaw = WRAP ? turn(yaw - fx.prevYaw) : yaw - fx.prevYaw; fx.prevYaw = yaw
+  fx.swing += (THREE.MathUtils.clamp(-dyaw * 25, -1, 1) - fx.swing) * 0.08
+  const right = new THREE.Vector3(-dir.z, 0, dir.x).normalize()
+  const side = THREE.MathUtils.clamp(fx.mouse.x * 0.6 + fx.swing + Math.sin(t * 0.35) * 0.15, -1, 1) * amp
+  const lift = (-fx.mouse.y * 0.35 + Math.sin(t * 0.5) * 0.1) * amp
+  fx.cam.lerp(new THREE.Vector3(right.x * side, lift, right.z * side), 0.05)
+  camera.position.copy(fx.cam)
+  if (fx.motes) {   // 光点慢慢飘（露天往下落一点，屋里就浮着）
+    const a = fx.motes.pts.geometry.attributes.position, b = fx.motes.base, s = fx.motes.seed
+    for (let i = 0; i < s.length; i++) {
+      a.array[i * 3] = b[i * 3] + Math.sin(t * 0.3 + s[i]) * 0.25
+      a.array[i * 3 + 1] = sky > 0.25 ? ((b[i * 3 + 1] - t * 0.08 + s[i]) % 3 + 3) % 3 - 1.2 : b[i * 3 + 1] + Math.sin(t * 0.5 + s[i] * 2) * 0.15
+      a.array[i * 3 + 2] = b[i * 3 + 2] + Math.cos(t * 0.25 + s[i]) * 0.25
+    }
+    a.needsUpdate = true
+  }
+  if (fx.clouds) fx.clouds.tex.offset.x = (t * 0.004) % 1
+  if (sky > 0.25) dome.material.color?.setScalar?.(0.96 + Math.sin(t * 0.21) * 0.03 + Math.sin(t * 0.57) * 0.015)   // 云飘过去，阳光时明时暗
+}
+
+// 转动手感照 Photo Sphere Viewer 的做法（MIT，没搬它的代码）：松手带惯性、缩放平滑、开场转一圈
+let yaw = 0, pitch = -0.08, fov = FOV0, fovGoal = FOV0, auto = false, autoDir = 1, glide = null, spin = null, intro = null
+const turn = a => Math.atan2(Math.sin(a), Math.cos(a))   // 角度归到 -π—π：一整圈时往近的那边转
+function limits() {
+  const vf = THREE.MathUtils.degToRad(fov), hf = 2 * Math.atan(Math.tan(vf / 2) * camera.aspect)
+  return { yaw: WRAP ? Infinity : Math.max(0, H_SPAN / 2 - hf / 2), pitch: Math.max(0, V_SPAN / 2 - vf / 2) }
+}
+function clampView() {
+  const l = limits()
+  yaw = WRAP ? turn(yaw) : THREE.MathUtils.clamp(yaw, -l.yaw, l.yaw); pitch = THREE.MathUtils.clamp(pitch, -l.pitch, l.pitch)
+}
+function maxFov() { return Math.min(FOV_MAX, THREE.MathUtils.radToDeg(Math.min(V_SPAN, 2 * Math.atan(Math.tan(Math.min(H_SPAN, Math.PI) / 2 * 0.98) / camera.aspect)))) }
+function applyFov() { camera.fov = fov; camera.updateProjectionMatrix(); clampView() }
+function resize() {
+  if (!innerWidth || !innerHeight) return   // 后台打开的标签页一开始没有大小：等它显示出来再算
+  renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight
+  fovGoal = Math.min(fovGoal, maxFov()); fov = Math.min(fov, maxFov()); applyFov()
+}
+addEventListener('resize', resize); resize()
+function still() { setAuto(false); glide = null; spin = null; intro = null }   // 学生自己动手了：自动的都停下
+let drag = null, pinch = null
+const touches = new Map()
+stage.addEventListener('pointerdown', e => {
+  touches.set(e.pointerId, { x: e.clientX, y: e.clientY }); still()
+  if (touches.size === 2) { const [a, b] = [...touches.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), fov: fovGoal }; drag = null; return }
+  drag = { x: e.clientX, y: e.clientY, t: performance.now(), vy: 0, vp: 0 }; stage.classList.add('dragging')
+})
+addEventListener('pointermove', e => {
+  showCoord(e)
+  if (touches.has(e.pointerId)) touches.set(e.pointerId, { x: e.clientX, y: e.clientY })
+  if (pinch && touches.size === 2) { const [a, b] = [...touches.values()]; zoomTo(pinch.fov * pinch.d / Math.max(20, Math.hypot(a.x - b.x, a.y - b.y))); return }
+  if (!drag) return
+  const k = THREE.MathUtils.degToRad(fov) / innerHeight, now = performance.now(), dt = Math.max(1, now - drag.t)
+  const dy = -(e.clientX - drag.x) * k, dp = (e.clientY - drag.y) * k
+  yaw += dy; pitch += dp; clampView()
+  drag.vy = drag.vy * 0.5 + dy / dt * 0.5; drag.vp = drag.vp * 0.5 + dp / dt * 0.5   // 最近几下的速度，松手时接着转
+  drag.x = e.clientX; drag.y = e.clientY; drag.t = now
+})
+function release(e) {
+  touches.delete(e.pointerId); if (touches.size < 2) pinch = null
+  if (drag && performance.now() - drag.t < 80 && Math.hypot(drag.vy, drag.vp) > 0.0002) spin = { y: THREE.MathUtils.clamp(drag.vy, -0.008, 0.008), p: THREE.MathUtils.clamp(drag.vp, -0.004, 0.004) }   // 甩得再快也不晕
+  drag = null; stage.classList.remove('dragging')
+}
+addEventListener('pointerup', release); addEventListener('pointercancel', release)
+stage.addEventListener('wheel', e => { intro = null; zoom(e.deltaY > 0 ? 5 : -5); e.preventDefault() }, { passive: false })
+function zoomTo(f) { fovGoal = THREE.MathUtils.clamp(f, FOV_MIN, Math.min(FOV_MAX, maxFov())) }
+function zoom(d) { zoomTo(fovGoal + d) }
+function setAuto(on) { auto = on; $('#auto').classList.toggle('on', on) }
+$('#auto').onclick = () => setAuto(!auto)
+$('#zin').onclick = () => zoom(-10)
+$('#zout').onclick = () => zoom(10)
+function home() { still(); glide = { yaw: 0, pitch: -0.08 }; zoomTo(FOV0) }
+$('#reset').onclick = home
+$('#compass').onclick = home
+$('#full').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()
+let soundOn = true
+$('#voice').onclick = e => { soundOn = !soundOn; e.currentTarget.classList.toggle('on', soundOn); window.speechSynthesis?.cancel() }
+function toggle(id, key, after) { const b = $(id); b.classList.toggle('on', SET[key]); b.onclick = () => { SET[key] = !SET[key]; b.classList.toggle('on', SET[key]); after?.() } }
+toggle('#tpy', 'show_pinyin', () => refresh())
+toggle('#ten', 'show_english', () => refresh())
+toggle('#tbig', 'big_text', () => document.body.classList.toggle('big', SET.big_text))
+toggle('#tfx', 'effects', () => effectsOn(SET.effects))
+document.body.classList.toggle('big', SET.big_text)
+
+// 镜头转到某个圆点（引导用）：慢慢转过去
+function focusOn(s) {
+  if (!s) return
+  const d = s.pos.clone().normalize(), l = limits(), y = Math.atan2(d.x, -d.z)
+  spin = null; glide = { yaw: WRAP ? y : THREE.MathUtils.clamp(y, -l.yaw, l.yaw), pitch: THREE.MathUtils.clamp(Math.asin(d.y), -l.pitch, l.pitch) }
+}
+
+// 老师调圆点用：打开后鼠标处显示它在图上的位置（横 x、竖 y，0—100）
+let pinOn = false
+$('#pin').onclick = e => { pinOn = !pinOn; e.currentTarget.classList.toggle('on', pinOn); $('#coord').style.display = 'none'; spots.forEach(tagOf) }
+const ray = new THREE.Raycaster()
+function showCoord(e) {
+  const box = $('#coord')
+  if (!pinOn) return
+  ray.setFromCamera({ x: e.clientX / innerWidth * 2 - 1, y: -(e.clientY / innerHeight) * 2 + 1 }, camera)
+  const hit = ray.intersectObject(dome)[0]
+  if (!hit || !hit.uv) { box.style.display = 'none'; return }
+  box.textContent = `x ${(hit.uv.x * 100).toFixed(0)}, y ${((1 - hit.uv.y) * 100).toFixed(0)}`
+  box.style.left = e.clientX + 14 + 'px'; box.style.top = e.clientY + 14 + 'px'; box.style.display = 'block'
+}
+
+// ── 声音：朗读用浏览器自带的中文语音，音效自己合成 ─────────────────────────
+function speak(text) {
+  if (!soundOn || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return
+  speechSynthesis.cancel()
+  const u = new SpeechSynthesisUtterance(text); u.lang = 'zh-CN'; u.rate = 0.8
+  const voice = speechSynthesis.getVoices().find(v => /zh[-_]CN/i.test(v.lang)); if (voice) u.voice = voice
+  speechSynthesis.speak(u)
+}
+let audio = null
+function tone(notes) {
+  if (!soundOn) return
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)()
+    notes.forEach(([f, t, d]) => { const o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = f; o.connect(g); g.connect(audio.destination); const s = audio.currentTime + t; g.gain.setValueAtTime(0.15, s); g.gain.exponentialRampToValueAtTime(0.001, s + d); o.start(s); o.stop(s + d) })
+  } catch { /* 没有声音设备 */ }
+}
+const sfx = { good: () => tone([[660, 0, .12], [880, .1, .2]]), bad: () => tone([[220, 0, .25]]), win: () => tone([[523, 0, .15], [659, .15, .15], [784, .3, .3]]) }
+function toast(text, ok) {
+  const t = $('#toast'); t.textContent = text; t.style.display = 'block'; t.style.color = ok ? '#7be3a7' : ok === false ? '#ffb4a8' : '#fff'
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = 'none', 1600)
+}
+function addStars(n, from) {
+  state.stars += n; $('#stars').textContent = '★ ' + state.stars
+  const r = (from || $('#stars')).getBoundingClientRect()
+  for (let i = 0; i < 6; i++) { const b = el('div', 'burst', '★'); b.style.left = r.left + r.width / 2 + 'px'; b.style.top = r.top + 'px'; b.style.color = '#f2b632'; b.style.setProperty('--dx', (Math.random() * 160 - 80) + 'px'); b.style.setProperty('--dy', (-60 - Math.random() * 80) + 'px'); document.body.appendChild(b); setTimeout(() => b.remove(), 1000) }
+}
+
+// ── 弹窗 ──────────────────────────────────────────────────────────
+function modal(title, body, onClose) {
+  const box = $('#modal .box'); box.innerHTML = ''
+  const x = el('span', 'x', '✕'); x.onclick = () => closeModal(); box.appendChild(x)
+  box.appendChild(el('h3', '', title)); box.appendChild(body)
+  $('#modal').classList.add('open'); modal.onClose = onClose
+  return box
+}
+function closeModal() { $('#modal').classList.remove('open'); const f = modal.onClose; modal.onClose = null; f?.() }
+$('#modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal() })
+function shake(node) { node.classList.remove('shake'); void node.offsetWidth; node.classList.add('shake') }
+const shuffled = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
+
+// ── 圆点 ──────────────────────────────────────────────────────────
+const spots = DATA.items.filter(it => it.x != null).map((it, i) => {
+  const node = el('div', 'spot'); node.innerHTML = `<div class="dot">${i + 1}</div><div class="tag"></div>`
+  document.body.appendChild(node)
+  const s = { ...it, n: i + 1, el: node, pos: dirOf(it.x / 100, it.y / 100), seen: false }
+  node.addEventListener('pointerdown', e => e.stopPropagation())
+  node.addEventListener('click', () => onSpot(s))
+  return s
+})
+const spotOf = hz => spots.find(s => s.hz === hz)
+for (const s of spots) {   // 指南针上一个小点一样东西：转一整圈时知道还有哪边没看
+  const d = s.pos.clone().normalize(), a = Math.atan2(d.x, -d.z)
+  const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle')
+  c.setAttribute('class', 'd'); c.setAttribute('r', '2.6'); c.setAttribute('cx', (21 * Math.sin(a)).toFixed(1)); c.setAttribute('cy', (-21 * Math.cos(a)).toFixed(1))
+  $('#compass .dots').appendChild(c); s.mark = c
+}
+function tagOf(s) { s.el.querySelector('.tag').textContent = pinOn ? `${s.hz} ${s.x.toFixed(0)}, ${s.y.toFixed(0)}` : (s.seen ? s.hz : '') }
+function placeSpots() {
+  const v = new THREE.Vector3()
+  for (const s of spots) {
+    v.copy(s.pos).project(camera)
+    s.el.style.left = ((v.x + 1) / 2 * innerWidth) + 'px'; s.el.style.top = ((1 - v.y) / 2 * innerHeight) + 'px'
+    s.el.classList.toggle('hidden', !(v.z < 1 && Math.abs(v.x) < 1.02 && Math.abs(v.y) < 1.02))
+    s.mark.setAttribute('class', 'd' + (s.el.classList.contains('guide') ? ' guide' : s.seen ? ' seen' : ''))
+  }
+  $('#compass .view').setAttribute('transform', `rotate(${THREE.MathUtils.radToDeg(yaw).toFixed(1)})`)
+}
+function guide(hz) { spots.forEach(s => s.el.classList.toggle('guide', SET.guide && s.hz === hz)); if (SET.guide && hz) focusOn(spotOf(hz)) }
+
+function wordCard(s, lines) {
+  const card = $('#card'), body = card.querySelector('.body'); body.innerHTML = ''
+  const head = el('div', 'hz'); head.appendChild(el('span', '', s.hz)); const sp = el('span', 'speak', '🔊'); sp.onclick = () => speak(s.hz); head.appendChild(sp); body.appendChild(head)
+  if (SET.show_pinyin) body.appendChild(el('div', 'py', s.pinyin))
+  if (SET.show_english && s.english) body.appendChild(el('div', 'en', s.english))
+  if (s.model && MODELS[s.model]) { const box = el('div', 'm3d'); box.appendChild(el('div', 'tip', '按住拖动，转着看')); body.appendChild(box); show3d(box, s.model) }
+  else hide3d()
+  for (const line of lines || []) {
+    const row = el('div', 'line'); row.appendChild(el('div', 's', line.text)); if (SET.show_pinyin) row.appendChild(el('div', 'p', line.pinyin))
+    row.onclick = () => { speak(line.text); state.heard.add(s.hz + '|' + line.text); refresh() }
+    body.appendChild(row)
+  }
+  card.style.display = 'block'
+}
+$('#card .close').onclick = () => { $('#card').style.display = 'none'; hide3d() }
+
+// ── 词卡里的三维物体（scripts/model_lib.py：Kenney 免费模型转成的小文件，顶点带颜色）──────────────
+// 一个小画布全课件共用：打开词卡时挂进去，转着看；关了就停，不占电脑
+const MODELS = DATA.models || {}
+let m3d = null
+function buildModel(m) {
+  const g = new THREE.BufferGeometry(), pal = m.c.map(h => new THREE.Color(h).convertSRGBToLinear()), col = new Float32Array(m.v.length * 3)
+  g.setAttribute('position', new THREE.Float32BufferAttribute(m.p.map(v => v / 1000), 3))
+  m.v.forEach((k, i) => { col[i * 3] = pal[k].r; col[i * 3 + 1] = pal[k].g; col[i * 3 + 2] = pal[k].b })
+  g.setAttribute('color', new THREE.BufferAttribute(col, 3)); g.setIndex(m.i)
+  let top = 0; for (let i = 1; i < m.p.length; i += 3) top = Math.max(top, m.p[i] / 1000)
+  const mesh = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.75, side: THREE.DoubleSide }))
+  mesh.userData.top = top
+  return mesh
+}
+function show3d(box, name) {
+  if (!m3d) {
+    const r = new THREE.WebGLRenderer({ antialias: true, alpha: true }); r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+    if ('outputColorSpace' in r) r.outputColorSpace = THREE.SRGBColorSpace; else r.outputEncoding = THREE.sRGBEncoding
+    const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(32, 2, 0.01, 50)
+    sc.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 0.95)); const sun = new THREE.DirectionalLight(0xffffff, 0.85); sun.position.set(2, 3, 2.5); sc.add(sun)
+    m3d = { r, sc, cam, mesh: null, name: null, yaw: 0.6, pitch: 0.18, spin: 0.008, drag: null, on: false }
+    const cv = r.domElement
+    cv.addEventListener('pointerdown', e => { e.stopPropagation(); m3d.drag = { x: e.clientX, y: e.clientY }; m3d.spin = 0; try { cv.setPointerCapture(e.pointerId) } catch { /* 没有真指针（测试）时不管 */ } })
+    cv.addEventListener('pointermove', e => { if (!m3d.drag) return; m3d.yaw += (e.clientX - m3d.drag.x) * 0.012; m3d.pitch = THREE.MathUtils.clamp(m3d.pitch + (e.clientY - m3d.drag.y) * 0.008, -0.6, 1.1); m3d.drag = { x: e.clientX, y: e.clientY } })
+    const up = () => { if (m3d.drag) { m3d.drag = null; setTimeout(() => { if (!m3d.drag) m3d.spin = 0.008 }, 2500) } }   // 松手一会儿又自己慢慢转
+    cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up)
+  }
+  if (m3d.name !== name) {
+    if (m3d.mesh) { m3d.sc.remove(m3d.mesh); m3d.mesh.geometry.dispose() }
+    m3d.mesh = buildModel(MODELS[name]); m3d.sc.add(m3d.mesh); m3d.name = name; m3d.yaw = 0.6; m3d.pitch = 0.18
+  }
+  box.appendChild(m3d.r.domElement); m3d.on = true
+  const w = box.clientWidth || 300, h = box.clientHeight || 170
+  m3d.r.setSize(w, h, false); m3d.cam.aspect = w / h; m3d.cam.updateProjectionMatrix()
+  if (!m3d.loop) { m3d.loop = true; requestAnimationFrame(tick3d) }
+}
+function hide3d() { if (m3d) m3d.on = false }
+function tick3d() {
+  if (!m3d.on || !m3d.r.domElement.isConnected) { m3d.loop = false; m3d.on = false; return }
+  m3d.yaw += m3d.spin
+  const h = m3d.mesh.userData.top, d = 2.1 + h * 0.6   // 模型最长边是 1，按高矮把镜头拉远一点
+  m3d.cam.position.set(Math.sin(m3d.yaw) * Math.cos(m3d.pitch) * d, h / 2 + Math.sin(m3d.pitch) * d, Math.cos(m3d.yaw) * Math.cos(m3d.pitch) * d)
+  m3d.cam.lookAt(0, h / 2, 0); m3d.r.render(m3d.sc, m3d.cam)
+  requestAnimationFrame(tick3d)
+}
+
+// ── 积木 ──────────────────────────────────────────────────────────
+const ACTS = DATA.activities
+const state = { step: 0, stars: 0, started: Date.now(), heard: new Set(), act: {}, finished: false }
+const B = {
+  observe: {
+    start(a, st) { st.seen = new Set() },
+    spot(a, st, s) { st.seen.add(s.hz); s.seen = true; tagOf(s); wordCard(s); speak(s.hz); return true },
+    task(a, st) { const n = st.seen.size; return { text: `找一找：画面里有 ${spots.length} 样东西，点黄色圆点，看看它们叫什么。（${n}/${spots.length}）`, p: n / spots.length, done: n === spots.length } },
+  },
+  explore: {
+    start(a, st) { st.talk = spots.filter(s => s.sentences && s.sentences.length) },
+    spot(a, st, s) { s.seen = true; tagOf(s); wordCard(s, s.sentences); speak(s.hz); return true },
+    task(a, st) {
+      const total = st.talk.reduce((n, s) => n + s.sentences.length, 0)
+      const heard = st.talk.reduce((n, s) => n + s.sentences.filter(l => state.heard.has(s.hz + '|' + l.text)).length, 0)
+      return { text: `听一听：点 ${st.talk.map(s => '“' + s.hz + '”').join('、')}，点开句子听一听。（${heard}/${total} 句）`, p: heard / total, done: heard === total }
+    },
+  },
+  dialogue: {
+    start(a, st) { st.done = false; guide(a.at) },
+    spot(a, st, s) { if (s.hz !== a.at) return false; openDialogue(a, st); return true },
+    task(a, st) { return { text: `对话：点“${a.at}”，${a.student ? '你演“' + a.student + '”，' : ''}把这段对话说一遍。`, p: st.done ? 1 : 0, done: st.done, act: st.done ? null : ['开始对话', () => openDialogue(a, st)] } },
+  },
+  quiz: {
+    start(a, st) { st.right = new Set(); const next = a.questions.find(q => q.at); guide(next && next.at) },
+    spot(a, st, s) { const i = a.questions.findIndex((q, k) => q.at === s.hz && !st.right.has(k)); if (i < 0) return false; openQuestion(a, st, i); return true },
+    task(a, st) {
+      const n = st.right.size, left = a.questions.map((q, i) => i).filter(i => !st.right.has(i)), free = left.filter(i => !a.questions[i].at)
+      const onSpots = [...new Set(left.filter(i => a.questions[i].at).map(i => a.questions[i].at))]
+      const text = `小测：${onSpots.length ? '点 ' + onSpots.map(h => '“' + h + '”').join('、') + ' 答题' : '答题'}。（${n}/${a.questions.length}）`
+      return { text, p: n / a.questions.length, done: !left.length, act: free.length ? ['答下一题', () => openQuestion(a, st, free[0])] : null }
+    },
+  },
+  order: {
+    start(a, st) { st.i = 0 },
+    task(a, st) { return { text: `连词成句：把词块排成一句话。（${st.i}/${a.sentences.length}）`, p: st.i / a.sentences.length, done: st.i >= a.sentences.length, act: st.i < a.sentences.length ? ['开始', () => openOrder(a, st)] : null } },
+  },
+  fill: {
+    start(a, st) { st.i = 0 },
+    task(a, st) { return { text: `选词填空：选一个词放进空里。（${st.i}/${a.items.length}）`, p: st.i / a.items.length, done: st.i >= a.items.length, act: st.i < a.items.length ? ['开始', () => openFill(a, st)] : null } },
+  },
+  shopping: {
+    start(a, st) { st.basket = {}; st.paid = false; renderBasket(a, st); $('#basket').style.display = 'block'; guide(a.list[0].at) },
+    spot(a, st, s) { openBuy(a, st, s); return true },
+    stop() { $('#basket').style.display = 'none' },
+    task(a, st) {
+      const got = a.list.filter(w => st.basket[w.at] === w.qty).length
+      return { text: `购物：按右边的清单，去摊位上买东西${a.budget ? `（你有 ${a.budget}${a.unit}）` : ''}，买齐了结账。（${got}/${a.list.length}）`, p: st.paid ? 1 : got / a.list.length * .8, done: st.paid, act: st.paid ? null : ['结账', () => checkout(a, st)] }
+    },
+  },
+  challenge: {
+    start(a, st) { st.order = shuffled(spots).slice(0, a.count); st.i = 0; st.right = 0; spots.forEach(s => s.el.classList.add('target')); setTimeout(() => st.order[0] && speak(st.order[0].hz), 300) },
+    stop() { spots.forEach(s => s.el.classList.remove('target')) },
+    spot(a, st, s) {
+      const want = st.order[st.i]; if (!want) return true
+      if (s === want) { st.right++; sfx.good(); addStars(1, s.el); toast(`对了！${s.hz} ${s.pinyin}`, true) } else { sfx.bad(); toast(`不对，这是“${s.hz}”。`, false) }
+      speak(s.hz); st.i++; if (st.order[st.i]) setTimeout(() => speak(st.order[st.i].hz), 1200)
+      return true
+    },
+    task(a, st) {
+      if (st.i >= st.order.length) return { text: `挑战完成！答对 ${st.right} / ${st.order.length}。`, p: 1, done: true }
+      const s = st.order[st.i]
+      return { html: `听读音，找东西：<b style="font-size:20px;color:var(--gold)"></b><br>转动视角，点对应的圆点。（第 ${st.i + 1}/${st.order.length} 题）`, fillB: s.pinyin, p: st.i / st.order.length, done: false, act: ['再听一遍', () => speak(s.hz)] }
+    },
+  },
+}
+
+function openDialogue(a, st) {
+  const body = el('div'), log = el('div'), bar = el('div'); body.append(log, bar)
+  let i = 0
+  const recorder = { chunks: [], url: null }
+  function step() {
+    bar.innerHTML = ''
+    if (i >= a.lines.length) {
+      if (!st.done) { st.done = true; sfx.win(); addStars(2, body); refresh() }
+      const end = el('button', 'btn', '对话完成 ✓'); end.onclick = () => closeModal(); bar.appendChild(end); return
+    }
+    const line = a.lines[i], mine = a.student && line.who === a.student
+    const b = el('div', 'bubble' + (mine ? ' me' : '')); b.appendChild(el('div', 'who', line.who + (mine ? '（你来说）' : '')))
+    b.appendChild(zh(line.text)); log.appendChild(b); b.scrollIntoView?.({ block: 'nearest' })
+    if (!mine) { speak(line.text); const nx = el('button', 'btn', '下一句 →'); nx.onclick = () => { i++; step() }; bar.appendChild(nx); return }
+    const listen = el('button', 'btn ghost', '听示范'); listen.onclick = () => speak(line.text)
+    const rec = el('button', 'btn ghost', '🎙 录音'), play = el('button', 'btn ghost', '▶ 回放'); play.disabled = true
+    rec.onclick = () => record(rec, play, recorder)
+    play.onclick = () => recorder.url && new Audio(recorder.url).play()
+    const ok = el('button', 'btn', '我说完了 →'); ok.onclick = () => { i++; step() }
+    bar.append(listen, rec, play, ok)
+  }
+  modal(a.title + (a.student ? ` · 你演“${a.student}”` : ''), body)
+  step()
+}
+async function record(rec, play, r) {
+  if (r.media && r.media.state === 'recording') { r.media.stop(); return }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+    r.chunks = []; r.media = new MediaRecorder(stream)
+    r.media.ondataavailable = e => r.chunks.push(e.data)
+    r.media.onstop = () => { stream.getTracks().forEach(t => t.stop()); r.url = URL.createObjectURL(new Blob(r.chunks)); play.disabled = false; rec.textContent = '🎙 再录一次' }
+    r.media.start(); rec.textContent = '⏹ 停止'
+  } catch { toast('这里录不了音（浏览器没给麦克风），大声说出来就行。') }
+}
+function openQuestion(a, st, idx) {
+  const q = a.questions[idx], body = el('div')
+  const ask = zh(q.ask); const sp = el('span', 'speak', '🔊'); sp.onclick = () => speak(q.ask); ask.firstChild.appendChild(sp); body.appendChild(ask)
+  const note = el('div', 'p'); let tried = false
+  for (const option of shuffled(q.options)) {
+    const c = el('button', 'choice'); c.appendChild(zh(option)); c.dataset.option = option
+    c.onclick = () => {
+      if (option === q.answer) {
+        c.classList.add('right'); sfx.good(); if (!tried) addStars(1, c); st.right.add(idx); speak(option)
+        note.textContent = q.explain ? '对了！' + q.explain : '对了！'
+        const nx = el('button', 'btn', '继续'); nx.onclick = () => { closeModal(); const n = a.questions.findIndex((x, k) => x.at && !st.right.has(k)); guide(n >= 0 ? a.questions[n].at : null) }; body.appendChild(nx)
+        body.querySelectorAll('.choice').forEach(x => x.disabled = true); refresh()
+      } else { tried = true; c.classList.add('wrong'); shake(c); sfx.bad(); note.textContent = q.explain ? '再想想：' + q.explain : '再想想。' }
+    }
+    body.appendChild(c)
+  }
+  body.appendChild(note)
+  modal(`${a.title} · 第 ${idx + 1} 题`, body)
+  speak(q.ask)
+}
+function chip(text) { const c = el('div', 'chip'); c.dataset.text = text; c.appendChild(el('div', '', text)); if (SET.show_pinyin && PY[text]) c.appendChild(el('div', 'p', PY[text])); return c }
+function openOrder(a, st) {
+  const sent = a.sentences[st.i], body = el('div'), slot = el('div', 'chips slot'), pool = el('div', 'chips')
+  body.append(el('div', 'p', '按顺序点词块（点上面的词块可以放回去）'), slot, pool)
+  const placed = []
+  shuffled(sent.tokens).forEach(t => {
+    const c = chip(t); pool.appendChild(c)
+    c.onclick = () => { const back = chip(t); placed.push(t); slot.appendChild(back); c.classList.add('used'); back.onclick = () => { placed.splice([...slot.children].indexOf(back), 1); back.remove(); c.classList.remove('used') } }
+  })
+  const check = el('button', 'btn', '检查')
+  check.onclick = () => {
+    if (placed.length === sent.tokens.length && placed.join('') === sent.text) {
+      sfx.good(); addStars(1, check); speak(sent.text); toast('对了！' + sent.text, true); st.i++; refresh()
+      closeModal(); if (st.i < a.sentences.length) setTimeout(() => openOrder(a, st), 500)
+    } else { sfx.bad(); shake(slot); toast('顺序还不对，再试试。', false) }
+  }
+  body.appendChild(check)
+  modal(`${a.title} · 第 ${st.i + 1} 句`, body)
+}
+function openFill(a, st) {
+  const it = a.items[st.i], body = el('div'), line = el('div', 'zh')
+  const [left, right] = it.text.split('（）'), blank = el('span', 'blank', '？')
+  line.append(document.createTextNode(left), blank, document.createTextNode(right))
+  body.appendChild(line)
+  const py = SET.show_pinyin && PY[it.text.replace('（）', '＿＿')]; if (py) body.appendChild(el('div', 'p', py))
+  const pool = el('div', 'chips'); body.appendChild(pool)
+  for (const choice of shuffled(it.choices)) {
+    const c = chip(choice); pool.appendChild(c)
+    c.onclick = () => {
+      blank.textContent = choice
+      if (choice === it.answer) { sfx.good(); addStars(1, c); speak(it.text.replace('（）', choice)); st.i++; refresh(); setTimeout(() => { closeModal(); if (st.i < a.items.length) openFill(a, st) }, 700) }
+      else { sfx.bad(); shake(line); toast('不对，再选一个。', false) }
+    }
+  }
+  modal(`${a.title} · 第 ${st.i + 1} 题`, body)
+}
+const money = n => Math.round(n * 100) / 100
+function basketTotal(a, st) { return money(Object.entries(st.basket).reduce((n, [hz, q]) => n + q * ((a.list.find(w => w.at === hz) || {}).price || 0), 0)) }
+function renderBasket(a, st) {
+  const box = $('#basket'); box.innerHTML = ''
+  box.appendChild(el('b', '', '🧺 购物清单'))
+  for (const w of a.list) { const ok = st.basket[w.at] === w.qty, r = el('div', 'row ' + (ok ? 'ok' : 'miss')); r.append(el('span', '', `${w.at} ${w.qty} ${w.measure}`), el('span', '', ok ? '✓' : `已放 ${st.basket[w.at] || 0}`)); box.appendChild(r) }
+  const sum = el('div', 'row'); sum.append(el('span', '', '篮子里一共'), el('b', '', `${basketTotal(a, st)} ${a.unit}`)); box.appendChild(sum)
+}
+function openBuy(a, st, s) {
+  const want = a.list.find(w => w.at === s.hz)
+  if (!want) { sfx.bad(); toast(`清单上没有“${s.hz}”。`, false); return }
+  let qty = st.basket[s.hz] || 0
+  const body = el('div'); body.appendChild(el('div', 'zh', `${s.hz}，${want.price}${a.unit}一${want.measure}。`))
+  const stepper = el('div', 'stepper'), minus = el('button', 'minus', '−'), num = el('b', 'qty', String(qty)), plus = el('button', 'plus', '+')
+  minus.onclick = () => { qty = Math.max(0, qty - 1); num.textContent = qty }; plus.onclick = () => { qty = Math.min(9, qty + 1); num.textContent = qty }
+  stepper.append(minus, num, el('span', '', want.measure), plus); body.appendChild(stepper)
+  const put = el('button', 'btn put', '放进购物篮')
+  put.onclick = () => {
+    st.basket[s.hz] = qty; renderBasket(a, st); closeModal(); refresh()
+    if (qty === want.qty) { sfx.good(); toast(`${s.hz} ${qty}${want.measure} ✓`, true); const next = a.list.find(w => st.basket[w.at] !== w.qty); guide(next && next.at) }
+    else toast(`清单上要 ${want.qty}${want.measure}，现在是 ${qty}${want.measure}。`, false)
+  }
+  body.appendChild(put); speak(s.hz)
+  modal('买东西', body)
+}
+function checkout(a, st) {
+  const wrong = a.list.filter(w => st.basket[w.at] !== w.qty)
+  if (wrong.length) { sfx.bad(); toast('还没买齐：' + wrong.map(w => `${w.at}${w.qty}${w.measure}`).join('、'), false); guide(wrong[0].at); return }
+  if (!a.ask_total) { st.paid = true; sfx.win(); addStars(2); refresh(); return }
+  const body = el('div'); body.appendChild(zh('一共多少钱？'))
+  const row = el('div', 'stepper'), input = el('input', 'money'); input.type = 'number'; input.step = '0.1'; input.min = '0'
+  row.append(input, el('span', '', a.unit)); body.appendChild(row)
+  const pay = el('button', 'btn pay', '付钱')
+  pay.onclick = () => {
+    if (Math.abs(Number(input.value) - a.total) < 0.01) { st.paid = true; sfx.win(); addStars(2, pay); toast(`对了！一共 ${a.total}${a.unit}` + (a.budget ? `，找你 ${money(a.budget - a.total)}${a.unit}` : ''), true); closeModal(); refresh() }
+    else { sfx.bad(); shake(input); toast('再算算。', false) }
+  }
+  body.appendChild(pay)
+  modal('结账', body); speak('一共多少钱？')
+}
+
+// ── 流程：一步一块积木，做完出“下一步”，全做完出完成证书 ──────────────────
+const stepsEl = $('#steps')
+ACTS.forEach((a, i) => { const b = el('button'); b.innerHTML = `<span class="n">${i + 1}</span>`; b.appendChild(document.createTextNode(a.title)); b.onclick = () => goStep(i); stepsEl.appendChild(b) })
+const done = new Set()
+function goStep(i) {
+  const old = ACTS[state.step]; if (state.act[state.step]) B[old.type].stop?.(old, state.act[state.step])
+  state.step = i; $('#card').style.display = 'none'; closeModal(); guide(null)
+  ;[...stepsEl.children].forEach((b, j) => { b.classList.toggle('on', j === i); b.classList.toggle('done', done.has(j)) })
+  state.act[i] = {}; B[ACTS[i].type].start(ACTS[i], state.act[i])
+  refresh()
+}
+function onSpot(s) {
+  const a = ACTS[state.step]
+  const handled = B[a.type].spot?.(a, state.act[state.step], s)
+  if (!handled) { s.seen = true; tagOf(s); wordCard(s); speak(s.hz) }
+  refresh()
+}
+function refresh() {
+  const a = ACTS[state.step], st = state.act[state.step]
+  if (!st) return
+  const info = B[a.type].task(a, st)
+  $('#task .k').textContent = `第 ${state.step + 1} 步 · ${a.title}`
+  const t = $('#task .t'); if (info.html) { t.innerHTML = info.html; t.querySelector('b').textContent = info.fillB } else t.textContent = info.text
+  $('#task .bar i').style.width = Math.round(info.p * 100) + '%'
+  const acts = $('#task .acts'); acts.innerHTML = ''
+  if (info.act) { const b = el('button', 'btn ghost', info.act[0]); b.onclick = info.act[1]; acts.appendChild(b) }
+  if (info.done) {
+    if (!done.has(state.step)) { done.add(state.step); stepsEl.children[state.step].classList.add('done') }
+    if (state.step + 1 < ACTS.length) { const b = el('button', 'btn', `下一步：${ACTS[state.step + 1].title} →`); b.onclick = () => goStep(state.step + 1); acts.appendChild(b) }
+    else if (done.size === ACTS.length && !state.finished) { state.finished = true; setTimeout(certificate, 500) }
+    else { const b = el('button', 'btn', '看成绩'); b.onclick = certificate; acts.appendChild(b) }
+  }
+}
+function certificate() {
+  const secs = Math.round((Date.now() - state.started) / 1000), body = el('div', 'cert')
+  body.appendChild(el('div', 'big', '★ ' + state.stars))
+  body.appendChild(el('div', '', `完成了 ${done.size} / ${ACTS.length} 步` + (SET.timer ? `，用时 ${Math.floor(secs / 60)} 分 ${secs % 60} 秒` : '')))
+  const again = el('button', 'btn', '再来一次'); again.onclick = () => { done.clear(); state.stars = 0; state.finished = false; $('#stars').textContent = '★ 0'; state.started = Date.now(); goStep(0) }
+  body.appendChild(again); sfx.win(); modal(`🎉 ${DATA.title} · 完成`, body)
+}
+setInterval(() => { if (SET.timer) { const s = Math.round((Date.now() - state.started) / 1000); $('#clock').textContent = `⏱ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` } else $('#clock').textContent = '' }, 1000)
+
+// 开场：镜头从远处转过来（一整圈的转一圈，半圈的从左边扫到中间），学生一看就知道能转；动一下就停
+if (!window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches) intro = { t0: null, from: WRAP ? -2 * Math.PI : -limits().yaw, dur: WRAP ? 4500 : 2500 }
+let last = performance.now()
+renderer.setAnimationLoop(() => {
+  const now = performance.now(), dt = THREE.MathUtils.clamp(now - last, 8, 64); last = now   // 一帧按 8—64 毫秒算
+  if (camera.aspect !== innerWidth / innerHeight) resize()
+  if (Math.abs(fovGoal - fov) > 0.05) { fov += (fovGoal - fov) * 0.15; applyFov() }
+  if (intro) {
+    intro.t0 ??= now
+    const p = Math.min(1, (now - intro.t0) / intro.dur), e = 1 - Math.pow(1 - p, 3)
+    yaw = intro.from * (1 - e); clampView(); if (p >= 1) intro = null   // 转完了再走引导（glide 留着）
+  } else if (glide) {
+    const dy = WRAP ? turn(glide.yaw - yaw) : glide.yaw - yaw
+    yaw += dy * 0.08; pitch += (glide.pitch - pitch) * 0.08; clampView()
+    if (Math.abs(dy) + Math.abs(glide.pitch - pitch) < 0.002) glide = null
+  } else if (spin) {
+    yaw += spin.y * dt; pitch += spin.p * dt; clampView()
+    const k = Math.pow(0.94, dt / 16); spin.y *= k; spin.p *= k; if (Math.hypot(spin.y, spin.p) < 0.00002) spin = null
+  } else if (auto) {
+    if (WRAP) { yaw = turn(yaw + 0.0015) } else { const l = limits(); yaw += 0.0012 * autoDir; if (Math.abs(yaw) >= l.yaw) { yaw = Math.sign(yaw) * l.yaw; autoDir = -autoDir } }
+  }
+  const dir = new THREE.Vector3(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch))
+  stepEffects(now, dt, dir)
+  camera.lookAt(camera.position.clone().add(dir))
+  renderer.render(scene, camera); placeSpots()
+})
+goStep(0)
+window.__vr = { state, ACTS, spots, goStep, onSpot, spotOf, closeModal, done, basketTotal, card3d: () => m3d && m3d.on ? m3d.name : null, view: () => ({ photo: PHOTO, motes: fx.motes ? fx.motes.seed.length : 0, wrap: WRAP, yaw, pitch, fov, fovGoal, intro: !!intro, glide, spin, depth: !!depthPx, sky, effects: SET.effects, cam: camera.position.toArray?.() }), focus: hz => focusOn(spotOf(hz)), fx }   // 测试、调试用
+window.__vrReady = true
+</script>
+</body>
+</html>

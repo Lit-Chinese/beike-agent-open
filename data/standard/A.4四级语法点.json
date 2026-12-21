@@ -1,0 +1,8128 @@
+{
+  "schema_version": "1.0.0",
+  "document": {
+    "document_id": "GF-0025-2021",
+    "title": "国际中文教育中文水平等级标准",
+    "source_file": "data/raw/等级标准.pdf",
+    "source_ocr": "<原始资料>/等级标准.pdf_by_PaddleOCR-VL-1.6.json"
+  },
+  "appendix": "附录A（规范性）语法等级大纲",
+  "section": "A.4",
+  "title": "四级语法点",
+  "level": "四级",
+  "source_range": {
+    "pdf_pages": [
+      211,
+      222
+    ],
+    "book_pages": [
+      205,
+      216
+    ]
+  },
+  "page_boundaries": {
+    "appendix_start": {
+      "pdf_page": 176,
+      "book_page": 170
+    },
+    "section_start": {
+      "pdf_page": 211,
+      "book_page": 205,
+      "title": "四级语法点"
+    },
+    "section_range": {
+      "pdf_pages": [
+        211,
+        222
+      ],
+      "book_pages": [
+        205,
+        216
+      ]
+    },
+    "appendix_end": {
+      "pdf_page": 260,
+      "book_page": 254
+    }
+  },
+  "headings": [
+    {
+      "code": "A.4.1",
+      "title": "词类",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.1",
+      "title": "动词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.2",
+      "title": "代词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.3",
+      "title": "量词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.4",
+      "title": "副词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.5",
+      "title": "介词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.5.1",
+      "title": "引出时间、处所",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.5.2",
+      "title": "引出对象",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.5.3",
+      "title": "引出凭借、依据",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.6",
+      "title": "连词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.7",
+      "title": "助词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "code": "A.4.1.8",
+      "title": "叹词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "code": "A.4.2",
+      "title": "短语",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "code": "A.4.2.1",
+      "title": "固定短语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "code": "A.4.2.1.1",
+      "title": "四字格",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "code": "A.4.2.1.2",
+      "title": "其他",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "code": "A.4.3",
+      "title": "固定格式",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "code": "A.4.4",
+      "title": "句子成分",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "code": "A.4.4.1",
+      "title": "主语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "code": "A.4.4.2",
+      "title": "定语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "code": "A.4.4.3",
+      "title": "补语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "code": "A.4.5",
+      "title": "句子的类型",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.1",
+      "title": "特殊句型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2",
+      "title": "复句",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.1",
+      "title": "并列复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.2",
+      "title": "承接复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.3",
+      "title": "递进复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.4",
+      "title": "选择复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.5",
+      "title": "转折复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.6",
+      "title": "假设复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.7",
+      "title": "条件复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.8",
+      "title": "因果复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.9",
+      "title": "让步复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.10",
+      "title": "目的复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "code": "A.4.5.2.11",
+      "title": "紧缩复句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "code": "A.4.6",
+      "title": "特殊表达法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "code": "A.4.6.1",
+      "title": "数的表示法",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "code": "A.4.7",
+      "title": "强调的方法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "code": "A.4.8",
+      "title": "口语格式",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "serial": "【四—01】",
+      "serial_number": 1,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.1",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "能愿动词：得",
+      "examples": [
+        "今天下课我得早点儿回家。时间不早了，我得回家了。你再忙也得好好吃饭啊！"
+      ],
+      "examples_with_source": [
+        {
+          "text": "今天下课我得早点儿回家。时间不早了，我得回家了。你再忙也得好好吃饭啊！",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "今天下课我得早点儿回家。时间不早了，我得回家了。你再忙也得好好吃饭啊！"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—01】能愿动词：得\n今天下课我得早点儿回家。时间不早了，我得回家了。你再忙也得好好吃饭啊！",
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "serial": "【四—02】",
+      "serial_number": 2,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.2",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "人称代词：人家",
+      "examples": [
+        "人家也是为你好啊。",
+        "人家现在有困难，咱们应该帮他。你看人家经常锻炼，身体多好。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "人家也是为你好啊。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "text": "人家现在有困难，咱们应该帮他。你看人家经常锻炼，身体多好。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "人家也是为你好啊。",
+            "人家现在有困难，咱们应该帮他。你看人家经常锻炼，身体多好。"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—02】人称代词：人家\n人家也是为你好啊。\n人家现在有困难，咱们应该帮他。你看人家经常锻炼，身体多好。",
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "serial": "【四—03】",
+      "serial_number": 3,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.3",
+          "title": "量词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名量词：打、袋、根、卷、棵、批",
+      "examples": [
+        "一打啤酒 一袋米 一根头发 一卷纸 一棵树 一批学生"
+      ],
+      "examples_with_source": [
+        {
+          "text": "一打啤酒 一袋米 一根头发 一卷纸 一棵树 一批学生",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "一打啤酒 一袋米 一根头发 一卷纸 一棵树 一批学生"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—03】名量词：打、袋、根、卷、棵、批\n一打啤酒 一袋米 一根头发 一卷纸 一棵树 一批学生",
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "serial": "【四—04】",
+      "serial_number": 4,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.3",
+          "title": "量词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "借用量词",
+      "examples": [
+        "一碗汤 一脸水 一手油 一屋子人 一桌子书",
+        "切两刀 打一针"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）名量词：碗、脸、手、屋子、桌子",
+          "examples": [
+            "一碗汤 一脸水 一手油 一屋子人 一桌子书"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）动量词：刀、针",
+          "examples": [
+            "切两刀 打一针"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）名量词：碗、脸、手、屋子、桌子",
+          "examples": [
+            "一碗汤 一脸水 一手油 一屋子人 一桌子书"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "label": "（2）动量词：刀、针",
+          "examples": [
+            "切两刀 打一针"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "raw_text": "【四—04】借用量词\n（1）名量词：碗、脸、手、屋子、桌子\n一碗汤 一脸水 一手油 一屋子人 一桌子书\n（2）动量词：刀、针\n切两刀 打一针",
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "serial": "【四—05】",
+      "serial_number": 5,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "程度副词：格外、极、极其",
+      "examples": [
+        "老师今天格外开心。",
+        "这些字极小，我都看不清楚。",
+        "校长是一个极其负责的人。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "老师今天格外开心。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "text": "这些字极小，我都看不清楚。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "text": "校长是一个极其负责的人。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "老师今天格外开心。",
+            "这些字极小，我都看不清楚。",
+            "校长是一个极其负责的人。"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—05】程度副词：格外、极、极其\n老师今天格外开心。\n这些字极小，我都看不清楚。\n校长是一个极其负责的人。",
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "serial": "【四—06】",
+      "serial_number": 6,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "范围、协同副词：共",
+      "examples": [
+        "共有三十人出席会议。",
+        "这本书共十五课。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "共有三十人出席会议。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "text": "这本书共十五课。",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "共有三十人出席会议。",
+            "这本书共十五课。"
+          ],
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—06】范围、协同副词：共\n共有三十人出席会议。\n这本书共十五课。",
+      "source": {
+        "pdf_pages": [
+          211
+        ],
+        "book_pages": [
+          205
+        ]
+      }
+    },
+    {
+      "serial": "【四—07】",
+      "serial_number": 7,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "时间副词：按时、即将、急忙、渐渐、尽快",
+      "examples": [
+        "你要按时吃药。",
+        "同学们即将毕业。",
+        "快上课了，他急忙跑进教室。",
+        "春天来了，天气渐渐暖和起来。",
+        "你尽快给他回个电话。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你要按时吃药。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "同学们即将毕业。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "快上课了，他急忙跑进教室。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "春天来了，天气渐渐暖和起来。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "你尽快给他回个电话。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你要按时吃药。",
+            "同学们即将毕业。",
+            "快上课了，他急忙跑进教室。",
+            "春天来了，天气渐渐暖和起来。",
+            "你尽快给他回个电话。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—07】时间副词：按时、即将、急忙、渐渐、尽快\n你要按时吃药。\n同学们即将毕业。\n快上课了，他急忙跑进教室。\n春天来了，天气渐渐暖和起来。\n你尽快给他回个电话。",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "serial": "【四—08】",
+      "serial_number": 8,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "频率、重复副词：一再、再三",
+      "examples": [
+        "他一再表示自己不会出席这次会议。",
+        "我再三解释，他还是不相信。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他一再表示自己不会出席这次会议。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "我再三解释，他还是不相信。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他一再表示自己不会出席这次会议。",
+            "我再三解释，他还是不相信。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—08】频率、重复副词：一再、再三\n他一再表示自己不会出席这次会议。\n我再三解释，他还是不相信。",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "serial": "【四—09】",
+      "serial_number": 9,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "关联副词：却",
+      "examples": [
+        "我来了，他却没来。",
+        "同学们都出去活动了，他却坐在教室里面不动。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我来了，他却没来。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "同学们都出去活动了，他却坐在教室里面不动。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我来了，他却没来。",
+            "同学们都出去活动了，他却坐在教室里面不动。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—09】关联副词：却\n我来了，他却没来。\n同学们都出去活动了，他却坐在教室里面不动。",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "serial": "【四—10】",
+      "serial_number": 10,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "否定副词：未必",
+      "examples": [
+        "这个消息未必可靠，咱们再等等吧。别等了，他未必会来。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这个消息未必可靠，咱们再等等吧。别等了，他未必会来。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这个消息未必可靠，咱们再等等吧。别等了，他未必会来。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—10】否定副词：未必\n这个消息未必可靠，咱们再等等吧。别等了，他未必会来。",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "serial": "【四—11】",
+      "serial_number": 11,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "情态副词：几乎、似乎",
+      "examples": [
+        "他的话我几乎都没听懂。",
+        "她似乎对自己的表现很不满意。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他的话我几乎都没听懂。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "她似乎对自己的表现很不满意。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他的话我几乎都没听懂。",
+            "她似乎对自己的表现很不满意。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—11】情态副词：几乎、似乎\n他的话我几乎都没听懂。\n她似乎对自己的表现很不满意。",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "serial": "【四—12】",
+      "serial_number": 12,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.4",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        }
+      ],
+      "grammar_point": "语气副词：的确、反而、还 ^4、竟然、究竟",
+      "examples": [
+        "这的确是我的错。",
+        "风不但没停，反而越来越大。",
+        "他还真有办法，问题马上就解决了。",
+        "这道题很简单，同学们竟然都做错了。",
+        "明天的晚会你究竟去不去？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这的确是我的错。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "风不但没停，反而越来越大。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "他还真有办法，问题马上就解决了。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "这道题很简单，同学们竟然都做错了。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "明天的晚会你究竟去不去？",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这的确是我的错。",
+            "风不但没停，反而越来越大。",
+            "他还真有办法，问题马上就解决了。",
+            "这道题很简单，同学们竟然都做错了。",
+            "明天的晚会你究竟去不去？"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—12】语气副词：的确、反而、还 ^4、竟然、究竟这的确是我的错。\n风不但没停，反而越来越大。\n他还真有办法，问题马上就解决了。\n这道题很简单，同学们竟然都做错了。\n明天的晚会你究竟去不去？",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            212
+          ],
+          "book_pages": [
+            206
+          ]
+        },
+        "grammar_point_prefix": "语气副词：的确、反而、还 ^4、竟然、究竟",
+        "inline_examples": [
+          "这的确是我的错。"
+        ]
+      }
+    },
+    {
+      "serial": "【四—13】",
+      "serial_number": 13,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5.1",
+          "title": "引出时间、处所",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "grammar_point": "自",
+      "examples": [
+        "自1978年以来，中国发生了很大的变化。我们的航班准时自北京出发。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "自1978年以来，中国发生了很大的变化。我们的航班准时自北京出发。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "自1978年以来，中国发生了很大的变化。我们的航班准时自北京出发。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—13】自\n自1978年以来，中国发生了很大的变化。我们的航班准时自北京出发。",
+      "source": {
+        "pdf_pages": [
+          212
+        ],
+        "book_pages": [
+          206
+        ]
+      }
+    },
+    {
+      "serial": "【四—14】",
+      "serial_number": 14,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5.2",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "grammar_point": "对于",
+      "examples": [
+        "对于任何一种语言来说，文字的出现都是十分重要的。",
+        "对于美术和音乐，她很有研究。",
+        "对于这个问题，我们还得认真讨论。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "对于任何一种语言来说，文字的出现都是十分重要的。",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "text": "对于美术和音乐，她很有研究。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "对于这个问题，我们还得认真讨论。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "对于任何一种语言来说，文字的出现都是十分重要的。",
+            "对于美术和音乐，她很有研究。",
+            "对于这个问题，我们还得认真讨论。"
+          ],
+          "source": {
+            "pdf_pages": [
+              212,
+              213
+            ],
+            "book_pages": [
+              206,
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—14】对于\n对于任何一种语言来说，文字的出现都是十分重要的。\n对于美术和音乐，她很有研究。\n对于这个问题，我们还得认真讨论。",
+      "source": {
+        "pdf_pages": [
+          212,
+          213
+        ],
+        "book_pages": [
+          206,
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—15】",
+      "serial_number": 15,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5.2",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "grammar_point": "关于",
+      "examples": [
+        "我读了几本关于环境保护的书。",
+        "关于明天的考试，学校做了具体的规定。",
+        "这是一部关于战争的电影。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我读了几本关于环境保护的书。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "关于明天的考试，学校做了具体的规定。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "这是一部关于战争的电影。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我读了几本关于环境保护的书。",
+            "关于明天的考试，学校做了具体的规定。",
+            "这是一部关于战争的电影。"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—15】关于\n我读了几本关于环境保护的书。\n关于明天的考试，学校做了具体的规定。\n这是一部关于战争的电影。",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—16】",
+      "serial_number": 16,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5.2",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        }
+      ],
+      "grammar_point": "替",
+      "examples": [
+        "你别替我担心了，我自己处理。",
+        "取得这么好的成绩，大家都替你感到高兴。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你别替我担心了，我自己处理。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "取得这么好的成绩，大家都替你感到高兴。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你别替我担心了，我自己处理。",
+            "取得这么好的成绩，大家都替你感到高兴。"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—16】替\n你别替我担心了，我自己处理。\n取得这么好的成绩，大家都替你感到高兴。",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—17】",
+      "serial_number": 17,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5.3",
+          "title": "引出凭借、依据",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "grammar_point": "根据",
+      "examples": [
+        "学校根据学生的中文水平分班。",
+        "根据大家的意见，我们修改了计划。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "学校根据学生的中文水平分班。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "根据大家的意见，我们修改了计划。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "学校根据学生的中文水平分班。",
+            "根据大家的意见，我们修改了计划。"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—17】根据\n学校根据学生的中文水平分班。\n根据大家的意见，我们修改了计划。",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—18】",
+      "serial_number": 18,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              212
+            ],
+            "book_pages": [
+              206
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.5.3",
+          "title": "引出凭借、依据",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "grammar_point": "作为",
+      "examples": [
+        "他作为教师代表参加了这次会议。",
+        "作为学生，你应该按时完成作业。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他作为教师代表参加了这次会议。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "作为学生，你应该按时完成作业。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他作为教师代表参加了这次会议。",
+            "作为学生，你应该按时完成作业。"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—18】作为\n他作为教师代表参加了这次会议。\n作为学生，你应该按时完成作业。",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—19】",
+      "serial_number": 19,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.6",
+          "title": "连词",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "grammar_point": "连接词或词组：并 ^2、以及",
+      "examples": [
+        "他们同意并支持我们的建议。",
+        "小王、小李以及另外三名同学都通过了考试。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他们同意并支持我们的建议。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "小王、小李以及另外三名同学都通过了考试。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他们同意并支持我们的建议。",
+            "小王、小李以及另外三名同学都通过了考试。"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—19】连接词或词组：并 ^2、以及\n他们同意并支持我们的建议。\n小王、小李以及另外三名同学都通过了考试。",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—20】",
+      "serial_number": 20,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.6",
+          "title": "连词",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "grammar_point": "连接分句或句子：此外、而 ^1、而是、既然、可见、甚至、假如、总之",
+      "examples": [
+        "我们要认真听讲，此外还要积极完成作业。",
+        "为什么北方下雪越来越少，而南方下雪越来越多？",
+        "听说重要，读写也很重要，总之，这四项能力都很重要。",
+        "（“而是、既然、可见、甚至、假如”例句参见复句部分）"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我们要认真听讲，此外还要积极完成作业。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "为什么北方下雪越来越少，而南方下雪越来越多？",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "听说重要，读写也很重要，总之，这四项能力都很重要。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "（“而是、既然、可见、甚至、假如”例句参见复句部分）",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我们要认真听讲，此外还要积极完成作业。",
+            "为什么北方下雪越来越少，而南方下雪越来越多？",
+            "听说重要，读写也很重要，总之，这四项能力都很重要。",
+            "（“而是、既然、可见、甚至、假如”例句参见复句部分）"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—20】连接分句或句子：此外、而 ^1、而是、既然、可见、甚至、假如、总之我们要认真听讲，此外还要积极完成作业。\n为什么北方下雪越来越少，而南方下雪越来越多？\n听说重要，读写也很重要，总之，这四项能力都很重要。\n（“而是、既然、可见、甚至、假如”例句参见复句部分）",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            213
+          ],
+          "book_pages": [
+            207
+          ]
+        },
+        "grammar_point_prefix": "连接分句或句子：此外、而 ^1、而是、既然、可见、甚至、假如、总之",
+        "inline_examples": [
+          "我们要认真听讲，此外还要积极完成作业。"
+        ]
+      }
+    },
+    {
+      "serial": "【四—21】",
+      "serial_number": 21,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.7",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "grammar_point": "其他助词：似的",
+      "examples": [
+        "她俩好像从来没见过似的。",
+        "这里的景色像画儿似的。",
+        "他的中文说得跟中国人似的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她俩好像从来没见过似的。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "这里的景色像画儿似的。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        },
+        {
+          "text": "他的中文说得跟中国人似的。",
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她俩好像从来没见过似的。",
+            "这里的景色像画儿似的。",
+            "他的中文说得跟中国人似的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              213
+            ],
+            "book_pages": [
+              207
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—21】其他助词：似的\n她俩好像从来没见过似的。\n这里的景色像画儿似的。\n他的中文说得跟中国人似的。",
+      "source": {
+        "pdf_pages": [
+          213
+        ],
+        "book_pages": [
+          207
+        ]
+      }
+    },
+    {
+      "serial": "【四—22】",
+      "serial_number": 22,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              211
+            ],
+            "book_pages": [
+              205
+            ]
+          }
+        },
+        {
+          "code": "A.4.1.8",
+          "title": "叹词",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "啊 ^2",
+      "examples": [
+        "啊，你怎么在这里？",
+        "啊，我明白了。",
+        "啊！太美了！"
+      ],
+      "examples_with_source": [
+        {
+          "text": "啊，你怎么在这里？",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "啊，我明白了。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "啊！太美了！",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "啊，你怎么在这里？",
+            "啊，我明白了。",
+            "啊！太美了！"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—22】啊 ^2\n啊，你怎么在这里？\n啊，我明白了。\n啊！太美了！",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—23】",
+      "serial_number": 23,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1.1",
+          "title": "四字格",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "大A大B",
+      "examples": [
+        "你这大吃大喝的毛病对身体不好，一定要改改。她心情不好，为一点儿小事就大吵大闹。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你这大吃大喝的毛病对身体不好，一定要改改。她心情不好，为一点儿小事就大吵大闹。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你这大吃大喝的毛病对身体不好，一定要改改。她心情不好，为一点儿小事就大吵大闹。"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—23】大A大B\n你这大吃大喝的毛病对身体不好，一定要改改。她心情不好，为一点儿小事就大吵大闹。",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—24】",
+      "serial_number": 24,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1.1",
+          "title": "四字格",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "—A—B",
+      "examples": [
+        "这是别人的东西，我们一针一线都不能拿。他一五一十地把情况汇报给了老师。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这是别人的东西，我们一针一线都不能拿。他一五一十地把情况汇报给了老师。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这是别人的东西，我们一针一线都不能拿。他一五一十地把情况汇报给了老师。"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—24】—A—B\n这是别人的东西，我们一针一线都不能拿。他一五一十地把情况汇报给了老师。",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—25】",
+      "serial_number": 25,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1.2",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "看来",
+      "examples": [
+        "看来他是个好人。",
+        "看来明天不会再下雨了。",
+        "看来这次考试他能通过。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "看来他是个好人。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "看来明天不会再下雨了。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "看来这次考试他能通过。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "看来他是个好人。",
+            "看来明天不会再下雨了。",
+            "看来这次考试他能通过。"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—25】看来\n看来他是个好人。\n看来明天不会再下雨了。\n看来这次考试他能通过。",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—26】",
+      "serial_number": 26,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1.2",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "来得及/来不及",
+      "examples": [
+        "你别着急，时间来得及",
+        "现在刚六点半，你马上去还来得及。",
+        "来不及了，我们快走吧。",
+        "时间还早，不会来不及的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你别着急，时间来得及",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "现在刚六点半，你马上去还来得及。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "来不及了，我们快走吧。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "时间还早，不会来不及的。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你别着急，时间来得及",
+            "现在刚六点半，你马上去还来得及。",
+            "来不及了，我们快走吧。",
+            "时间还早，不会来不及的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—26】来得及/来不及\n你别着急，时间来得及\n现在刚六点半，你马上去还来得及。\n来不及了，我们快走吧。\n时间还早，不会来不及的。",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—27】",
+      "serial_number": 27,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1.2",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "说不定",
+      "examples": [
+        "下雨了，说不定他今天不来了。",
+        "这件事说不定就是他干的。",
+        "今年能不能去中国现在还说不定。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "下雨了，说不定他今天不来了。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "这件事说不定就是他干的。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "今年能不能去中国现在还说不定。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "下雨了，说不定他今天不来了。",
+            "这件事说不定就是他干的。",
+            "今年能不能去中国现在还说不定。"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—27】说不定\n下雨了，说不定他今天不来了。\n这件事说不定就是他干的。\n今年能不能去中国现在还说不定。",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—28】",
+      "serial_number": 28,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "code": "A.4.2.1.2",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "grammar_point": "一般来说",
+      "examples": [
+        "一般来说，选手参加了比赛是不能退出的。",
+        "一般来说，这么重要的场合他是不会迟到的。",
+        "一般来说，跟青年人相比，老年人的经验更丰富。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "一般来说，选手参加了比赛是不能退出的。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "一般来说，这么重要的场合他是不会迟到的。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        },
+        {
+          "text": "一般来说，跟青年人相比，老年人的经验更丰富。",
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "一般来说，选手参加了比赛是不能退出的。",
+            "一般来说，这么重要的场合他是不会迟到的。",
+            "一般来说，跟青年人相比，老年人的经验更丰富。"
+          ],
+          "source": {
+            "pdf_pages": [
+              214
+            ],
+            "book_pages": [
+              208
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—28】一般来说\n一般来说，选手参加了比赛是不能退出的。\n一般来说，这么重要的场合他是不会迟到的。\n一般来说，跟青年人相比，老年人的经验更丰富。",
+      "source": {
+        "pdf_pages": [
+          214
+        ],
+        "book_pages": [
+          208
+        ]
+      }
+    },
+    {
+      "serial": "【四—29】",
+      "serial_number": 29,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "——量词+比——量词",
+      "examples": [
+        "这些球鞋一双比一双好看。他的演出一次比一次精彩。天气一天比一天暖和。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这些球鞋一双比一双好看。他的演出一次比一次精彩。天气一天比一天暖和。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这些球鞋一双比一双好看。他的演出一次比一次精彩。天气一天比一天暖和。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—29】——量词+比——量词\n这些球鞋一双比一双好看。他的演出一次比一次精彩。天气一天比一天暖和。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—30】",
+      "serial_number": 30,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "（自）……以来",
+      "examples": [
+        "自去年以来，我一直生活在北京。上大学以来，他一直坚持学习中文。自有了孩子以来，她每天都很忙。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "自去年以来，我一直生活在北京。上大学以来，他一直坚持学习中文。自有了孩子以来，她每天都很忙。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "自去年以来，我一直生活在北京。上大学以来，他一直坚持学习中文。自有了孩子以来，她每天都很忙。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—30】（自）……以来\n自去年以来，我一直生活在北京。上大学以来，他一直坚持学习中文。自有了孩子以来，她每天都很忙。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—31】",
+      "serial_number": 31,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "由……组成",
+      "examples": [
+        "我们班由两位老师和二十位学生组成。",
+        "这篇文章由三个部分组成。",
+        "这张试卷是由十道选择题和一道写作题组成的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我们班由两位老师和二十位学生组成。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "这篇文章由三个部分组成。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "这张试卷是由十道选择题和一道写作题组成的。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我们班由两位老师和二十位学生组成。",
+            "这篇文章由三个部分组成。",
+            "这张试卷是由十道选择题和一道写作题组成的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—31】由……组成\n我们班由两位老师和二十位学生组成。\n这篇文章由三个部分组成。\n这张试卷是由十道选择题和一道写作题组成的。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—32】",
+      "serial_number": 32,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "在……方面",
+      "examples": [
+        "在这方面，我没有什么经验。",
+        "在历史方面，他知道得很多。",
+        "在修理电脑方面，她是个专家。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "在这方面，我没有什么经验。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "在历史方面，他知道得很多。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "在修理电脑方面，她是个专家。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "在这方面，我没有什么经验。",
+            "在历史方面，他知道得很多。",
+            "在修理电脑方面，她是个专家。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—32】在……方面\n在这方面，我没有什么经验。\n在历史方面，他知道得很多。\n在修理电脑方面，她是个专家。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—33】",
+      "serial_number": 33,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "在……上/下/中",
+      "examples": [
+        "在这件事情上，最好多听听父母的意见。",
+        "在他的影响下，我喜欢上了中文。",
+        "在这篇课文中，我们一共学了三十个生词。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "在这件事情上，最好多听听父母的意见。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "在他的影响下，我喜欢上了中文。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "在这篇课文中，我们一共学了三十个生词。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "在这件事情上，最好多听听父母的意见。",
+            "在他的影响下，我喜欢上了中文。",
+            "在这篇课文中，我们一共学了三十个生词。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—33】在……上/下/中\n在这件事情上，最好多听听父母的意见。\n在他的影响下，我喜欢上了中文。\n在这篇课文中，我们一共学了三十个生词。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—34】",
+      "serial_number": 34,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "code": "A.4.4.1",
+          "title": "主语",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "主谓短语作主语",
+      "examples": [
+        "$ \\underset{\\cdot}{他}\\underset{\\cdot}{不}\\underset{\\cdot}{去} $也可以。",
+        "$ \\underset{\\cdot}{身}\\underset{\\cdot}{体}\\underset{\\cdot}{健}\\underset{\\cdot}{康} $很重要。",
+        "$ \\underset{\\cdot}{我}\\underset{\\cdot}{参}\\underset{\\cdot}{加}\\underset{\\cdot}{中}\\underset{\\cdot}{文}\\underset{\\cdot}{水}\\underset{\\cdot}{平}\\underset{\\cdot}{考}\\underset{\\cdot}{试} $是为了获得奖学金去中国留学。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "$ \\underset{\\cdot}{他}\\underset{\\cdot}{不}\\underset{\\cdot}{去} $也可以。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "$ \\underset{\\cdot}{身}\\underset{\\cdot}{体}\\underset{\\cdot}{健}\\underset{\\cdot}{康} $很重要。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "$ \\underset{\\cdot}{我}\\underset{\\cdot}{参}\\underset{\\cdot}{加}\\underset{\\cdot}{中}\\underset{\\cdot}{文}\\underset{\\cdot}{水}\\underset{\\cdot}{平}\\underset{\\cdot}{考}\\underset{\\cdot}{试} $是为了获得奖学金去中国留学。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "$ \\underset{\\cdot}{他}\\underset{\\cdot}{不}\\underset{\\cdot}{去} $也可以。",
+            "$ \\underset{\\cdot}{身}\\underset{\\cdot}{体}\\underset{\\cdot}{健}\\underset{\\cdot}{康} $很重要。",
+            "$ \\underset{\\cdot}{我}\\underset{\\cdot}{参}\\underset{\\cdot}{加}\\underset{\\cdot}{中}\\underset{\\cdot}{文}\\underset{\\cdot}{水}\\underset{\\cdot}{平}\\underset{\\cdot}{考}\\underset{\\cdot}{试} $是为了获得奖学金去中国留学。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—34】主谓短语作主语\n$ \\underset{\\cdot}{他}\\underset{\\cdot}{不}\\underset{\\cdot}{去} $也可以。\n$ \\underset{\\cdot}{身}\\underset{\\cdot}{体}\\underset{\\cdot}{健}\\underset{\\cdot}{康} $很重要。\n$ \\underset{\\cdot}{我}\\underset{\\cdot}{参}\\underset{\\cdot}{加}\\underset{\\cdot}{中}\\underset{\\cdot}{文}\\underset{\\cdot}{水}\\underset{\\cdot}{平}\\underset{\\cdot}{考}\\underset{\\cdot}{试} $是为了获得奖学金去中国留学。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—35】",
+      "serial_number": 35,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "code": "A.4.4.1",
+          "title": "主语",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "grammar_point": "受事主语",
+      "examples": [
+        "饭都吃光了。",
+        "$ \\underset{\\cdot}{作}\\underset{\\cdot}{业} $我做完了。",
+        "$ \\underset{\\cdot}{这}\\underset{\\cdot}{本}\\underset{\\cdot}{书} $我已经看过三遍了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "饭都吃光了。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "$ \\underset{\\cdot}{作}\\underset{\\cdot}{业} $我做完了。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "text": "$ \\underset{\\cdot}{这}\\underset{\\cdot}{本}\\underset{\\cdot}{书} $我已经看过三遍了。",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "饭都吃光了。",
+            "$ \\underset{\\cdot}{作}\\underset{\\cdot}{业} $我做完了。",
+            "$ \\underset{\\cdot}{这}\\underset{\\cdot}{本}\\underset{\\cdot}{书} $我已经看过三遍了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—35】受事主语\n饭都吃光了。\n$ \\underset{\\cdot}{作}\\underset{\\cdot}{业} $我做完了。\n$ \\underset{\\cdot}{这}\\underset{\\cdot}{本}\\underset{\\cdot}{书} $我已经看过三遍了。",
+      "source": {
+        "pdf_pages": [
+          215
+        ],
+        "book_pages": [
+          209
+        ]
+      }
+    },
+    {
+      "serial": "【四—36】",
+      "serial_number": 36,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "code": "A.4.4.2",
+          "title": "定语",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "多项定语",
+      "examples": [
+        "我有 \\underset{\\cdot}{一}\\underset{\\cdot}{条}\\underset{\\cdot}{漂}\\underset{\\cdot}{亮} $的红围巾。",
+        "我 \\underset{\\cdot}{那}\\underset{\\cdot}{两}\\underset{\\cdot}{件}\\underset{\\cdot}{白}\\underset{\\cdot}{色}\\underset{\\cdot}{长}\\underset{\\cdot}{衬} $衫放在哪里了？",
+        "$ \\underset{\\cdot}{那}\\underset{\\cdot}{位}\\underset{\\cdot}{戴}\\underset{\\cdot}{着}\\underset{\\cdot}{眼}\\underset{\\cdot}{镜}\\underset{\\cdot}{的}\\underset{\\cdot}{白}\\underset{\\cdot}{头}\\underset{\\cdot}{发}\\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $老人就是我们的校长。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我有 \\underset{\\cdot}{一}\\underset{\\cdot}{条}\\underset{\\cdot}{漂}\\underset{\\cdot}{亮} $的红围巾。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "我 \\underset{\\cdot}{那}\\underset{\\cdot}{两}\\underset{\\cdot}{件}\\underset{\\cdot}{白}\\underset{\\cdot}{色}\\underset{\\cdot}{长}\\underset{\\cdot}{衬} $衫放在哪里了？",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "$ \\underset{\\cdot}{那}\\underset{\\cdot}{位}\\underset{\\cdot}{戴}\\underset{\\cdot}{着}\\underset{\\cdot}{眼}\\underset{\\cdot}{镜}\\underset{\\cdot}{的}\\underset{\\cdot}{白}\\underset{\\cdot}{头}\\underset{\\cdot}{发}\\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $老人就是我们的校长。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我有 \\underset{\\cdot}{一}\\underset{\\cdot}{条}\\underset{\\cdot}{漂}\\underset{\\cdot}{亮} $的红围巾。",
+            "我 \\underset{\\cdot}{那}\\underset{\\cdot}{两}\\underset{\\cdot}{件}\\underset{\\cdot}{白}\\underset{\\cdot}{色}\\underset{\\cdot}{长}\\underset{\\cdot}{衬} $衫放在哪里了？",
+            "$ \\underset{\\cdot}{那}\\underset{\\cdot}{位}\\underset{\\cdot}{戴}\\underset{\\cdot}{着}\\underset{\\cdot}{眼}\\underset{\\cdot}{镜}\\underset{\\cdot}{的}\\underset{\\cdot}{白}\\underset{\\cdot}{头}\\underset{\\cdot}{发}\\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $老人就是我们的校长。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—36】多项定语\n我有 \\underset{\\cdot}{一}\\underset{\\cdot}{条}\\underset{\\cdot}{漂}\\underset{\\cdot}{亮} $的红围巾。\n我 \\underset{\\cdot}{那}\\underset{\\cdot}{两}\\underset{\\cdot}{件}\\underset{\\cdot}{白}\\underset{\\cdot}{色}\\underset{\\cdot}{长}\\underset{\\cdot}{衬} $衫放在哪里了？\n$ \\underset{\\cdot}{那}\\underset{\\cdot}{位}\\underset{\\cdot}{戴}\\underset{\\cdot}{着}\\underset{\\cdot}{眼}\\underset{\\cdot}{镜}\\underset{\\cdot}{的}\\underset{\\cdot}{白}\\underset{\\cdot}{头}\\underset{\\cdot}{发}\\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $老人就是我们的校长。",
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "serial": "【四—37】",
+      "serial_number": 37,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              215
+            ],
+            "book_pages": [
+              209
+            ]
+          }
+        },
+        {
+          "code": "A.4.4.3",
+          "title": "补语",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "趋向补语3",
+      "examples": [
+        "表示结果意义 (引申用法)：动词 + 上 / 出 / 起 / 下",
+        "请同学们离开教室时关 上窗户。",
+        "他向父母说 出了自己的愿望。",
+        "他终于想 起了当时的情况。",
+        "他们建立 起了亲密的朋友关系。",
+        "请留 下你的地址和手机号。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "表示结果意义 (引申用法)：动词 + 上 / 出 / 起 / 下",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "请同学们离开教室时关 上窗户。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "他向父母说 出了自己的愿望。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "他终于想 起了当时的情况。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "他们建立 起了亲密的朋友关系。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "请留 下你的地址和手机号。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "表示结果意义 (引申用法)：动词 + 上 / 出 / 起 / 下",
+            "请同学们离开教室时关 上窗户。",
+            "他向父母说 出了自己的愿望。",
+            "他终于想 起了当时的情况。",
+            "他们建立 起了亲密的朋友关系。",
+            "请留 下你的地址和手机号。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—37】趋向补语3\n表示结果意义 (引申用法)：动词 + 上 / 出 / 起 / 下\n请同学们离开教室时关 上窗户。\n他向父母说 出了自己的愿望。\n他终于想 起了当时的情况。\n他们建立 起了亲密的朋友关系。\n请留 下你的地址和手机号。",
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "serial": "【四—38】",
+      "serial_number": 38,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.1",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "“把”字句2：表处置",
+      "examples": [
+        "同学们再把试卷检查检查。",
+        "你把地扫扫，我把桌子擦一擦。",
+        "他把冬天的衣服晒了晒，收在箱子里。",
+        "他拿不了了，你帮他把这些东西给拿着。",
+        "你别忘了把护照带着。",
+        "老师把他批评了一顿。",
+        "他把文章读了好几遍。",
+        "他把这个问题认真地考虑了好几天。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）主语 + 把 + 宾语 + 动词 (+—/了) + 动词",
+          "examples": [
+            "同学们再把试卷检查检查。",
+            "你把地扫扫，我把桌子擦一擦。",
+            "他把冬天的衣服晒了晒，收在箱子里。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）主语 + 把 + 宾语（+ 给）+ 动词 + 了 / 着他把学过的生词都忘了。",
+          "examples": [
+            "他拿不了了，你帮他把这些东西给拿着。",
+            "你别忘了把护照带着。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（3）主语 + 把 + 宾语 + 动词 + 动量补语 / 时量补语",
+          "examples": [
+            "老师把他批评了一顿。",
+            "他把文章读了好几遍。",
+            "他把这个问题认真地考虑了好几天。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）主语 + 把 + 宾语 + 动词 (+—/了) + 动词",
+          "examples": [
+            "同学们再把试卷检查检查。",
+            "你把地扫扫，我把桌子擦一擦。",
+            "他把冬天的衣服晒了晒，收在箱子里。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "label": "（2）主语 + 把 + 宾语（+ 给）+ 动词 + 了 / 着他把学过的生词都忘了。",
+          "examples": [
+            "他拿不了了，你帮他把这些东西给拿着。",
+            "你别忘了把护照带着。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "label": "（3）主语 + 把 + 宾语 + 动词 + 动量补语 / 时量补语",
+          "examples": [
+            "老师把他批评了一顿。",
+            "他把文章读了好几遍。",
+            "他把这个问题认真地考虑了好几天。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "raw_text": "【四—38】“把”字句2：表处置\n（1）主语 + 把 + 宾语 + 动词 (+—/了) + 动词\n同学们再把试卷检查检查。\n你把地扫扫，我把桌子擦一擦。\n他把冬天的衣服晒了晒，收在箱子里。\n（2）主语 + 把 + 宾语（+ 给）+ 动词 + 了 / 着他把学过的生词都忘了。\n他拿不了了，你帮他把这些东西给拿着。你别忘了把护照带着。\n（3）主语 + 把 + 宾语 + 动词 + 动量补语 / 时量补语\n老师把他批评了一顿。\n他把文章读了好几遍。\n他把这个问题认真地考虑了好几天。",
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "serial": "【四—39】",
+      "serial_number": 39,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.1",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "被动句2：主语+被+动词+其他成分",
+      "examples": [
+        "王老师被请去开会了。",
+        "教室的灯早就被关上了。",
+        "那张画儿被买走了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "王老师被请去开会了。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "教室的灯早就被关上了。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "text": "那张画儿被买走了。",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "王老师被请去开会了。",
+            "教室的灯早就被关上了。",
+            "那张画儿被买走了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—39】被动句2：主语+被+动词+其他成分\n王老师被请去开会了。\n教室的灯早就被关上了。\n那张画儿被买走了。",
+      "source": {
+        "pdf_pages": [
+          216
+        ],
+        "book_pages": [
+          210
+        ]
+      }
+    },
+    {
+      "serial": "【四—40】",
+      "serial_number": 40,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.1",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "存现句2",
+      "examples": [
+        "我家昨天来了几位客人，带了不少礼物。",
+        "对面走来一位老人。",
+        "教室里走出来一位老师。",
+        "我们班里转走了一个学生。",
+        "阳台上吹跑了一条裙子。",
+        "院子里搬走了两家人。",
+        "公司调走了几名员工。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）表示出现：处所词 + 动词 + 趋向补语 / 结果补语 + 动态助词（了）+ 数量短语 + 人 / 物前边开来一辆车。",
+          "examples": [
+            "我家昨天来了几位客人，带了不少礼物。",
+            "对面走来一位老人。",
+            "教室里走出来一位老师。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）表示消失：处所词 + 动词 + 结果补语 + 动态助词（了）+ 数量短语 + 人 / 物",
+          "examples": [
+            "我们班里转走了一个学生。",
+            "阳台上吹跑了一条裙子。",
+            "院子里搬走了两家人。",
+            "公司调走了几名员工。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）表示出现：处所词 + 动词 + 趋向补语 / 结果补语 + 动态助词（了）+ 数量短语 + 人 / 物前边开来一辆车。",
+          "examples": [
+            "我家昨天来了几位客人，带了不少礼物。",
+            "对面走来一位老人。",
+            "教室里走出来一位老师。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "label": "（2）表示消失：处所词 + 动词 + 结果补语 + 动态助词（了）+ 数量短语 + 人 / 物",
+          "examples": [
+            "我们班里转走了一个学生。",
+            "阳台上吹跑了一条裙子。",
+            "院子里搬走了两家人。",
+            "公司调走了几名员工。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "raw_text": "【四—40】存现句2\n（1）表示出现：处所词 + 动词 + 趋向补语 / 结果补语 + 动态助词（了）+ 数量短语 + 人 / 物前边开来一辆车。\n我家昨天来了几位客人，带了不少礼物。\n对面走来一位老人。\n教室里走出来一位老师。\n（2）表示消失：处所词 + 动词 + 结果补语 + 动态助词（了）+ 数量短语 + 人 / 物\n我们班里转走了一个学生。\n阳台上吹跑了一条裙子。\n院子里搬走了两家人。\n公司调走了几名员工。",
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      }
+    },
+    {
+      "serial": "【四—41】",
+      "serial_number": 41,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.1",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "兼语句2",
+      "examples": [
+        "老师表扬他帮助同学。",
+        "妈妈总是批评我不整理房间。",
+        "老师们都说她是好学生。",
+        "王教授收我做研究生。",
+        "同学们都选他当班长。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）表爱憎义：主语 + 表扬 / 批评 + 宾语 1 + 动词 + 宾语 2",
+          "examples": [
+            "老师表扬他帮助同学。",
+            "妈妈总是批评我不整理房间。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）表称谓或认定义：主语+叫/称（呼）/说/收/选+宾语1+做/为/当/是+宾语2大家都称他为先生。",
+          "examples": [
+            "老师们都说她是好学生。",
+            "王教授收我做研究生。",
+            "同学们都选他当班长。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）表爱憎义：主语 + 表扬 / 批评 + 宾语 1 + 动词 + 宾语 2",
+          "examples": [
+            "老师表扬他帮助同学。",
+            "妈妈总是批评我不整理房间。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "label": "（2）表称谓或认定义：主语+叫/称（呼）/说/收/选+宾语1+做/为/当/是+宾语2大家都称他为先生。",
+          "examples": [
+            "老师们都说她是好学生。",
+            "王教授收我做研究生。",
+            "同学们都选他当班长。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "raw_text": "【四—41】兼语句2\n（1）表爱憎义：主语 + 表扬 / 批评 + 宾语 1 + 动词 + 宾语 2\n老师表扬他帮助同学。\n妈妈总是批评我不整理房间。\n（2）表称谓或认定义：主语+叫/称（呼）/说/收/选+宾语1+做/为/当/是+宾语2大家都称他为先生。\n老师们都说她是好学生。\n王教授收我做研究生。\n同学们都选他当班长。",
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      }
+    },
+    {
+      "serial": "【四—42】",
+      "serial_number": 42,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.1",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        }
+      ],
+      "grammar_point": "“是……的”句2：强调说话人的看法或态度",
+      "examples": [
+        "这个问题是可以解决的。",
+        "这道题是很简单的。",
+        "那样的事情是绝对不会发生的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这个问题是可以解决的。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "text": "这道题是很简单的。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "text": "那样的事情是绝对不会发生的。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这个问题是可以解决的。",
+            "这道题是很简单的。",
+            "那样的事情是绝对不会发生的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—42】“是……的”句2：强调说话人的看法或态度这个问题是可以解决的。\n这道题是很简单的。\n那样的事情是绝对不会发生的。",
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            217
+          ],
+          "book_pages": [
+            211
+          ]
+        },
+        "grammar_point_prefix": "“是……的”句2：强调说话人的看法或态度",
+        "inline_examples": [
+          "这个问题是可以解决的。"
+        ]
+      }
+    },
+    {
+      "serial": "【四—43】",
+      "serial_number": 43,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.1",
+          "title": "并列复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "grammar_point": "不是……，而是……",
+      "examples": [
+        "不是……，而是……",
+        "我不是不想去，而是没时间。这不是我的书，而是他的。这件事错的不是我，而是他。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "不是……，而是……",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "text": "我不是不想去，而是没时间。这不是我的书，而是他的。这件事错的不是我，而是他。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "不是……，而是……",
+            "我不是不想去，而是没时间。这不是我的书，而是他的。这件事错的不是我，而是他。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—43】不是……，而是……\n不是……，而是……\n我不是不想去，而是没时间。这不是我的书，而是他的。这件事错的不是我，而是他。",
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      }
+    },
+    {
+      "serial": "【四—44】",
+      "serial_number": 44,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.1",
+          "title": "并列复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "grammar_point": "既……，又/也……",
+      "examples": [
+        "这件新衣服既好看，又暖和。",
+        "他既会学习，又会玩儿。",
+        "他既是我们的老师，也是我们的朋友。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这件新衣服既好看，又暖和。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "text": "他既会学习，又会玩儿。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "text": "他既是我们的老师，也是我们的朋友。",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这件新衣服既好看，又暖和。",
+            "他既会学习，又会玩儿。",
+            "他既是我们的老师，也是我们的朋友。"
+          ],
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—44】既……，又/也……\n这件新衣服既好看，又暖和。\n他既会学习，又会玩儿。\n他既是我们的老师，也是我们的朋友。",
+      "source": {
+        "pdf_pages": [
+          217
+        ],
+        "book_pages": [
+          211
+        ]
+      }
+    },
+    {
+      "serial": "【四—45】",
+      "serial_number": 45,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.2",
+          "title": "承接复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "首先……，其次……",
+      "examples": [
+        "首先我们要读一遍课文，其次我们要根据课文做一个练习。",
+        "我们球队问题很多，首先是队员不够团结，其次是训练时间很短。",
+        "评价一个学生，首先看品质，其次看成绩。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "首先我们要读一遍课文，其次我们要根据课文做一个练习。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "我们球队问题很多，首先是队员不够团结，其次是训练时间很短。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "评价一个学生，首先看品质，其次看成绩。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "首先我们要读一遍课文，其次我们要根据课文做一个练习。",
+            "我们球队问题很多，首先是队员不够团结，其次是训练时间很短。",
+            "评价一个学生，首先看品质，其次看成绩。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—45】首先……，其次……\n首先我们要读一遍课文，其次我们要根据课文做一个练习。\n我们球队问题很多，首先是队员不够团结，其次是训练时间很短。\n评价一个学生，首先看品质，其次看成绩。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—46】",
+      "serial_number": 46,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.2",
+          "title": "承接复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "……，于是……",
+      "examples": [
+        "风停了，下起雨来，于是人们纷纷打起了雨伞。他不喜欢这个工作，于是离开了这家公司。离开会的时间还早，于是我们去逛了逛书店。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "风停了，下起雨来，于是人们纷纷打起了雨伞。他不喜欢这个工作，于是离开了这家公司。离开会的时间还早，于是我们去逛了逛书店。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "风停了，下起雨来，于是人们纷纷打起了雨伞。他不喜欢这个工作，于是离开了这家公司。离开会的时间还早，于是我们去逛了逛书店。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—46】……，于是……\n风停了，下起雨来，于是人们纷纷打起了雨伞。他不喜欢这个工作，于是离开了这家公司。离开会的时间还早，于是我们去逛了逛书店。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—47】",
+      "serial_number": 47,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.3",
+          "title": "递进复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "……，甚至……",
+      "examples": [
+        "他什么都不会，甚至连最简单的汉字也写不了。她病得很严重，甚至要做手术。",
+        "妈妈真的很生气，甚至晚饭都没有吃。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他什么都不会，甚至连最简单的汉字也写不了。她病得很严重，甚至要做手术。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "妈妈真的很生气，甚至晚饭都没有吃。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他什么都不会，甚至连最简单的汉字也写不了。她病得很严重，甚至要做手术。",
+            "妈妈真的很生气，甚至晚饭都没有吃。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—47】……，甚至……\n他什么都不会，甚至连最简单的汉字也写不了。她病得很严重，甚至要做手术。\n妈妈真的很生气，甚至晚饭都没有吃。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—48】",
+      "serial_number": 48,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.4",
+          "title": "选择复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "或者……，或者……",
+      "examples": [
+        "这件事或者赶快停止，或者重新开始。",
+        "暑假或者去上海，或者去杭州，反正得出去旅行。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这件事或者赶快停止，或者重新开始。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "暑假或者去上海，或者去杭州，反正得出去旅行。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这件事或者赶快停止，或者重新开始。",
+            "暑假或者去上海，或者去杭州，反正得出去旅行。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—48】或者……，或者……\n这件事或者赶快停止，或者重新开始。\n暑假或者去上海，或者去杭州，反正得出去旅行。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—49】",
+      "serial_number": 49,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.5",
+          "title": "转折复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "……，然而……",
+      "examples": [
+        "我知道中文很有用，然而中文也太难了。",
+        "他说他不喜欢这部电影，然而我觉得很有意思。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我知道中文很有用，然而中文也太难了。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "他说他不喜欢这部电影，然而我觉得很有意思。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我知道中文很有用，然而中文也太难了。",
+            "他说他不喜欢这部电影，然而我觉得很有意思。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—49】……，然而……\n我知道中文很有用，然而中文也太难了。\n他说他不喜欢这部电影，然而我觉得很有意思。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—50】",
+      "serial_number": 50,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.6",
+          "title": "假设复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "……，否则……",
+      "examples": [
+        "我要认真复习，否则考试会不及格的。",
+        "记得带卡，否则进不了办公室。",
+        "上课前一定要预习好生词和课文，否则就听不懂老师讲的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我要认真复习，否则考试会不及格的。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "记得带卡，否则进不了办公室。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "上课前一定要预习好生词和课文，否则就听不懂老师讲的。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我要认真复习，否则考试会不及格的。",
+            "记得带卡，否则进不了办公室。",
+            "上课前一定要预习好生词和课文，否则就听不懂老师讲的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—50】……，否则……\n我要认真复习，否则考试会不及格的。\n记得带卡，否则进不了办公室。\n上课前一定要预习好生词和课文，否则就听不懂老师讲的。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—51】",
+      "serial_number": 51,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.6",
+          "title": "假设复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "假如……，（就）……",
+      "examples": [
+        "假如有困难，你一定要告诉我。",
+        "假如能通过这个考试，我就可以拿到学校的奖学金了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "假如有困难，你一定要告诉我。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        },
+        {
+          "text": "假如能通过这个考试，我就可以拿到学校的奖学金了。",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "假如有困难，你一定要告诉我。",
+            "假如能通过这个考试，我就可以拿到学校的奖学金了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—51】假如……，（就）……\n假如有困难，你一定要告诉我。\n假如能通过这个考试，我就可以拿到学校的奖学金了。",
+      "source": {
+        "pdf_pages": [
+          218
+        ],
+        "book_pages": [
+          212
+        ]
+      }
+    },
+    {
+      "serial": "【四—52】",
+      "serial_number": 52,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.6",
+          "title": "假设复句",
+          "source": {
+            "pdf_pages": [
+              218
+            ],
+            "book_pages": [
+              212
+            ]
+          }
+        }
+      ],
+      "grammar_point": "万一……，（就）……",
+      "examples": [
+        "万一我没来，你就自己先去吧。",
+        "一定要把你们的护照带上，万一需要，没带就麻烦了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "万一我没来，你就自己先去吧。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "一定要把你们的护照带上，万一需要，没带就麻烦了。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "万一我没来，你就自己先去吧。",
+            "一定要把你们的护照带上，万一需要，没带就麻烦了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—52】万一……，（就）……\n万一我没来，你就自己先去吧。\n一定要把你们的护照带上，万一需要，没带就麻烦了。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—53】",
+      "serial_number": 53,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.7",
+          "title": "条件复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "不管……，都/也……",
+      "examples": [
+        "不管明天是否下雨，我都要去看他。",
+        "不管有多难，我也会坚持学下去。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "不管明天是否下雨，我都要去看他。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "不管有多难，我也会坚持学下去。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "不管明天是否下雨，我都要去看他。",
+            "不管有多难，我也会坚持学下去。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—53】不管……，都/也……\n不管明天是否下雨，我都要去看他。\n不管有多难，我也会坚持学下去。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—54】",
+      "serial_number": 54,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.7",
+          "title": "条件复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "无论……，都/也……",
+      "examples": [
+        "无论学习多么紧张，我都坚持每天锻炼一个小时。无论他怎么说，也没有人相信他。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "无论学习多么紧张，我都坚持每天锻炼一个小时。无论他怎么说，也没有人相信他。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "无论学习多么紧张，我都坚持每天锻炼一个小时。无论他怎么说，也没有人相信他。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—54】无论……，都/也……\n无论学习多么紧张，我都坚持每天锻炼一个小时。无论他怎么说，也没有人相信他。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—55】",
+      "serial_number": 55,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.8",
+          "title": "因果复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "既然……，就……",
+      "examples": [
+        "既然这事你已经决定了，我就不说什么了。既然外面下雨了，我们就明天再去吧。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "既然这事你已经决定了，我就不说什么了。既然外面下雨了，我们就明天再去吧。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "既然这事你已经决定了，我就不说什么了。既然外面下雨了，我们就明天再去吧。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—55】既然……，就……\n既然这事你已经决定了，我就不说什么了。既然外面下雨了，我们就明天再去吧。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—56】",
+      "serial_number": 56,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.8",
+          "title": "因果复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "……，可见……",
+      "examples": [
+        "他的中文水平很高，可见他在留学期间学习是多么努力。他在我困难的时候一直帮助我，可见他是我多么好的朋友。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他的中文水平很高，可见他在留学期间学习是多么努力。他在我困难的时候一直帮助我，可见他是我多么好的朋友。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他的中文水平很高，可见他在留学期间学习是多么努力。他在我困难的时候一直帮助我，可见他是我多么好的朋友。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—56】……，可见……\n他的中文水平很高，可见他在留学期间学习是多么努力。他在我困难的时候一直帮助我，可见他是我多么好的朋友。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—57】",
+      "serial_number": 57,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.9",
+          "title": "让步复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "哪怕……，也/还……",
+      "examples": [
+        "哪怕明天下雨，足球比赛也要继续进行",
+        "哪怕再难，我也要坚持学下去。",
+        "哪怕机会不大，我还是要去试一试。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "哪怕明天下雨，足球比赛也要继续进行",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "哪怕再难，我也要坚持学下去。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "哪怕机会不大，我还是要去试一试。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "哪怕明天下雨，足球比赛也要继续进行",
+            "哪怕再难，我也要坚持学下去。",
+            "哪怕机会不大，我还是要去试一试。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—57】哪怕……，也/还……\n哪怕明天下雨，足球比赛也要继续进行\n哪怕再难，我也要坚持学下去。\n哪怕机会不大，我还是要去试一试。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—58】",
+      "serial_number": 58,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.10",
+          "title": "目的复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "……，好……",
+      "examples": [
+        "老师布置了听写作业，好帮助学生练习汉字。",
+        "我们应该不断地引导他，好让他对自己有信心。",
+        "她每天都给家里打电话，好让父母放心。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "老师布置了听写作业，好帮助学生练习汉字。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "我们应该不断地引导他，好让他对自己有信心。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "她每天都给家里打电话，好让父母放心。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "老师布置了听写作业，好帮助学生练习汉字。",
+            "我们应该不断地引导他，好让他对自己有信心。",
+            "她每天都给家里打电话，好让父母放心。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—58】……，好……\n老师布置了听写作业，好帮助学生练习汉字。\n我们应该不断地引导他，好让他对自己有信心。\n她每天都给家里打电话，好让父母放心。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—59】",
+      "serial_number": 59,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.11",
+          "title": "紧缩复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "无标记",
+      "examples": [
+        "你有事你先走。",
+        "你不怕我怕。",
+        "你想去你去。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你有事你先走。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "你不怕我怕。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        },
+        {
+          "text": "你想去你去。",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你有事你先走。",
+            "你不怕我怕。",
+            "你想去你去。"
+          ],
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—59】无标记\n你有事你先走。\n你不怕我怕。\n你想去你去。",
+      "source": {
+        "pdf_pages": [
+          219
+        ],
+        "book_pages": [
+          213
+        ]
+      }
+    },
+    {
+      "serial": "【四—60】",
+      "serial_number": 60,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              216
+            ],
+            "book_pages": [
+              210
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              217
+            ],
+            "book_pages": [
+              211
+            ]
+          }
+        },
+        {
+          "code": "A.4.5.2.11",
+          "title": "紧缩复句",
+          "source": {
+            "pdf_pages": [
+              219
+            ],
+            "book_pages": [
+              213
+            ]
+          }
+        }
+      ],
+      "grammar_point": "不……也……",
+      "examples": [
+        "60】不……也……",
+        "今天晚上我不睡觉也要把这篇作文写完。",
+        "他不吃饭也要帮我修电脑。",
+        "他不休息也要玩儿手机游戏。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "60】不……也……",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "今天晚上我不睡觉也要把这篇作文写完。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "他不吃饭也要帮我修电脑。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "他不休息也要玩儿手机游戏。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "60】不……也……",
+            "今天晚上我不睡觉也要把这篇作文写完。",
+            "他不吃饭也要帮我修电脑。",
+            "他不休息也要玩儿手机游戏。"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—60】不……也……\n60】不……也……\n今天晚上我不睡觉也要把这篇作文写完。\n他不吃饭也要帮我修电脑。\n他不休息也要玩儿手机游戏。",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "serial": "【四—61】",
+      "serial_number": 61,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.6",
+          "title": "特殊表达法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "code": "A.4.6.1",
+          "title": "数的表示法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "grammar_point": "概数表示法3：数词+来+量词",
+      "examples": [
+        "十来本 五十来斤 一百来辆"
+      ],
+      "examples_with_source": [
+        {
+          "text": "十来本 五十来斤 一百来辆",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "十来本 五十来斤 一百来辆"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—61】概数表示法3：数词+来+量词\n十来本 五十来斤 一百来辆",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "serial": "【四—62】",
+      "serial_number": 62,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.6",
+          "title": "特殊表达法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "code": "A.4.6.1",
+          "title": "数的表示法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "grammar_point": "小数、分数、百分数、倍数的表示法",
+      "examples": [
+        "零点三 三分之二 百分之五十 五倍",
+        "这一百个汉字，我认识三分之二。",
+        "这支笔的价格比原来降低了百分之五十。",
+        "三班男生人数是女生人数的三倍。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "零点三 三分之二 百分之五十 五倍",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "这一百个汉字，我认识三分之二。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "这支笔的价格比原来降低了百分之五十。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "三班男生人数是女生人数的三倍。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "零点三 三分之二 百分之五十 五倍",
+            "这一百个汉字，我认识三分之二。",
+            "这支笔的价格比原来降低了百分之五十。",
+            "三班男生人数是女生人数的三倍。"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—62】小数、分数、百分数、倍数的表示法\n零点三 三分之二 百分之五十 五倍\n这一百个汉字，我认识三分之二。\n这支笔的价格比原来降低了百分之五十。\n三班男生人数是女生人数的三倍。",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "serial": "【四—63】",
+      "serial_number": 63,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.7",
+          "title": "强调的方法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用反问句表示强调",
+      "examples": [
+        "反问句2：由疑问代词构成的反问句",
+        "他这么有名，谁不知道啊？",
+        "他去哪儿，我怎么会知道呢？",
+        "作业这么多，我哪儿有时间出去玩？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "反问句2：由疑问代词构成的反问句",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "他这么有名，谁不知道啊？",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "他去哪儿，我怎么会知道呢？",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "作业这么多，我哪儿有时间出去玩？",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "反问句2：由疑问代词构成的反问句",
+            "他这么有名，谁不知道啊？",
+            "他去哪儿，我怎么会知道呢？",
+            "作业这么多，我哪儿有时间出去玩？"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—63】用反问句表示强调\n反问句2：由疑问代词构成的反问句\n他这么有名，谁不知道啊？\n他去哪儿，我怎么会知道呢？\n作业这么多，我哪儿有时间出去玩？",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "serial": "【四—64】",
+      "serial_number": 64,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.7",
+          "title": "强调的方法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用双重否定表示强调",
+      "examples": [
+        "用双重否定表示强调",
+        "没有孩子不喜欢玩儿。",
+        "这么重要的活动我不可能不参加。",
+        "老师不会不答应我们的请求。",
+        "我们家没有不喜欢唱歌的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "用双重否定表示强调",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "没有孩子不喜欢玩儿。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "这么重要的活动我不可能不参加。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "老师不会不答应我们的请求。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "我们家没有不喜欢唱歌的。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "用双重否定表示强调",
+            "没有孩子不喜欢玩儿。",
+            "这么重要的活动我不可能不参加。",
+            "老师不会不答应我们的请求。",
+            "我们家没有不喜欢唱歌的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—64】用双重否定表示强调\n用双重否定表示强调\n没有孩子不喜欢玩儿。\n这么重要的活动我不可能不参加。\n老师不会不答应我们的请求。\n我们家没有不喜欢唱歌的。",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      }
+    },
+    {
+      "serial": "【四—65】",
+      "serial_number": 65,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.7",
+          "title": "强调的方法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“一+量词（+名词）+也（都）/也没（不）……”表示强调",
+      "examples": [
+        "我一本中文书也没看过。",
+        "我累得一步路都走不动了。",
+        "上海我一次也没去过。",
+        "刚来中国时，他一句中文也听不懂。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我一本中文书也没看过。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "我累得一步路都走不动了。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "上海我一次也没去过。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "刚来中国时，他一句中文也听不懂。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我一本中文书也没看过。",
+            "我累得一步路都走不动了。",
+            "上海我一次也没去过。",
+            "刚来中国时，他一句中文也听不懂。"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—65】用“一+量词（+名词）+也（都）/也没（不）……”表示强调我一本中文书也没看过。\n我累得一步路都走不动了。\n上海我一次也没去过。\n刚来中国时，他一句中文也听不懂。",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      },
+      "ocr_correction": {
+        "pdf_page": 220,
+        "book_page": 214,
+        "section": "A.4",
+        "inferred_serial": "【四—65】",
+        "ocr_line": "】用“一+量词（+名词）+也（都）/也没（不）……”表示强调我一本中文书也没看过。",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            220
+          ],
+          "book_pages": [
+            214
+          ]
+        },
+        "grammar_point_prefix": "用“一+量词（+名词）+也（都）/也没（不）……”表示强调",
+        "inline_examples": [
+          "我一本中文书也没看过。"
+        ]
+      }
+    },
+    {
+      "serial": "【四—66】",
+      "serial_number": 66,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.7",
+          "title": "强调的方法",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“连……也/都……”表示强调",
+      "examples": [
+        "他连这个作家的名字也没听说过。",
+        "我连最简单的汉字都写不出来。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他连这个作家的名字也没听说过。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        },
+        {
+          "text": "我连最简单的汉字都写不出来。",
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他连这个作家的名字也没听说过。",
+            "我连最简单的汉字都写不出来。"
+          ],
+          "source": {
+            "pdf_pages": [
+              220
+            ],
+            "book_pages": [
+              214
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—66】用“连……也/都……”表示强调他连这个作家的名字也没听说过。我连最简单的汉字都写不出来。",
+      "source": {
+        "pdf_pages": [
+          220
+        ],
+        "book_pages": [
+          214
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            220
+          ],
+          "book_pages": [
+            214
+          ]
+        },
+        "grammar_point_prefix": "用“连……也/都……”表示强调",
+        "inline_examples": [
+          "他连这个作家的名字也没听说过。",
+          "我连最简单的汉字都写不出来。"
+        ]
+      }
+    },
+    {
+      "serial": "【四—67】",
+      "serial_number": 67,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "不X白不X",
+      "examples": [
+        "今天班长请客，咱们不吃白不吃。",
+        "这个电影是免费的，我们为什么不去看电影？不看白不看。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "今天班长请客，咱们不吃白不吃。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "这个电影是免费的，我们为什么不去看电影？不看白不看。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "今天班长请客，咱们不吃白不吃。",
+            "这个电影是免费的，我们为什么不去看电影？不看白不看。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—67】不X白不X\n今天班长请客，咱们不吃白不吃。\n这个电影是免费的，我们为什么不去看电影？不看白不看。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—68】",
+      "serial_number": 68,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动词 + — X 是一 X",
+      "examples": [
+        "虽然日子过得很难，但也不能过一天是一天。",
+        "事情实在太多了，能做一件是一件吧。",
+        "做一道题是一道题，你一定能做完。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "虽然日子过得很难，但也不能过一天是一天。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "事情实在太多了，能做一件是一件吧。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "做一道题是一道题，你一定能做完。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "虽然日子过得很难，但也不能过一天是一天。",
+            "事情实在太多了，能做一件是一件吧。",
+            "做一道题是一道题，你一定能做完。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—68】动词 + — X 是一 X\n虽然日子过得很难，但也不能过一天是一天。\n事情实在太多了，能做一件是一件吧。\n做一道题是一道题，你一定能做完。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—69】",
+      "serial_number": 69,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "（没）有什么（好）X的",
+      "examples": [
+        "这才刚刚开始，没有什么好激动的。",
+        "你还是别担心了，有什么好害怕的。",
+        "有什么好难过的，这是我们早就想到的结果。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这才刚刚开始，没有什么好激动的。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "你还是别担心了，有什么好害怕的。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "有什么好难过的，这是我们早就想到的结果。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这才刚刚开始，没有什么好激动的。",
+            "你还是别担心了，有什么好害怕的。",
+            "有什么好难过的，这是我们早就想到的结果。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—69】（没）有什么（好）X的\n这才刚刚开始，没有什么好激动的。\n你还是别担心了，有什么好害怕的。\n有什么好难过的，这是我们早就想到的结果。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—70】",
+      "serial_number": 70,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "X是X，Y是Y",
+      "examples": [
+        "一是一，二是二，这要分清楚。",
+        "他是他，我是我，意见不同很正常。",
+        "昨天是昨天，今天是今天，你得交作业。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "一是一，二是二，这要分清楚。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "他是他，我是我，意见不同很正常。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "昨天是昨天，今天是今天，你得交作业。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "一是一，二是二，这要分清楚。",
+            "他是他，我是我，意见不同很正常。",
+            "昨天是昨天，今天是今天，你得交作业。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—70】X是X，Y是Y\n一是一，二是二，这要分清楚。\n他是他，我是我，意见不同很正常。\n昨天是昨天，今天是今天，你得交作业。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—71】",
+      "serial_number": 71,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "X也得X，不X也得X",
+      "examples": [
+        "这件事很重要，你做也得做，不做也得做。",
+        "你吃得吃，不吃也得吃，不能浪费粮食。",
+        "都病成这样了，医院你去也得去，不去也得去。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这件事很重要，你做也得做，不做也得做。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "你吃得吃，不吃也得吃，不能浪费粮食。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "都病成这样了，医院你去也得去，不去也得去。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这件事很重要，你做也得做，不做也得做。",
+            "你吃得吃，不吃也得吃，不能浪费粮食。",
+            "都病成这样了，医院你去也得去，不去也得去。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—71】X也得X，不X也得X\n这件事很重要，你做也得做，不做也得做。\n你吃得吃，不吃也得吃，不能浪费粮食。\n都病成这样了，医院你去也得去，不去也得去。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—72】",
+      "serial_number": 72,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "X就是了",
+      "examples": [
+        "你别浪费时间了，直接说就是了。",
+        "你不要生气，以后别跟他说话就是了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你别浪费时间了，直接说就是了。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "你不要生气，以后别跟他说话就是了。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你别浪费时间了，直接说就是了。",
+            "你不要生气，以后别跟他说话就是了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—72】X就是了\n你别浪费时间了，直接说就是了。\n你不要生气，以后别跟他说话就是了。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—73】",
+      "serial_number": 73,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "还×呢",
+      "examples": [
+        "还名牌儿呢，我听都没听过。",
+        "还有名的专家呢，这水平还没我高。",
+        "还著名诗人呢，这诗写的我都看不懂。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "还名牌儿呢，我听都没听过。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "还有名的专家呢，这水平还没我高。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "还著名诗人呢，这诗写的我都看不懂。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "还名牌儿呢，我听都没听过。",
+            "还有名的专家呢，这水平还没我高。",
+            "还著名诗人呢，这诗写的我都看不懂。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—73】还×呢\n还名牌儿呢，我听都没听过。\n还有名的专家呢，这水平还没我高。\n还著名诗人呢，这诗写的我都看不懂。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—74】",
+      "serial_number": 74,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "你X你的吧",
+      "examples": [
+        "你吃你的吧，别给我留。",
+        "没有什么事，你休息你的吧！",
+        "你忙你的吧，我跟孩子玩儿一会儿。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你吃你的吧，别给我留。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "没有什么事，你休息你的吧！",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "你忙你的吧，我跟孩子玩儿一会儿。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你吃你的吧，别给我留。",
+            "没有什么事，你休息你的吧！",
+            "你忙你的吧，我跟孩子玩儿一会儿。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—74】你X你的吧\n你吃你的吧，别给我留。\n没有什么事，你休息你的吧！\n你忙你的吧，我跟孩子玩儿一会儿。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—75】",
+      "serial_number": 75,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "让/叫你X你就X",
+      "examples": [
+        "让你做你就做，别多问了。",
+        "叫你吃你就吃，其他的你别管。",
+        "让你安静你就安静，别那么多话。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "让你做你就做，别多问了。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "叫你吃你就吃，其他的你别管。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        },
+        {
+          "text": "让你安静你就安静，别那么多话。",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "让你做你就做，别多问了。",
+            "叫你吃你就吃，其他的你别管。",
+            "让你安静你就安静，别那么多话。"
+          ],
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—75】让/叫你X你就X\n让你做你就做，别多问了。\n叫你吃你就吃，其他的你别管。\n让你安静你就安静，别那么多话。",
+      "source": {
+        "pdf_pages": [
+          221
+        ],
+        "book_pages": [
+          215
+        ]
+      }
+    },
+    {
+      "serial": "【四—76】",
+      "serial_number": 76,
+      "level": "四级",
+      "category_path": [
+        {
+          "code": "A.4.8",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              221
+            ],
+            "book_pages": [
+              215
+            ]
+          }
+        }
+      ],
+      "grammar_point": "说什么/怎么（着）也得X",
+      "examples": [
+        "他生病了，我说什么也得去看看他。",
+        "这么重要的活动，你怎么也得来一下儿。",
+        "没时间了，说什么也得走了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他生病了，我说什么也得去看看他。",
+          "source": {
+            "pdf_pages": [
+              222
+            ],
+            "book_pages": [
+              216
+            ]
+          }
+        },
+        {
+          "text": "这么重要的活动，你怎么也得来一下儿。",
+          "source": {
+            "pdf_pages": [
+              222
+            ],
+            "book_pages": [
+              216
+            ]
+          }
+        },
+        {
+          "text": "没时间了，说什么也得走了。",
+          "source": {
+            "pdf_pages": [
+              222
+            ],
+            "book_pages": [
+              216
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他生病了，我说什么也得去看看他。",
+            "这么重要的活动，你怎么也得来一下儿。",
+            "没时间了，说什么也得走了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              222
+            ],
+            "book_pages": [
+              216
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【四—76】说什么/怎么（着）也得X\n他生病了，我说什么也得去看看他。\n这么重要的活动，你怎么也得来一下儿。\n没时间了，说什么也得走了。",
+      "source": {
+        "pdf_pages": [
+          222
+        ],
+        "book_pages": [
+          216
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "expected_count": 76,
+    "actual_count": 76,
+    "entry_count_matches_standard": true,
+    "serial_sequence_complete": true,
+    "all_headings_have_source": true,
+    "all_items_have_source": true,
+    "all_example_blocks_have_source": true,
+    "cross_page_items": [
+      {
+        "serial": "【四—14】",
+        "grammar_point": "对于",
+        "source": {
+          "pdf_pages": [
+            212,
+            213
+          ],
+          "book_pages": [
+            206,
+            207
+          ]
+        }
+      }
+    ],
+    "ocr_serial_corrections": [
+      {
+        "pdf_page": 220,
+        "book_page": 214,
+        "section": "A.4",
+        "inferred_serial": "【四—65】",
+        "ocr_line": "】用“一+量词（+名词）+也（都）/也没（不）……”表示强调我一本中文书也没看过。",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    ],
+    "manual_content_corrections": [],
+    "md_item_count": 76,
+    "md_json_item_count_matches": true
+  }
+}

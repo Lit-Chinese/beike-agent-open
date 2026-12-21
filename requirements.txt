@@ -1,0 +1,9 @@
+# 运行时依赖（Python ≥ 3.11）。版本和 deploy/m1-web/Dockerfile 构建出的镜像里装的一致。
+#   python3 -m pip install -r requirements.txt
+python-docx==1.2.0      # 教案出 Word（scripts/lesson_docx.py）
+python-pptx==1.0.2      # 课件交付验收、读 PPTX（pptkit/acceptance.py）
+Pillow==12.3.0          # 图片缩放、预览图
+fpdf2==2.8.8            # 词卡、练习、字帖、UNO、部首卡、游戏卡片 PDF
+pypdfium2==5.13.0       # PDF 出预览图、自查
+fonttools==4.66.0       # 查字体里有没有这个字
+pypinyin==0.55.0        # 拼音兜底（词表里查不到时；scripts/pinyin_std.py）

@@ -1,0 +1,43 @@
+# 备课系统网页版的基础设置（scripts/run_beike_web.mjs 挂载）。不含任何本机路径，
+# Mac 本地和服务器容器共用。办公技能那一行由启动器按本机情况另外生成。
+
+- id: agent-default-model
+  config:
+    provider: deepseek-official
+    model: deepseek-flash
+    reasoningEffort: low
+
+- id: session-log-deepseek
+  config:
+    enabled: false
+
+# 备用模型（DeepSeek 官方出故障时顶上）：
+# dsh 底座里本来就挂着多家模型插件 llm-pi-ai（没配置时什么也不做），这里给它填上阿里百炼一家、一个模型。
+# 默认仍是 DeepSeek；DeepSeek 出故障时，老师在输入框下方的模型选择里换成“Qwen3.8-Flash（备用）”就能接着做，不是自动切换。
+# 选 qwen3.8-flash：用同一张课堂配图＋查等级工具比过，看图对、工具调用对，每步比 DeepSeek 慢 2—3 倍；
+# 3.8-max 看图 90 秒还认错字，3.7-plus 不收 PDF。
+# 注册账号的 dsh 只有假密钥，DASHSCOPE_BASE_URL 指向登录门的密钥中转（relay.mjs 的 /dashscope/compatible-mode/v1），
+# 中转换上真密钥再出去；负责人那一份没设这个变量，直连百炼。
+- id: llm-pi-ai
+  config:
+    providers:
+      bailian:
+        displayName: 阿里百炼（备用）
+        api: openai-completions
+        baseURL: !!js "process.env.DASHSCOPE_BASE_URL || 'https://dashscope.aliyuncs.com/compatible-mode/v1'"
+        apiKeyEnv: DASHSCOPE_API_KEY
+        compat:
+          supportsDeveloperRole: false
+          supportsStore: false
+          supportsStrictMode: false
+          supportsReasoningEffort: false
+          maxTokensField: max_tokens
+          thinkingFormat: qwen
+        models:
+          - id: qwen3.8-flash
+            name: Qwen3.8-Flash（备用）
+            input: [text, image]
+            reasoningEfforts:
+              'off':
+              low: low
+              high: high

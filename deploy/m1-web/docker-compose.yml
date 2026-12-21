@@ -1,0 +1,59 @@
+# 备课系统网页版（M1）的容器：自己的目录、镜像、容器、网络和端口。
+#
+#   cd /srv/beike-dsh-m1/app/beike-dsh/deploy/m1-web
+#   docker compose -p beike-dsh-m1 up -d          # 启动或按新配置重启
+#   docker compose -p beike-dsh-m1 logs -f        # 看日志
+#
+# 端口 8095 对外开放（任何电脑、任何浏览器直接用），地址 http://your-server.example.com:8095。
+# 进门要用户名和密码（登录门 gate.mjs，账号用 add-user-from-mac.sh 加）。
+# 开了注册（BEIKE_GATE_REGISTER=1）时：登录页有“注册一个”，自己注册的账号各有一份自己的 dsh 和文件夹（backends.mjs），
+# 只看得见自己的课；负责人的 root 照旧是原来那一份。注册账号拿不到模型密钥，请求经登录门里的密钥中转（relay.mjs）。
+services:
+  web:
+    # 镜像标签是 dsh 提交号前 7 位（构建见 Dockerfile）；504a01a 是 dsh 0.2.1-rc.4。
+    image: beike-dsh-m1:504a01a
+    container_name: beike-dsh-m1
+    restart: unless-stopped
+    # dsh 会开很多子进程跑命令，用 Docker 自带的 init 收尸、转发停止信号
+    init: true
+    env_file:
+      - /srv/beike-dsh-m1/secrets.env
+    environment:
+      BEIKE_DSH_HOME: /srv/state/home
+      BEIKE_TASKS_DIR: /srv/state/tasks
+      BEIKE_TASK_ROOT: /srv/state/chain-runtime
+      # dsh 的办公运行时没有打 Linux 版，做 Word 走容器里装好的 python-docx
+      BEIKE_OFFICE_RUNTIME: ''
+      BEIKE_OWNER_ID: demo
+      BEIKE_TASK_ID: demo-lesson
+      # 登录门：账号（加盐摘要）和签登录 cookie 的钥匙放这里；启动器把 dsh 这次启动的登录口令写在后一个文件里，门拿它替人登录 dsh
+      BEIKE_GATE_DIR: /srv/state/gate
+      BEIKE_WEB_TOKEN_FILE: /srv/state/home/.beike-web-token
+      # 注册页＋每人一份 dsh。同时开着的最多 6 份（示例值；每份闲着三四百 MB、认真备课时到七八百 MB），
+      # 满了先停关了网页的，都开着就排队（“前面还有 N 人排队，请耐心等候约 M 分钟”）；
+      # 30 分钟没动静的自动停，下次进来十几秒内重新起来，课都还在
+      BEIKE_GATE_REGISTER: '1'
+      BEIKE_MAX_RUNNING: '6'
+      BEIKE_IDLE_MINUTES: '30'
+      # 注册账号那几份 dsh 也要认公网地址（同下面的 --trusted-host；换域名时两处都加）
+      BEIKE_TRUSTED_HOSTS: your-server.example.com:8095
+    # dsh 只肯监听 127.0.0.1（它的安全设计，不许把能执行命令的服务开到网络上），
+    # 所以容器里用登录门 gate.mjs 在 3091 收请求：没登录的给登录页，登录了转给 127.0.0.1:3090。
+    # 要退回不带登录的原样转发，把下面的 gate.mjs 换成 forward.mjs。
+    # 用公网地址访问时，浏览器带来的 Host 是 your-server.example.com:8095，要用 --trusted-host 告诉 dsh 这个地址可信；
+    # 经 SSH 隧道用 localhost 访问，dsh 本来就认。换成域名时在末尾再加一个 --trusted-host 域名:端口
+    command:
+      - sh
+      - -c
+      - >-
+        node /srv/app/beike-dsh/deploy/m1-web/gate.mjs 3091 3090 &
+        exec node /srv/app/beike-dsh/scripts/run_beike_web.mjs --host 127.0.0.1 --port 3090
+        --trusted-host your-server.example.com:8095
+    ports:
+      - 8095:3091
+    volumes:
+      # 备课系统的代码和数据：服务器上改这里，容器里只读
+      - /srv/beike-dsh-m1/app:/srv/app:ro
+      # 会话、设置、备课任务文件夹、备课工具的运行记录
+      - /srv/beike-dsh-m1/state:/srv/state
+    mem_limit: 5g   # 6 份 × 最多约 0.8 GB，加负责人那一份和登录门

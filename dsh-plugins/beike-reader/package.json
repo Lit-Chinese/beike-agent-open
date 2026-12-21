@@ -1,0 +1,17 @@
+{
+  "name": "@beike/dsh-client-ui-beike-reader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "书页预览与文件下载：回答里提到的书、思维链里的原话出处点了能看书上那一页；生成的 Word、PDF 等文件卡片和预览上加下载按钮。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-deliverables", "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"]
+    }
+  }
+}

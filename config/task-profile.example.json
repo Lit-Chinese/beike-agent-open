@@ -1,0 +1,9 @@
+{
+  "duration_min": 40,
+  "content_focus": "交际",
+  "target_output": "真实使用",
+  "level": "初级下",
+  "facts": ["话题贴近学生"],
+  "not_facts": ["可设计信息差"],
+  "guards": {}
+}

@@ -1,0 +1,617 @@
+{
+ "苹果": {
+  "model": "apple",
+  "en": "apple",
+  "kit": "Kenney Food Kit"
+ },
+ "香蕉": {
+  "model": "banana",
+  "en": "banana",
+  "kit": "Kenney Food Kit"
+ },
+ "西瓜": {
+  "model": "watermelon",
+  "en": "watermelon",
+  "kit": "Kenney Food Kit"
+ },
+ "葡萄": {
+  "model": "grapes",
+  "en": "grapes",
+  "kit": "Kenney Food Kit"
+ },
+ "梨": {
+  "model": "pear",
+  "en": "pear",
+  "kit": "Kenney Food Kit"
+ },
+ "橙子": {
+  "model": "orange",
+  "en": "orange",
+  "kit": "Kenney Food Kit"
+ },
+ "橘子": {
+  "model": "orange",
+  "en": "tangerine",
+  "kit": "Kenney Food Kit"
+ },
+ "柠檬": {
+  "model": "lemon",
+  "en": "lemon",
+  "kit": "Kenney Food Kit"
+ },
+ "草莓": {
+  "model": "strawberry",
+  "en": "strawberry",
+  "kit": "Kenney Food Kit"
+ },
+ "樱桃": {
+  "model": "cherries",
+  "en": "cherry",
+  "kit": "Kenney Food Kit"
+ },
+ "菠萝": {
+  "model": "pineapple",
+  "en": "pineapple",
+  "kit": "Kenney Food Kit"
+ },
+ "椰子": {
+  "model": "coconut",
+  "en": "coconut",
+  "kit": "Kenney Food Kit"
+ },
+ "西红柿": {
+  "model": "tomato",
+  "en": "tomato",
+  "kit": "Kenney Food Kit"
+ },
+ "番茄": {
+  "model": "tomato",
+  "en": "tomato",
+  "kit": "Kenney Food Kit"
+ },
+ "胡萝卜": {
+  "model": "carrot",
+  "en": "carrot",
+  "kit": "Kenney Food Kit"
+ },
+ "白菜": {
+  "model": "cabbage",
+  "en": "Chinese cabbage",
+  "kit": "Kenney Food Kit"
+ },
+ "卷心菜": {
+  "model": "cabbage",
+  "en": "cabbage",
+  "kit": "Kenney Food Kit"
+ },
+ "西兰花": {
+  "model": "broccoli",
+  "en": "broccoli",
+  "kit": "Kenney Food Kit"
+ },
+ "菜花": {
+  "model": "cauliflower",
+  "en": "cauliflower",
+  "kit": "Kenney Food Kit"
+ },
+ "玉米": {
+  "model": "corn",
+  "en": "corn",
+  "kit": "Kenney Food Kit"
+ },
+ "茄子": {
+  "model": "eggplant",
+  "en": "eggplant",
+  "kit": "Kenney Food Kit"
+ },
+ "洋葱": {
+  "model": "onion",
+  "en": "onion",
+  "kit": "Kenney Food Kit"
+ },
+ "蘑菇": {
+  "model": "mushroom",
+  "en": "mushroom",
+  "kit": "Kenney Food Kit"
+ },
+ "南瓜": {
+  "model": "pumpkin",
+  "en": "pumpkin",
+  "kit": "Kenney Food Kit"
+ },
+ "青椒": {
+  "model": "pepper",
+  "en": "green pepper",
+  "kit": "Kenney Food Kit"
+ },
+ "鸡蛋": {
+  "model": "egg",
+  "en": "egg",
+  "kit": "Kenney Food Kit"
+ },
+ "面包": {
+  "model": "bread",
+  "en": "bread",
+  "kit": "Kenney Food Kit"
+ },
+ "蛋糕": {
+  "model": "cake",
+  "en": "cake",
+  "kit": "Kenney Food Kit"
+ },
+ "生日蛋糕": {
+  "model": "cake-birthday",
+  "en": "birthday cake",
+  "kit": "Kenney Food Kit"
+ },
+ "饼干": {
+  "model": "cookie",
+  "en": "cookie",
+  "kit": "Kenney Food Kit"
+ },
+ "冰淇淋": {
+  "model": "ice-cream",
+  "en": "ice cream",
+  "kit": "Kenney Food Kit"
+ },
+ "汉堡": {
+  "model": "burger",
+  "en": "hamburger",
+  "kit": "Kenney Food Kit"
+ },
+ "汉堡包": {
+  "model": "burger",
+  "en": "hamburger",
+  "kit": "Kenney Food Kit"
+ },
+ "比萨": {
+  "model": "pizza",
+  "en": "pizza",
+  "kit": "Kenney Food Kit"
+ },
+ "披萨": {
+  "model": "pizza",
+  "en": "pizza",
+  "kit": "Kenney Food Kit"
+ },
+ "薯条": {
+  "model": "fries",
+  "en": "French fries",
+  "kit": "Kenney Food Kit"
+ },
+ "热狗": {
+  "model": "hot-dog",
+  "en": "hot dog",
+  "kit": "Kenney Food Kit"
+ },
+ "三明治": {
+  "model": "sandwich",
+  "en": "sandwich",
+  "kit": "Kenney Food Kit"
+ },
+ "寿司": {
+  "model": "sushi-salmon",
+  "en": "sushi",
+  "kit": "Kenney Food Kit"
+ },
+ "饭团": {
+  "model": "rice-ball",
+  "en": "rice ball",
+  "kit": "Kenney Food Kit"
+ },
+ "鱼": {
+  "model": "fish",
+  "en": "fish",
+  "kit": "Kenney Food Kit"
+ },
+ "肉": {
+  "model": "meat-cooked",
+  "en": "meat",
+  "kit": "Kenney Food Kit"
+ },
+ "香肠": {
+  "model": "sausage",
+  "en": "sausage",
+  "kit": "Kenney Food Kit"
+ },
+ "奶酪": {
+  "model": "cheese",
+  "en": "cheese",
+  "kit": "Kenney Food Kit"
+ },
+ "牛奶": {
+  "model": "carton",
+  "en": "milk",
+  "kit": "Kenney Food Kit"
+ },
+ "可乐": {
+  "model": "soda-can",
+  "en": "cola",
+  "kit": "Kenney Food Kit"
+ },
+ "汽水": {
+  "model": "soda-can",
+  "en": "soda",
+  "kit": "Kenney Food Kit"
+ },
+ "饮料": {
+  "model": "soda-bottle",
+  "en": "drink",
+  "kit": "Kenney Food Kit"
+ },
+ "茶": {
+  "model": "cup-tea",
+  "en": "tea",
+  "kit": "Kenney Food Kit"
+ },
+ "咖啡": {
+  "model": "cup-coffee",
+  "en": "coffee",
+  "kit": "Kenney Food Kit"
+ },
+ "杯子": {
+  "model": "mug",
+  "en": "cup",
+  "kit": "Kenney Food Kit"
+ },
+ "碗": {
+  "model": "bowl",
+  "en": "bowl",
+  "kit": "Kenney Food Kit"
+ },
+ "盘子": {
+  "model": "plate",
+  "en": "plate",
+  "kit": "Kenney Food Kit"
+ },
+ "筷子": {
+  "model": "chopstick",
+  "en": "chopsticks",
+  "kit": "Kenney Food Kit"
+ },
+ "勺子": {
+  "model": "utensil-spoon",
+  "en": "spoon",
+  "kit": "Kenney Food Kit"
+ },
+ "叉子": {
+  "model": "utensil-fork",
+  "en": "fork",
+  "kit": "Kenney Food Kit"
+ },
+ "刀": {
+  "model": "utensil-knife",
+  "en": "knife",
+  "kit": "Kenney Food Kit"
+ },
+ "刀子": {
+  "model": "utensil-knife",
+  "en": "knife",
+  "kit": "Kenney Food Kit"
+ },
+ "锅": {
+  "model": "pot",
+  "en": "pot",
+  "kit": "Kenney Food Kit"
+ },
+ "甜甜圈": {
+  "model": "donut",
+  "en": "donut",
+  "kit": "Kenney Food Kit"
+ },
+ "巧克力": {
+  "model": "chocolate",
+  "en": "chocolate",
+  "kit": "Kenney Food Kit"
+ },
+ "糖": {
+  "model": "lollypop",
+  "en": "candy",
+  "kit": "Kenney Food Kit"
+ },
+ "糖果": {
+  "model": "lollypop",
+  "en": "candy",
+  "kit": "Kenney Food Kit"
+ },
+ "蜂蜜": {
+  "model": "honey",
+  "en": "honey",
+  "kit": "Kenney Food Kit"
+ },
+ "红酒": {
+  "model": "wine-red",
+  "en": "red wine",
+  "kit": "Kenney Food Kit"
+ },
+ "汤": {
+  "model": "bowl-soup",
+  "en": "soup",
+  "kit": "Kenney Food Kit"
+ },
+ "购物篮": {
+  "model": "shopping-basket",
+  "en": "shopping basket",
+  "kit": "Kenney Mini Shop"
+ },
+ "篮子": {
+  "model": "shopping-basket",
+  "en": "basket",
+  "kit": "Kenney Mini Shop"
+ },
+ "购物车": {
+  "model": "shopping-cart",
+  "en": "shopping cart",
+  "kit": "Kenney Mini Shop"
+ },
+ "收银台": {
+  "model": "cash-register",
+  "en": "checkout counter",
+  "kit": "Kenney Mini Shop"
+ },
+ "收银机": {
+  "model": "cash-register",
+  "en": "cash register",
+  "kit": "Kenney Mini Shop"
+ },
+ "货架": {
+  "model": "shelf-boxes",
+  "en": "shelf",
+  "kit": "Kenney Mini Shop"
+ },
+ "冰柜": {
+  "model": "freezer",
+  "en": "freezer",
+  "kit": "Kenney Mini Shop"
+ },
+ "售货员": {
+  "model": "character-employee",
+  "en": "shop assistant",
+  "kit": "Kenney Mini Shop"
+ },
+ "店员": {
+  "model": "character-employee",
+  "en": "shop assistant",
+  "kit": "Kenney Mini Shop"
+ },
+ "服务员": {
+  "model": "character-employee",
+  "en": "waiter",
+  "kit": "Kenney Mini Shop"
+ },
+ "鲜花": {
+  "model": "display-flowers",
+  "en": "flowers",
+  "kit": "Kenney Mini Shop"
+ },
+ "桌子": {
+  "model": "table",
+  "en": "table",
+  "kit": "Kenney Furniture Kit"
+ },
+ "书桌": {
+  "model": "desk",
+  "en": "desk",
+  "kit": "Kenney Furniture Kit"
+ },
+ "课桌": {
+  "model": "desk",
+  "en": "desk",
+  "kit": "Kenney Furniture Kit"
+ },
+ "椅子": {
+  "model": "chair",
+  "en": "chair",
+  "kit": "Kenney Furniture Kit"
+ },
+ "沙发": {
+  "model": "lounge-sofa",
+  "en": "sofa",
+  "kit": "Kenney Furniture Kit"
+ },
+ "床": {
+  "model": "bed-single",
+  "en": "bed",
+  "kit": "Kenney Furniture Kit"
+ },
+ "书架": {
+  "model": "bookcase-open",
+  "en": "bookshelf",
+  "kit": "Kenney Furniture Kit"
+ },
+ "书": {
+  "model": "books",
+  "en": "book",
+  "kit": "Kenney Furniture Kit"
+ },
+ "电视": {
+  "model": "television-modern",
+  "en": "TV",
+  "kit": "Kenney Furniture Kit"
+ },
+ "电视机": {
+  "model": "television-modern",
+  "en": "TV set",
+  "kit": "Kenney Furniture Kit"
+ },
+ "电脑": {
+  "model": "computer-screen",
+  "en": "computer",
+  "kit": "Kenney Furniture Kit"
+ },
+ "笔记本电脑": {
+  "model": "laptop",
+  "en": "laptop",
+  "kit": "Kenney Furniture Kit"
+ },
+ "键盘": {
+  "model": "computer-keyboard",
+  "en": "keyboard",
+  "kit": "Kenney Furniture Kit"
+ },
+ "鼠标": {
+  "model": "computer-mouse",
+  "en": "mouse",
+  "kit": "Kenney Furniture Kit"
+ },
+ "台灯": {
+  "model": "lamp-round-table",
+  "en": "desk lamp",
+  "kit": "Kenney Furniture Kit"
+ },
+ "冰箱": {
+  "model": "kitchen-fridge",
+  "en": "fridge",
+  "kit": "Kenney Furniture Kit"
+ },
+ "洗衣机": {
+  "model": "washer",
+  "en": "washing machine",
+  "kit": "Kenney Furniture Kit"
+ },
+ "微波炉": {
+  "model": "kitchen-microwave",
+  "en": "microwave",
+  "kit": "Kenney Furniture Kit"
+ },
+ "马桶": {
+  "model": "toilet",
+  "en": "toilet",
+  "kit": "Kenney Furniture Kit"
+ },
+ "浴缸": {
+  "model": "bathtub",
+  "en": "bathtub",
+  "kit": "Kenney Furniture Kit"
+ },
+ "花盆": {
+  "model": "potted-plant",
+  "en": "flowerpot",
+  "kit": "Kenney Furniture Kit"
+ },
+ "垃圾桶": {
+  "model": "trashcan",
+  "en": "trash can",
+  "kit": "Kenney Furniture Kit"
+ },
+ "箱子": {
+  "model": "cardboard-box-closed",
+  "en": "box",
+  "kit": "Kenney Furniture Kit"
+ },
+ "收音机": {
+  "model": "radio",
+  "en": "radio",
+  "kit": "Kenney Furniture Kit"
+ },
+ "音箱": {
+  "model": "speaker",
+  "en": "speaker",
+  "kit": "Kenney Furniture Kit"
+ },
+ "衣架": {
+  "model": "coat-rack-standing",
+  "en": "coat rack",
+  "kit": "Kenney Furniture Kit"
+ },
+ "玩具熊": {
+  "model": "bear",
+  "en": "teddy bear",
+  "kit": "Kenney Furniture Kit"
+ },
+ "枕头": {
+  "model": "pillow",
+  "en": "pillow",
+  "kit": "Kenney Furniture Kit"
+ },
+ "长椅": {
+  "model": "bench",
+  "en": "bench",
+  "kit": "Kenney Furniture Kit"
+ },
+ "黑板": {
+  "model": "blackboard",
+  "en": "blackboard",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "书包": {
+  "model": "schoolbag",
+  "en": "schoolbag",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "铅笔": {
+  "model": "pencil",
+  "en": "pencil",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "尺子": {
+  "model": "ruler",
+  "en": "ruler",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "直尺": {
+  "model": "ruler",
+  "en": "ruler",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "橡皮": {
+  "model": "eraser",
+  "en": "eraser",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "橡皮擦": {
+  "model": "eraser",
+  "en": "eraser",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "钟": {
+  "model": "clock",
+  "en": "clock",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "时钟": {
+  "model": "clock",
+  "en": "clock",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "挂钟": {
+  "model": "clock",
+  "en": "clock",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "地球仪": {
+  "model": "globe",
+  "en": "globe",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "雨伞": {
+  "model": "umbrella",
+  "en": "umbrella",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "伞": {
+  "model": "umbrella",
+  "en": "umbrella",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "手机": {
+  "model": "phone",
+  "en": "mobile phone",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "本子": {
+  "model": "notebook",
+  "en": "notebook",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "作业本": {
+  "model": "notebook",
+  "en": "notebook",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ },
+ "笔记本": {
+  "model": "notebook",
+  "en": "notebook",
+  "kit": "代码搭（照 img2threejs 的做法）"
+ }
+}

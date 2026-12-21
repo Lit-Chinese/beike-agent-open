@@ -1,0 +1,879 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "DC7",
+  "node_name": "开发和选择教学材料",
+  "fixed_question": "本课开发和选择的教学材料是什么？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [
+    {
+      "gate_id": "DC7.gate.content",
+      "question": "本课要开发的材料主要服务什么教学对象？",
+      "kind": "parallel_route",
+      "routes": [
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC7.Q.hanzi"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC7.Q.phonetic"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "DC7.Q1"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "DC7.Q1",
+      "question": "本课的目标语言主要靠哪一类材料被学生接触和使用？",
+      "required": true,
+      "level": 2,
+      "parent": "DC7.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC7.c01",
+          "label": "做法 DC7.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC7.Q1.textbook.adapt"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC7.c02",
+          "label": "做法 DC7.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC7.Q1.visual.purpose"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC7.c03",
+          "label": "做法 DC7.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "DC7.Q1.activity.kit"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC7.c04",
+          "label": "做法 DC7.Q1-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "DC7.Q1.scaffold.stage"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC7.c05",
+          "label": "做法 DC7.Q1-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "DC7.Q1.authentic.type"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q2",
+      "question": "这些材料通过什么媒介呈现？设备失灵时怎么办？",
+      "required": true,
+      "level": 2,
+      "parent": "DC7.fixed_question",
+      "orthogonal_to": "DC7.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "DC7.c06",
+      "options": [
+        {
+          "label": "做法 DC7.Q2-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q2-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q2-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q2-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q2-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q3",
+      "question": "教师侧要留下什么文档与证据材料？",
+      "required": false,
+      "level": 2,
+      "parent": "DC7.fixed_question",
+      "orthogonal_to": "DC7.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "DC7.c07",
+      "options": [
+        {
+          "label": "做法 DC7.Q3-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q3-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q3-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q3-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q3-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q3-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q3-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q.hanzi",
+      "question": "汉字专项材料选哪些？",
+      "level": 2,
+      "parent": "DC7.fixed_question",
+      "gated_by": "DC7.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "DC7.c08",
+      "options": [
+        {
+          "label": "做法 DC7.Q.hanzi-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.hanzi-8（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q.phonetic",
+      "question": "语音专项材料按什么组织？",
+      "level": 2,
+      "parent": "DC7.fixed_question",
+      "gated_by": "DC7.gate.content",
+      "canonical_id": "DC7.c09",
+      "options": [
+        {
+          "label": "做法 DC7.Q.phonetic-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.phonetic-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.phonetic-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q.phonetic-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q2.f13",
+      "question": "教学媒体取舍的比较方式",
+      "required": false,
+      "level": 2,
+      "parent": "DC7.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC7.Q2.f13-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q2.f13-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q2.f13-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "DC7.Q1.textbook.adapt",
+      "question": "教材给的例句和练习直接用，还是补写、改写或另编？",
+      "level": 3,
+      "parent_q": "DC7.Q1",
+      "triggered_by": "DC7.c01",
+      "guard": {
+        "kind": "scope_load",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "label": "做法 DC7.Q1.textbook.adapt-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.textbook.adapt-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.textbook.adapt-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.textbook.adapt-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c01",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q1.visual.purpose",
+      "question": "直观材料主要用来做什么？",
+      "level": 3,
+      "parent_q": "DC7.Q1",
+      "triggered_by": "DC7.c02",
+      "options": [
+        {
+          "label": "做法 DC7.Q1.visual.purpose-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.visual.purpose-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.visual.purpose-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.visual.purpose-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.visual.purpose-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.visual.purpose-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c02",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q1.activity.kit",
+      "question": "按哪种活动形态配材料？",
+      "level": 3,
+      "parent_q": "DC7.Q1",
+      "triggered_by": "DC7.c03",
+      "options": [
+        {
+          "label": "做法 DC7.Q1.activity.kit-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.activity.kit-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.activity.kit-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.activity.kit-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.activity.kit-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.activity.kit-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c03",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q1.scaffold.stage",
+      "question": "支架材料放在哪个环节？",
+      "level": 3,
+      "parent_q": "DC7.Q1",
+      "triggered_by": "DC7.c04",
+      "options": [
+        {
+          "label": "做法 DC7.Q1.scaffold.stage-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.scaffold.stage-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.scaffold.stage-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.scaffold.stage-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.scaffold.stage-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c04",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.scaffold.stage-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c04",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q1.authentic.type",
+      "question": "真实与文化材料取哪一类？",
+      "level": 3,
+      "parent_q": "DC7.Q1",
+      "triggered_by": "DC7.c05",
+      "options": [
+        {
+          "label": "做法 DC7.Q1.authentic.type-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.authentic.type-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.authentic.type-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.authentic.type-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC7.c05",
+          "spawns": [
+            "DC7.Q1.authentic.food"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC7.Q1.authentic.food",
+      "question": "饮食体验的材料怎么定？动手到什么程度、要不要真吃？",
+      "level": 4,
+      "parent_q": "DC7.Q1.authentic.type",
+      "triggered_by": "DC7.Q1.authentic.type",
+      "triggered_by_option": "做法 DC7.Q1.authentic.type-4（示例，请替换）",
+      "options": [
+        {
+          "label": "做法 DC7.Q1.authentic.food-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.authentic.food-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.authentic.food-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC7.Q1.authentic.food-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "DC7.c05",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

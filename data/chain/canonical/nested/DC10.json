@@ -1,0 +1,166 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "DC10",
+  "node_name": "总结性评价",
+  "fixed_question": "对这堂课、这份设计，最后下一个什么样的总体判断？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [],
+  "questions": [
+    {
+      "q_id": "DC10.Q1",
+      "question": "这一轮总结性判断，评的是谁的成果、由谁下？",
+      "required": true,
+      "level": 2,
+      "parent": "DC10.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "DC10.c01",
+          "label": "做法 DC10.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC10.c02",
+          "label": "做法 DC10.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "DC10.c03",
+          "label": "做法 DC10.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "fairness",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC10.Q2",
+      "question": "这个总体结论保留哪些限制？",
+      "required": true,
+      "level": 2,
+      "parent": "DC10.fixed_question",
+      "orthogonal_to": "DC10.Q1",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 DC10.Q2-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC10.c01"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC10.Q2-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC10.c01",
+            "DC10.c02"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC10.Q2-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC10.c01",
+            "DC10.c02"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC10.Q2-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": [
+            "DC10.c01",
+            "DC10.c02"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "DC10.Q1.f13",
+      "question": "单课设计与课堂质量的评价体系",
+      "required": false,
+      "level": 2,
+      "parent": "DC10.fixed_question",
+      "options": [
+        {
+          "label": "做法 DC10.Q1.f13-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC10.Q1.f13-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 DC10.Q1.f13-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": []
+}

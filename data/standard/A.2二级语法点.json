@@ -1,0 +1,9084 @@
+{
+  "schema_version": "1.0.0",
+  "document": {
+    "document_id": "GF-0025-2021",
+    "title": "国际中文教育中文水平等级标准",
+    "source_file": "data/raw/等级标准.pdf",
+    "source_ocr": "<原始资料>/等级标准.pdf_by_PaddleOCR-VL-1.6.json"
+  },
+  "appendix": "附录A（规范性）语法等级大纲",
+  "section": "A.2",
+  "title": "二级语法点",
+  "level": "二级",
+  "source_range": {
+    "pdf_pages": [
+      185,
+      197
+    ],
+    "book_pages": [
+      179,
+      191
+    ]
+  },
+  "page_boundaries": {
+    "appendix_start": {
+      "pdf_page": 176,
+      "book_page": 170
+    },
+    "section_start": {
+      "pdf_page": 185,
+      "book_page": 179,
+      "title": "二级语法点"
+    },
+    "section_range": {
+      "pdf_pages": [
+        185,
+        197
+      ],
+      "book_pages": [
+        179,
+        191
+      ]
+    },
+    "appendix_end": {
+      "pdf_page": 260,
+      "book_page": 254
+    }
+  },
+  "headings": [
+    {
+      "code": "A.2.1",
+      "title": "词类",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.1",
+      "title": "动词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.2",
+      "title": "代词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.3",
+      "title": "形容词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.4",
+      "title": "数词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.5",
+      "title": "量词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.6",
+      "title": "副词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.7",
+      "title": "介词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.7.1",
+      "title": "引出时间",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.7.2",
+      "title": "引出方向、路径",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.7.3",
+      "title": "引出对象",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.7.4",
+      "title": "引出目的、原因",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.8",
+      "title": "连词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.9",
+      "title": "助词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "code": "A.2.1.10",
+      "title": "叹词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "code": "A.2.2",
+      "title": "短语",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "code": "A.2.2.1",
+      "title": "结构类型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "code": "A.2.2.2",
+      "title": "功能类型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "code": "A.2.2.3",
+      "title": "固定短语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "code": "A.2.2.3.1",
+      "title": "其他",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "code": "A.2.3",
+      "title": "固定格式",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "code": "A.2.4",
+      "title": "句子成分",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "code": "A.2.4.1",
+      "title": "谓语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "code": "A.2.4.2",
+      "title": "补语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          192
+        ],
+        "book_pages": [
+          186
+        ]
+      }
+    },
+    {
+      "code": "A.2.5",
+      "title": "句子的类型",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "code": "A.2.5.1",
+      "title": "句型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "code": "A.2.5.2",
+      "title": "特殊句型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "code": "A.2.5.3",
+      "title": "复句",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          194
+        ],
+        "book_pages": [
+          188
+        ]
+      }
+    },
+    {
+      "code": "A.2.6",
+      "title": "动作的态",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "code": "A.2.7",
+      "title": "特殊表达法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "code": "A.2.8",
+      "title": "强调的方法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "code": "A.2.9",
+      "title": "提问的方法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "code": "A.2.10",
+      "title": "口语格式",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "serial": "【二—01】",
+      "serial_number": 1,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.1",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "能愿动词",
+      "examples": [
+        "他可能出去了。",
+        "我今天不可能写完这么多作业。",
+        "老师，我可以进来吗？",
+        "这儿不可以停车。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）可能",
+          "examples": [
+            "他可能出去了。",
+            "我今天不可能写完这么多作业。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）可以",
+          "examples": [
+            "老师，我可以进来吗？",
+            "这儿不可以停车。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）可能",
+          "examples": [
+            "他可能出去了。",
+            "我今天不可能写完这么多作业。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "label": "（2）可以",
+          "examples": [
+            "老师，我可以进来吗？",
+            "这儿不可以停车。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—01】能愿动词\n（1）可能\n他可能出去了。\n我今天不可能写完这么多作业。\n（2）可以\n老师，我可以进来吗？这儿不可以停车。",
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "serial": "【二—02】",
+      "serial_number": 2,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.1",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "能愿动词：该、应该",
+      "examples": [
+        "你该吃药了。",
+        "你们应该去检查一下儿身体。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你该吃药了。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "你们应该去检查一下儿身体。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你该吃药了。",
+            "你们应该去检查一下儿身体。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—02】能愿动词：该、应该\n你该吃药了。\n你们应该去检查一下儿身体。",
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "serial": "【二—03】",
+      "serial_number": 3,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.1",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "能愿动词：愿意",
+      "examples": [
+        "她很愿意帮助同学。",
+        "我不愿意去外地工作。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她很愿意帮助同学。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "我不愿意去外地工作。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她很愿意帮助同学。",
+            "我不愿意去外地工作。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—03】能愿动词：愿意\n她很愿意帮助同学。\n我不愿意去外地工作。",
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "serial": "【二—04】",
+      "serial_number": 4,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.1",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动词重叠：AA、A-A、A了A、ABAB",
+      "examples": [
+        "我能 用 用你的手机吗？",
+        "你 \\underset{\\cdot}{想}\\underset{\\cdot}{一}\\underset{\\cdot}{想} $这个字的意思。",
+        "他 \\underset{\\cdot}{看}\\underset{\\cdot}{了}\\underset{\\cdot}{看} $我，没说话。",
+        "请 \\underset{\\cdot}{介}\\underset{\\cdot}{绍}\\underset{\\cdot}{介}\\underset{\\cdot}{绍} $你的朋友。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我能 用 用你的手机吗？",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "你 \\underset{\\cdot}{想}\\underset{\\cdot}{一}\\underset{\\cdot}{想} $这个字的意思。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "他 \\underset{\\cdot}{看}\\underset{\\cdot}{了}\\underset{\\cdot}{看} $我，没说话。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "请 \\underset{\\cdot}{介}\\underset{\\cdot}{绍}\\underset{\\cdot}{介}\\underset{\\cdot}{绍} $你的朋友。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我能 用 用你的手机吗？",
+            "你 \\underset{\\cdot}{想}\\underset{\\cdot}{一}\\underset{\\cdot}{想} $这个字的意思。",
+            "他 \\underset{\\cdot}{看}\\underset{\\cdot}{了}\\underset{\\cdot}{看} $我，没说话。",
+            "请 \\underset{\\cdot}{介}\\underset{\\cdot}{绍}\\underset{\\cdot}{介}\\underset{\\cdot}{绍} $你的朋友。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—04】动词重叠：AA、A-A、A了A、ABAB\n我能 用 用你的手机吗？\n你 \\underset{\\cdot}{想}\\underset{\\cdot}{一}\\underset{\\cdot}{想} $这个字的意思。\n他 \\underset{\\cdot}{看}\\underset{\\cdot}{了}\\underset{\\cdot}{看} $我，没说话。\n请 \\underset{\\cdot}{介}\\underset{\\cdot}{绍}\\underset{\\cdot}{介}\\underset{\\cdot}{绍} $你的朋友。",
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "serial": "【二—05】",
+      "serial_number": 5,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.2",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "疑问代词：多久、为什么、怎么样、怎样",
+      "examples": [
+        "昨天的作业，你写了多久？",
+        "你为什么不去上课？",
+        "爸爸的身体怎么样？",
+        "这个字怎样写？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "昨天的作业，你写了多久？",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "你为什么不去上课？",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "爸爸的身体怎么样？",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "这个字怎样写？",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "昨天的作业，你写了多久？",
+            "你为什么不去上课？",
+            "爸爸的身体怎么样？",
+            "这个字怎样写？"
+          ],
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—05】疑问代词：多久、为什么、怎么样、怎样\n昨天的作业，你写了多久？\n你为什么不去上课？\n爸爸的身体怎么样？\n这个字怎样写？",
+      "source": {
+        "pdf_pages": [
+          185
+        ],
+        "book_pages": [
+          179
+        ]
+      }
+    },
+    {
+      "serial": "【二—06】",
+      "serial_number": 6,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.2",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "人称代词：别人、大家、它、它们、咱、咱们、自己",
+      "examples": [
+        "我想听听别人的意见。",
+        "大家一起唱歌吧。",
+        "那个书包很好看，我喜欢它的颜色。",
+        "我家有猫有狗，它们都是我的朋友。",
+        "咱一起走吧。",
+        "明天咱们去动物园，怎么样？",
+        "你一定要相信自己。",
+        "自己的事自己做。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我想听听别人的意见。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "大家一起唱歌吧。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "那个书包很好看，我喜欢它的颜色。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "我家有猫有狗，它们都是我的朋友。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "咱一起走吧。",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "text": "明天咱们去动物园，怎么样？",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "你一定要相信自己。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "自己的事自己做。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我想听听别人的意见。",
+            "大家一起唱歌吧。",
+            "那个书包很好看，我喜欢它的颜色。",
+            "我家有猫有狗，它们都是我的朋友。",
+            "咱一起走吧。",
+            "明天咱们去动物园，怎么样？",
+            "你一定要相信自己。",
+            "自己的事自己做。"
+          ],
+          "source": {
+            "pdf_pages": [
+              185,
+              186
+            ],
+            "book_pages": [
+              179,
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—06】人称代词：别人、大家、它、它们、咱、咱们、自己\n我想听听别人的意见。\n大家一起唱歌吧。\n那个书包很好看，我喜欢它的颜色。\n我家有猫有狗，它们都是我的朋友。\n咱一起走吧。\n明天咱们去动物园，怎么样？\n你一定要相信自己。\n自己的事自己做。",
+      "source": {
+        "pdf_pages": [
+          185,
+          186
+        ],
+        "book_pages": [
+          179,
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—07】",
+      "serial_number": 7,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.2",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        }
+      ],
+      "grammar_point": "指示代词：那么、那样、这么、这样",
+      "examples": [
+        "你女朋友有她那么漂亮吗？",
+        "筷子不能那样拿。",
+        "他哥哥有你这么高。",
+        "这个汉字这样写。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你女朋友有她那么漂亮吗？",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "筷子不能那样拿。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "他哥哥有你这么高。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "这个汉字这样写。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你女朋友有她那么漂亮吗？",
+            "筷子不能那样拿。",
+            "他哥哥有你这么高。",
+            "这个汉字这样写。"
+          ],
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—07】指示代词：那么、那样、这么、这样\n你女朋友有她那么漂亮吗？\n筷子不能那样拿。\n他哥哥有你这么高。\n这个汉字这样写。",
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—08】",
+      "serial_number": 8,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.3",
+          "title": "形容词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "形容词重叠：AA、AABB",
+      "examples": [
+        "那个女孩儿 \\underset{\\cdot}{高}\\underset{\\cdot}{高} $的个子，大大的眼睛，非常漂亮。",
+        "这个房间 \\underset{\\cdot}{干}\\underset{\\cdot}{干}\\underset{\\cdot}{净}\\underset{\\cdot}{净} $的。",
+        "他们都 \\underset{\\cdot}{高}\\underset{\\cdot}{高}\\underset{\\cdot}{兴}\\underset{\\cdot}{兴} $地回家了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "那个女孩儿 \\underset{\\cdot}{高}\\underset{\\cdot}{高} $的个子，大大的眼睛，非常漂亮。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "这个房间 \\underset{\\cdot}{干}\\underset{\\cdot}{干}\\underset{\\cdot}{净}\\underset{\\cdot}{净} $的。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "他们都 \\underset{\\cdot}{高}\\underset{\\cdot}{高}\\underset{\\cdot}{兴}\\underset{\\cdot}{兴} $地回家了。",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "那个女孩儿 \\underset{\\cdot}{高}\\underset{\\cdot}{高} $的个子，大大的眼睛，非常漂亮。",
+            "这个房间 \\underset{\\cdot}{干}\\underset{\\cdot}{干}\\underset{\\cdot}{净}\\underset{\\cdot}{净} $的。",
+            "他们都 \\underset{\\cdot}{高}\\underset{\\cdot}{高}\\underset{\\cdot}{兴}\\underset{\\cdot}{兴} $地回家了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—08】形容词重叠：AA、AABB\n那个女孩儿 \\underset{\\cdot}{高}\\underset{\\cdot}{高} $的个子，大大的眼睛，非常漂亮。\n这个房间 \\underset{\\cdot}{干}\\underset{\\cdot}{干}\\underset{\\cdot}{净}\\underset{\\cdot}{净} $的。\n他们都 \\underset{\\cdot}{高}\\underset{\\cdot}{高}\\underset{\\cdot}{兴}\\underset{\\cdot}{兴} $地回家了。",
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—09】",
+      "serial_number": 9,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.4",
+          "title": "数词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "千、万、亿",
+      "examples": [
+        "一千三百五十二 三千五（百） 三千零五十 三千零五",
+        "两万一千四百六十五 五万六（千） 五万零六百 五万零六",
+        "四亿五千万 四亿五千六百七十二万",
+        "序数词（见【二72】“序数表示法”"
+      ],
+      "examples_with_source": [
+        {
+          "text": "一千三百五十二 三千五（百） 三千零五十 三千零五",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "两万一千四百六十五 五万六（千） 五万零六百 五万零六",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "四亿五千万 四亿五千六百七十二万",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "序数词（见【二72】“序数表示法”",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "一千三百五十二 三千五（百） 三千零五十 三千零五",
+            "两万一千四百六十五 五万六（千） 五万零六百 五万零六",
+            "四亿五千万 四亿五千六百七十二万",
+            "序数词（见【二72】“序数表示法”"
+          ],
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—09】千、万、亿\n一千三百五十二 三千五（百） 三千零五十 三千零五\n两万一千四百六十五 五万六（千） 五万零六百 五万零六\n四亿五千万 四亿五千六百七十二万\n序数词（见【二72】“序数表示法”",
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—10】",
+      "serial_number": 10,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.5",
+          "title": "量词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名量词：层、封、件、条、位",
+      "examples": [
+        "两层楼 一封信 一件衣服 一条河 一位老师"
+      ],
+      "examples_with_source": [
+        {
+          "text": "两层楼 一封信 一件衣服 一条河 一位老师",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "两层楼 一封信 一件衣服 一条河 一位老师"
+          ],
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—10】名量词：层、封、件、条、位\n两层楼 一封信 一件衣服 一条河 一位老师",
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—11】",
+      "serial_number": 11,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.5",
+          "title": "量词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动量词：遍、次、场、回、下",
+      "examples": [
+        "看两遍 去一次 哭一场 来两回 打一下儿"
+      ],
+      "examples_with_source": [
+        {
+          "text": "看两遍 去一次 哭一场 来两回 打一下儿",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "看两遍 去一次 哭一场 来两回 打一下儿"
+          ],
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—11】动量词：遍、次、场、回、下\n看两遍 去一次 哭一场 来两回 打一下儿",
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—12】",
+      "serial_number": 12,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.5",
+          "title": "量词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "时量词：分钟、年、天、周",
+      "examples": [
+        "十分钟 两年 五天 三周"
+      ],
+      "examples_with_source": [
+        {
+          "text": "十分钟 两年 五天 三周",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "十分钟 两年 五天 三周"
+          ],
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—12】时量词：分钟、年、天、周\n十分钟 两年 五天 三周",
+      "source": {
+        "pdf_pages": [
+          186
+        ],
+        "book_pages": [
+          180
+        ]
+      }
+    },
+    {
+      "serial": "【二—13】",
+      "serial_number": 13,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "程度副词：多、多么、好、更、十分、特别、挺、有（一）点儿",
+      "examples": [
+        "这孩子多可爱啊！",
+        "那些花多么漂亮啊！",
+        "这个教室好大啊！",
+        "他很高，他弟弟更高。",
+        "这包子十分好吃。",
+        "王老师的儿子特别可爱。",
+        "那儿挺安静的。",
+        "今天天气有（一）点儿热。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这孩子多可爱啊！",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "那些花多么漂亮啊！",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        },
+        {
+          "text": "这个教室好大啊！",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "他很高，他弟弟更高。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "这包子十分好吃。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "王老师的儿子特别可爱。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "那儿挺安静的。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "今天天气有（一）点儿热。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这孩子多可爱啊！",
+            "那些花多么漂亮啊！",
+            "这个教室好大啊！",
+            "他很高，他弟弟更高。",
+            "这包子十分好吃。",
+            "王老师的儿子特别可爱。",
+            "那儿挺安静的。",
+            "今天天气有（一）点儿热。"
+          ],
+          "source": {
+            "pdf_pages": [
+              186,
+              187
+            ],
+            "book_pages": [
+              180,
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—13】程度副词：多、多么、好、更、十分、特别、挺、有（一）点儿这孩子多可爱啊！\n那些花多么漂亮啊！\n这个教室好大啊！\n他很高，他弟弟更高。\n这包子十分好吃。\n王老师的儿子特别可爱。\n那儿挺安静的。\n今天天气有（一）点儿热。",
+      "source": {
+        "pdf_pages": [
+          186,
+          187
+        ],
+        "book_pages": [
+          180,
+          181
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            186
+          ],
+          "book_pages": [
+            180
+          ]
+        },
+        "grammar_point_prefix": "程度副词：多、多么、好、更、十分、特别、挺、有（一）点儿",
+        "inline_examples": [
+          "这孩子多可爱啊！"
+        ]
+      }
+    },
+    {
+      "serial": "【二—14】",
+      "serial_number": 14,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "范围、协同副词：全、一共、只",
+      "examples": [
+        "同学们全来了。",
+        "我们班一共有二十人。",
+        "卡里只有二百块钱。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "同学们全来了。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "我们班一共有二十人。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "卡里只有二百块钱。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "同学们全来了。",
+            "我们班一共有二十人。",
+            "卡里只有二百块钱。"
+          ],
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—14】范围、协同副词：全、一共、只\n同学们全来了。\n我们班一共有二十人。\n卡里只有二百块钱。",
+      "source": {
+        "pdf_pages": [
+          187
+        ],
+        "book_pages": [
+          181
+        ]
+      }
+    },
+    {
+      "serial": "【二—15】",
+      "serial_number": 15,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "时间副词：刚、刚刚、还 ^2、忽然、一直、已经",
+      "examples": [
+        "时间副词：刚、刚刚、还、忽然、一直、已经",
+        "我刚从学校回到家。",
+        "白老师刚刚从国外回来。",
+        "外边还在下雨呢。",
+        "街上的灯忽然都亮了。",
+        "她一直在说话。",
+        "校长已经下班了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "时间副词：刚、刚刚、还、忽然、一直、已经",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "我刚从学校回到家。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "白老师刚刚从国外回来。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "外边还在下雨呢。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "街上的灯忽然都亮了。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "她一直在说话。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "校长已经下班了。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "时间副词：刚、刚刚、还、忽然、一直、已经",
+            "我刚从学校回到家。",
+            "白老师刚刚从国外回来。",
+            "外边还在下雨呢。",
+            "街上的灯忽然都亮了。",
+            "她一直在说话。",
+            "校长已经下班了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—15】时间副词：刚、刚刚、还 ^2、忽然、一直、已经\n时间副词：刚、刚刚、还、忽然、一直、已经\n我刚从学校回到家。\n白老师刚刚从国外回来。\n外边还在下雨呢。\n街上的灯忽然都亮了。\n她一直在说话。\n校长已经下班了。",
+      "source": {
+        "pdf_pages": [
+          187
+        ],
+        "book_pages": [
+          181
+        ]
+      }
+    },
+    {
+      "serial": "【二—16】",
+      "serial_number": 16,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "频率、重复副词：重新、经常、老、老是、又",
+      "examples": [
+        "频率、重复副词：重新、经常、老、老是、又",
+        "这篇作文我要重新写一遍。",
+        "我经常看见他在图书馆学习。",
+        "这个汉字有点儿难，我老写错。",
+        "这个月北京老是下雨。",
+        "我们队又进了一个球。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "频率、重复副词：重新、经常、老、老是、又",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "这篇作文我要重新写一遍。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "我经常看见他在图书馆学习。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "这个汉字有点儿难，我老写错。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "这个月北京老是下雨。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "我们队又进了一个球。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "频率、重复副词：重新、经常、老、老是、又",
+            "这篇作文我要重新写一遍。",
+            "我经常看见他在图书馆学习。",
+            "这个汉字有点儿难，我老写错。",
+            "这个月北京老是下雨。",
+            "我们队又进了一个球。"
+          ],
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—16】频率、重复副词：重新、经常、老、老是、又\n频率、重复副词：重新、经常、老、老是、又\n这篇作文我要重新写一遍。\n我经常看见他在图书馆学习。\n这个汉字有点儿难，我老写错。\n这个月北京老是下雨。\n我们队又进了一个球。",
+      "source": {
+        "pdf_pages": [
+          187
+        ],
+        "book_pages": [
+          181
+        ]
+      }
+    },
+    {
+      "serial": "【二—17】",
+      "serial_number": 17,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "关联副词：就",
+      "examples": [
+        "如果明天天气好，我就去爬山。",
+        "你有时间的话，我们就一起出去走走吧。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "如果明天天气好，我就去爬山。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "你有时间的话，我们就一起出去走走吧。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "如果明天天气好，我就去爬山。",
+            "你有时间的话，我们就一起出去走走吧。"
+          ],
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—17】关联副词：就\n如果明天天气好，我就去爬山。\n你有时间的话，我们就一起出去走走吧。",
+      "source": {
+        "pdf_pages": [
+          187
+        ],
+        "book_pages": [
+          181
+        ]
+      }
+    },
+    {
+      "serial": "【二—18】",
+      "serial_number": 18,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "方式副词：故意",
+      "examples": [
+        "说话的时候，他故意提高声音，这样大家都能听见。我不是故意弄坏电脑的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "说话的时候，他故意提高声音，这样大家都能听见。我不是故意弄坏电脑的。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "说话的时候，他故意提高声音，这样大家都能听见。我不是故意弄坏电脑的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—18】方式副词：故意\n说话的时候，他故意提高声音，这样大家都能听见。我不是故意弄坏电脑的。",
+      "source": {
+        "pdf_pages": [
+          187
+        ],
+        "book_pages": [
+          181
+        ]
+      }
+    },
+    {
+      "serial": "【二—19】",
+      "serial_number": 19,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "情态副词：必须、差不多、好像、一定、也许",
+      "examples": [
+        "要取得好成绩，大家必须努力学习。",
+        "机票差不多要两千块钱。",
+        "今天好像要下雨。",
+        "你到北京后，一定要去看看王老师。",
+        "我今年也许会去中国学习中文。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "要取得好成绩，大家必须努力学习。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "机票差不多要两千块钱。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "今天好像要下雨。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "你到北京后，一定要去看看王老师。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        },
+        {
+          "text": "我今年也许会去中国学习中文。",
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "要取得好成绩，大家必须努力学习。",
+            "机票差不多要两千块钱。",
+            "今天好像要下雨。",
+            "你到北京后，一定要去看看王老师。",
+            "我今年也许会去中国学习中文。"
+          ],
+          "source": {
+            "pdf_pages": [
+              187
+            ],
+            "book_pages": [
+              181
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—19】情态副词：必须、差不多、好像、一定、也许\n要取得好成绩，大家必须努力学习。\n机票差不多要两千块钱。\n今天好像要下雨。\n你到北京后，一定要去看看王老师。\n我今年也许会去中国学习中文。",
+      "source": {
+        "pdf_pages": [
+          187
+        ],
+        "book_pages": [
+          181
+        ]
+      }
+    },
+    {
+      "serial": "【二—20】",
+      "serial_number": 20,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              186
+            ],
+            "book_pages": [
+              180
+            ]
+          }
+        }
+      ],
+      "grammar_point": "语气副词：才 ^1、都 ^2、就 ^2、正好",
+      "examples": [
+        "我今天八点才起床。",
+        "她一百块钱才买了两本书。",
+        "都十二点了，我们该睡觉了。",
+        "班长七点半就到教室了。",
+        "他一遍就听懂了这个很长的句子。",
+        "今年我的生日正好是星期天。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我今天八点才起床。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "她一百块钱才买了两本书。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "都十二点了，我们该睡觉了。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "班长七点半就到教室了。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "他一遍就听懂了这个很长的句子。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "今年我的生日正好是星期天。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我今天八点才起床。",
+            "她一百块钱才买了两本书。",
+            "都十二点了，我们该睡觉了。",
+            "班长七点半就到教室了。",
+            "他一遍就听懂了这个很长的句子。",
+            "今年我的生日正好是星期天。"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—20】语气副词：才 ^1、都 ^2、就 ^2、正好\n我今天八点才起床。\n她一百块钱才买了两本书。\n都十二点了，我们该睡觉了。\n班长七点半就到教室了。\n他一遍就听懂了这个很长的句子。\n今年我的生日正好是星期天。",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—21】",
+      "serial_number": 21,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.1",
+          "title": "引出时间",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "当",
+      "examples": [
+        "当他进来的时候，我们正在看电视。",
+        "当爸爸回来的时候，妈妈已经做好晚饭了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "当他进来的时候，我们正在看电视。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "当爸爸回来的时候，妈妈已经做好晚饭了。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "当他进来的时候，我们正在看电视。",
+            "当爸爸回来的时候，妈妈已经做好晚饭了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—21】当\n当他进来的时候，我们正在看电视。\n当爸爸回来的时候，妈妈已经做好晚饭了。",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—22】",
+      "serial_number": 22,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.2",
+          "title": "引出方向、路径",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "往",
+      "examples": [
+        "你往左走，就能看见洗手间。你往前走一百米就到了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你往左走，就能看见洗手间。你往前走一百米就到了。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你往左走，就能看见洗手间。你往前走一百米就到了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—22】往\n你往左走，就能看见洗手间。你往前走一百米就到了。",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—23】",
+      "serial_number": 23,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.2",
+          "title": "引出方向、路径",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "向 ^1",
+      "examples": [
+        "你向西边看，看见西山了吗？他向图书馆走去了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你向西边看，看见西山了吗？他向图书馆走去了。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你向西边看，看见西山了吗？他向图书馆走去了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—23】向 ^1\n你向西边看，看见西山了吗？他向图书馆走去了。",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—24】",
+      "serial_number": 24,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.2",
+          "title": "引出方向、路径",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "从 ^2",
+      "examples": [
+        "你从这儿走，五分钟就到书店了。",
+        "这路公交车从我们学校门口过。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你从这儿走，五分钟就到书店了。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "这路公交车从我们学校门口过。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你从这儿走，五分钟就到书店了。",
+            "这路公交车从我们学校门口过。"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—24】从 ^2\n你从这儿走，五分钟就到书店了。\n这路公交车从我们学校门口过。",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—25】",
+      "serial_number": 25,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.3",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "对",
+      "examples": [
+        "她对顾客非常热情。",
+        "这件事你对他说了吗？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她对顾客非常热情。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "这件事你对他说了吗？",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她对顾客非常热情。",
+            "这件事你对他说了吗？"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—25】对\n她对顾客非常热情。\n这件事你对他说了吗？",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—26】",
+      "serial_number": 26,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.3",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "给",
+      "examples": [
+        "我晚上要给女朋友打电话。",
+        "她后天过生日，我们给她送什么礼物呢？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我晚上要给女朋友打电话。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "她后天过生日，我们给她送什么礼物呢？",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我晚上要给女朋友打电话。",
+            "她后天过生日，我们给她送什么礼物呢？"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—26】给\n我晚上要给女朋友打电话。\n她后天过生日，我们给她送什么礼物呢？",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—27】",
+      "serial_number": 27,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.3",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "grammar_point": "离",
+      "examples": [
+        "这儿离车站有点儿远。",
+        "现在离放假有一个星期的时间。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这儿离车站有点儿远。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "text": "现在离放假有一个星期的时间。",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这儿离车站有点儿远。",
+            "现在离放假有一个星期的时间。"
+          ],
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—27】离\n这儿离车站有点儿远。\n现在离放假有一个星期的时间。",
+      "source": {
+        "pdf_pages": [
+          188
+        ],
+        "book_pages": [
+          182
+        ]
+      }
+    },
+    {
+      "serial": "【二—28】",
+      "serial_number": 28,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              188
+            ],
+            "book_pages": [
+              182
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.7.4",
+          "title": "引出目的、原因",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "为 ^1",
+      "examples": [
+        "为大家的健康干杯！",
+        "我们都为你的好成绩高兴。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "为大家的健康干杯！",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "我们都为你的好成绩高兴。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "为大家的健康干杯！",
+            "我们都为你的好成绩高兴。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—28】为 ^1\n为大家的健康干杯！\n我们都为你的好成绩高兴。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—29】",
+      "serial_number": 29,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.8",
+          "title": "连词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "连接词或短语：或、或者",
+      "examples": [
+        "星期天我想去看电影或听音乐会。",
+        "我下午去打球或者去爬山。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "星期天我想去看电影或听音乐会。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "我下午去打球或者去爬山。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "星期天我想去看电影或听音乐会。",
+            "我下午去打球或者去爬山。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—29】连接词或短语：或、或者\n星期天我想去看电影或听音乐会。\n我下午去打球或者去爬山。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—30】",
+      "serial_number": 30,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.8",
+          "title": "连词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "连接分句或句子：不过、但、但是、而且、那、如果、虽然、只要",
+      "examples": [
+        "现在已经是冬天了，但北京还不太冷。",
+        "你不去，那我就一个人去。",
+        "（“不过、但是、而且、如果、虽然、只要”例句参见复句部分）"
+      ],
+      "examples_with_source": [
+        {
+          "text": "现在已经是冬天了，但北京还不太冷。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "你不去，那我就一个人去。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "（“不过、但是、而且、如果、虽然、只要”例句参见复句部分）",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "现在已经是冬天了，但北京还不太冷。",
+            "你不去，那我就一个人去。",
+            "（“不过、但是、而且、如果、虽然、只要”例句参见复句部分）"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—30】连接分句或句子：不过、但、但是、而且、那、如果、虽然、只要\n现在已经是冬天了，但北京还不太冷。\n你不去，那我就一个人去。\n（“不过、但是、而且、如果、虽然、只要”例句参见复句部分）",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—31】",
+      "serial_number": 31,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "结构助词：得",
+      "examples": [
+        "他走得有点儿快。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他走得有点儿快。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他走得有点儿快。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—31】结构助词：得\n他走得有点儿快。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—32】",
+      "serial_number": 32,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动态助词：过",
+      "examples": [
+        "她篮球打得很不错。",
+        "我去过一次中国。/ 我没去过中国。",
+        "他学过一点儿中文。/ 他没学过中文。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她篮球打得很不错。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "我去过一次中国。/ 我没去过中国。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "他学过一点儿中文。/ 他没学过中文。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她篮球打得很不错。",
+            "我去过一次中国。/ 我没去过中国。",
+            "他学过一点儿中文。/ 他没学过中文。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—32】动态助词：过\n她篮球打得很不错。\n我去过一次中国。/ 我没去过中国。\n他学过一点儿中文。/ 他没学过中文。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—33】",
+      "serial_number": 33,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动态助词：着",
+      "examples": [
+        "门关着。/门没关着。",
+        "电视开着呢。/电视没开着。",
+        "他穿着一件黑大衣。",
+        "孩子们在教室里高兴地 唱着歌。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "门关着。/门没关着。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "电视开着呢。/电视没开着。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "他穿着一件黑大衣。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "孩子们在教室里高兴地 唱着歌。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "门关着。/门没关着。",
+            "电视开着呢。/电视没开着。",
+            "他穿着一件黑大衣。",
+            "孩子们在教室里高兴地 唱着歌。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—33】动态助词：着\n门关着。/门没关着。\n电视开着呢。/电视没开着。\n他穿着一件黑大衣。\n孩子们在教室里高兴地 唱着歌。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—34】",
+      "serial_number": 34,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "语气助词：啊 ^1、吧 ^2、的 ^2",
+      "examples": [
+        "今天真冷啊！",
+        "您是老师吧？",
+        "我是昨天来的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "今天真冷啊！",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "您是老师吧？",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "我是昨天来的。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "今天真冷啊！",
+            "您是老师吧？",
+            "我是昨天来的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—34】语气助词：啊 ^1、吧 ^2、的 ^2\n今天真冷啊！\n您是老师吧？\n我是昨天来的。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—35】",
+      "serial_number": 35,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "grammar_point": "其他助词：的话、等",
+      "examples": [
+        "你要来的话，就给我打个电话，我去接你。",
+        "我去超市买了很多东西，有酒、水果、牛奶等。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你要来的话，就给我打个电话，我去接你。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        },
+        {
+          "text": "我去超市买了很多东西，有酒、水果、牛奶等。",
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你要来的话，就给我打个电话，我去接你。",
+            "我去超市买了很多东西，有酒、水果、牛奶等。"
+          ],
+          "source": {
+            "pdf_pages": [
+              189
+            ],
+            "book_pages": [
+              183
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—35】其他助词：的话、等\n你要来的话，就给我打个电话，我去接你。\n我去超市买了很多东西，有酒、水果、牛奶等。",
+      "source": {
+        "pdf_pages": [
+          189
+        ],
+        "book_pages": [
+          183
+        ]
+      }
+    },
+    {
+      "serial": "【二—36】",
+      "serial_number": 36,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              185
+            ],
+            "book_pages": [
+              179
+            ]
+          }
+        },
+        {
+          "code": "A.2.1.10",
+          "title": "叹词",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "grammar_point": "喂",
+      "examples": [
+        "喂，是王老师吗？",
+        "喂，您找哪位？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "喂，是王老师吗？",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "text": "喂，您找哪位？",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "喂，是王老师吗？",
+            "喂，您找哪位？"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—36】喂\n喂，是王老师吗？\n喂，您找哪位？",
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "serial": "【二—37】",
+      "serial_number": 37,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.1",
+          "title": "结构类型",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "grammar_point": "基本结构类型",
+      "examples": [
+        "北京上海 我和他 又大又干净 去不去",
+        "新衣服 学校的图书馆 认真学习 特别开心",
+        "买东西 吃水果 学习中文 进教室",
+        "听清楚 走来 说得很高兴 听两遍",
+        "我休息 他出国 教室很大 学习认真"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）联合短语",
+          "examples": [
+            "北京上海 我和他 又大又干净 去不去"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）偏正短语",
+          "examples": [
+            "新衣服 学校的图书馆 认真学习 特别开心"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（3）动宾短语",
+          "examples": [
+            "买东西 吃水果 学习中文 进教室"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（4）动补短语",
+          "examples": [
+            "听清楚 走来 说得很高兴 听两遍"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（5）主谓短语",
+          "examples": [
+            "我休息 他出国 教室很大 学习认真"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）联合短语",
+          "examples": [
+            "北京上海 我和他 又大又干净 去不去"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "label": "（2）偏正短语",
+          "examples": [
+            "新衣服 学校的图书馆 认真学习 特别开心"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "label": "（3）动宾短语",
+          "examples": [
+            "买东西 吃水果 学习中文 进教室"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "label": "（4）动补短语",
+          "examples": [
+            "听清楚 走来 说得很高兴 听两遍"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "label": "（5）主谓短语",
+          "examples": [
+            "我休息 他出国 教室很大 学习认真"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—37】基本结构类型\n（1）联合短语\n北京上海 我和他 又大又干净 去不去\n（2）偏正短语\n新衣服 学校的图书馆 认真学习 特别开心\n（3）动宾短语\n买东西 吃水果 学习中文 进教室\n（4）动补短语\n听清楚 走来 说得很高兴 听两遍\n（5）主谓短语\n我休息 他出国 教室很大 学习认真",
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "serial": "【二—38】",
+      "serial_number": 38,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.1",
+          "title": "结构类型",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "grammar_point": "其他结构类型1",
+      "examples": [
+        "我的 黑色的 新的 吃的 他买的",
+        "去买东西 哭着说 坐飞机去北京 去图书馆借书"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）“的”字短语",
+          "examples": [
+            "我的 黑色的 新的 吃的 他买的"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）连谓短语",
+          "examples": [
+            "去买东西 哭着说 坐飞机去北京 去图书馆借书"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）“的”字短语",
+          "examples": [
+            "我的 黑色的 新的 吃的 他买的"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "label": "（2）连谓短语",
+          "examples": [
+            "去买东西 哭着说 坐飞机去北京 去图书馆借书"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—38】其他结构类型1\n（1）“的”字短语\n我的 黑色的 新的 吃的 他买的\n（2）连谓短语\n去买东西 哭着说 坐飞机去北京 去图书馆借书",
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "serial": "【二—39】",
+      "serial_number": 39,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.2",
+          "title": "功能类型",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名词性短语",
+      "examples": [
+        "新书 我的衣服 中文水平 一条河 两本 这件"
+      ],
+      "examples_with_source": [
+        {
+          "text": "新书 我的衣服 中文水平 一条河 两本 这件",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "新书 我的衣服 中文水平 一条河 两本 这件"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—39】名词性短语\n新书 我的衣服 中文水平 一条河 两本 这件",
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "serial": "【二—40】",
+      "serial_number": 40,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.2",
+          "title": "功能类型",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动词性短语",
+      "examples": [
+        "买水果 写完 拿出来 常常休息 可以去"
+      ],
+      "examples_with_source": [
+        {
+          "text": "买水果 写完 拿出来 常常休息 可以去",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "买水果 写完 拿出来 常常休息 可以去"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—40】动词性短语\n买水果 写完 拿出来 常常休息 可以去",
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "serial": "【二—41】",
+      "serial_number": 41,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.2",
+          "title": "功能类型",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "grammar_point": "形容词性短语",
+      "examples": [
+        "很舒服 非常高兴 大一点儿 又漂亮又可爱"
+      ],
+      "examples_with_source": [
+        {
+          "text": "很舒服 非常高兴 大一点儿 又漂亮又可爱",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "很舒服 非常高兴 大一点儿 又漂亮又可爱"
+          ],
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—41】形容词性短语\n很舒服 非常高兴 大一点儿 又漂亮又可爱",
+      "source": {
+        "pdf_pages": [
+          190
+        ],
+        "book_pages": [
+          184
+        ]
+      }
+    },
+    {
+      "serial": "【二—42】",
+      "serial_number": 42,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.3",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.3.1",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "不一会儿",
+      "examples": [
+        "今天的作业我不一会儿就做完了。",
+        "我们走到车站，不一会儿，公交车就来了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "今天的作业我不一会儿就做完了。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "我们走到车站，不一会儿，公交车就来了。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "今天的作业我不一会儿就做完了。",
+            "我们走到车站，不一会儿，公交车就来了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—42】不一会儿\n今天的作业我不一会儿就做完了。\n我们走到车站，不一会儿，公交车就来了。",
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "serial": "【二—43】",
+      "serial_number": 43,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.3",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.3.1",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "什么的",
+      "examples": [
+        "考试前多做点儿练习什么的。",
+        "我去超市买了一些水果、面包什么的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "考试前多做点儿练习什么的。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "我去超市买了一些水果、面包什么的。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "考试前多做点儿练习什么的。",
+            "我去超市买了一些水果、面包什么的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—43】什么的\n考试前多做点儿练习什么的。\n我去超市买了一些水果、面包什么的。",
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "serial": "【二—44】",
+      "serial_number": 44,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              190
+            ],
+            "book_pages": [
+              184
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.3",
+          "title": "固定短语",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.2.3.1",
+          "title": "其他",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "越来越",
+      "examples": [
+        "天气越来越热了。",
+        "我越来越喜欢学习中文。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "天气越来越热了。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "我越来越喜欢学习中文。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "天气越来越热了。",
+            "我越来越喜欢学习中文。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—44】越来越\n天气越来越热了。\n我越来越喜欢学习中文。",
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "serial": "【二—45】",
+      "serial_number": 45,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "还是……吧",
+      "examples": [
+        "打车太贵了，你还是坐地铁吧。",
+        "外边下雨了，我们还是在房间看电视吧。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "打车太贵了，你还是坐地铁吧。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "外边下雨了，我们还是在房间看电视吧。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "打车太贵了，你还是坐地铁吧。",
+            "外边下雨了，我们还是在房间看电视吧。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—45】还是……吧\n打车太贵了，你还是坐地铁吧。\n外边下雨了，我们还是在房间看电视吧。",
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "serial": "【二—46】",
+      "serial_number": 46,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "又……又……",
+      "examples": [
+        "这个饭馆的菜又好吃又便宜。",
+        "这球鞋又贵又不好看。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这个饭馆的菜又好吃又便宜。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "这球鞋又贵又不好看。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这个饭馆的菜又好吃又便宜。",
+            "这球鞋又贵又不好看。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—46】又……又……\n这个饭馆的菜又好吃又便宜。\n这球鞋又贵又不好看。",
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "serial": "【二—47】",
+      "serial_number": 47,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.3",
+          "title": "固定格式",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "（在）……以前/以后/前/后",
+      "examples": [
+        "在来中国以前，我只学过一点儿中文。",
+        "吃完午饭以后，我常常会睡一会儿。",
+        "你运动前应该活动一下儿身体。",
+        "我明天下课后就去你那儿。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "在来中国以前，我只学过一点儿中文。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "吃完午饭以后，我常常会睡一会儿。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "你运动前应该活动一下儿身体。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "我明天下课后就去你那儿。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "在来中国以前，我只学过一点儿中文。",
+            "吃完午饭以后，我常常会睡一会儿。",
+            "你运动前应该活动一下儿身体。",
+            "我明天下课后就去你那儿。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—47】（在）……以前/以后/前/后\n在来中国以前，我只学过一点儿中文。\n吃完午饭以后，我常常会睡一会儿。\n你运动前应该活动一下儿身体。\n我明天下课后就去你那儿。",
+      "source": {
+        "pdf_pages": [
+          191
+        ],
+        "book_pages": [
+          185
+        ]
+      }
+    },
+    {
+      "serial": "【二—48】",
+      "serial_number": 48,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.4.1",
+          "title": "谓语",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名词、代词、数词或数量短语、名词性短语作谓语",
+      "examples": [
+        "今天 \\underset{\\cdot}{晴}\\underset{\\cdot}{天} $。",
+        "明天 \\underset{\\cdot}{星}\\underset{\\cdot}{期}\\underset{\\cdot}{五} $。",
+        "这儿 \\underset{\\cdot}{怎}\\underset{\\cdot}{么}\\underset{\\cdot}{样} $？",
+        "他 \\underset{\\cdot}{四}\\underset{\\cdot}{十} $，女儿 \\underset{\\cdot}{十}\\underset{\\cdot}{六} $。",
+        "这本中文书 \\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{五}\\underset{\\cdot}{块} $。",
+        "我 \\underset{\\cdot}{北}\\underset{\\cdot}{京}\\underset{\\cdot}{人} $，今年二十五岁。",
+        "她 \\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $， \\underset{\\cdot}{黄}\\underset{\\cdot}{头}\\underset{\\cdot}{发} $，很漂亮。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "今天 \\underset{\\cdot}{晴}\\underset{\\cdot}{天} $。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "明天 \\underset{\\cdot}{星}\\underset{\\cdot}{期}\\underset{\\cdot}{五} $。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "这儿 \\underset{\\cdot}{怎}\\underset{\\cdot}{么}\\underset{\\cdot}{样} $？",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "他 \\underset{\\cdot}{四}\\underset{\\cdot}{十} $，女儿 \\underset{\\cdot}{十}\\underset{\\cdot}{六} $。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "这本中文书 \\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{五}\\underset{\\cdot}{块} $。",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "text": "我 \\underset{\\cdot}{北}\\underset{\\cdot}{京}\\underset{\\cdot}{人} $，今年二十五岁。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "她 \\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $， \\underset{\\cdot}{黄}\\underset{\\cdot}{头}\\underset{\\cdot}{发} $，很漂亮。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "今天 \\underset{\\cdot}{晴}\\underset{\\cdot}{天} $。",
+            "明天 \\underset{\\cdot}{星}\\underset{\\cdot}{期}\\underset{\\cdot}{五} $。",
+            "这儿 \\underset{\\cdot}{怎}\\underset{\\cdot}{么}\\underset{\\cdot}{样} $？",
+            "他 \\underset{\\cdot}{四}\\underset{\\cdot}{十} $，女儿 \\underset{\\cdot}{十}\\underset{\\cdot}{六} $。",
+            "这本中文书 \\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{五}\\underset{\\cdot}{块} $。",
+            "我 \\underset{\\cdot}{北}\\underset{\\cdot}{京}\\underset{\\cdot}{人} $，今年二十五岁。",
+            "她 \\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $， \\underset{\\cdot}{黄}\\underset{\\cdot}{头}\\underset{\\cdot}{发} $，很漂亮。"
+          ],
+          "source": {
+            "pdf_pages": [
+              191,
+              192
+            ],
+            "book_pages": [
+              185,
+              186
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—48】名词、代词、数词或数量短语、名词性短语作谓语\n今天 \\underset{\\cdot}{晴}\\underset{\\cdot}{天} $。\n明天 \\underset{\\cdot}{星}\\underset{\\cdot}{期}\\underset{\\cdot}{五} $。\n这儿 \\underset{\\cdot}{怎}\\underset{\\cdot}{么}\\underset{\\cdot}{样} $？\n他 \\underset{\\cdot}{四}\\underset{\\cdot}{十} $，女儿 \\underset{\\cdot}{十}\\underset{\\cdot}{六} $。\n这本中文书 \\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{五}\\underset{\\cdot}{块} $。\n我 \\underset{\\cdot}{北}\\underset{\\cdot}{京}\\underset{\\cdot}{人} $，今年二十五岁。\n她 \\underset{\\cdot}{高}\\underset{\\cdot}{个}\\underset{\\cdot}{子} $， \\underset{\\cdot}{黄}\\underset{\\cdot}{头}\\underset{\\cdot}{发} $，很漂亮。",
+      "source": {
+        "pdf_pages": [
+          191,
+          192
+        ],
+        "book_pages": [
+          185,
+          186
+        ]
+      }
+    },
+    {
+      "serial": "【二—49】",
+      "serial_number": 49,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.4.2",
+          "title": "补语",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "grammar_point": "结果补语1：动词+错/懂/干净/好/会/清楚/完",
+      "examples": [
+        "写错 看懂 洗干净 做好 学会 听清楚 吃完",
+        "你写 错了两个汉字。",
+        "这个句子我没看 懂。",
+        "衣服我洗 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $了。",
+        "这道题你学 会了没有？",
+        "这道题我没学 会。",
+        "你听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $老师的话了吗？",
+        "老师的话我听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "写错 看懂 洗干净 做好 学会 听清楚 吃完",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "你写 错了两个汉字。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "这个句子我没看 懂。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "衣服我洗 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $了。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "这道题你学 会了没有？",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "这道题我没学 会。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "你听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $老师的话了吗？",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "老师的话我听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $了。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "写错 看懂 洗干净 做好 学会 听清楚 吃完",
+            "你写 错了两个汉字。",
+            "这个句子我没看 懂。",
+            "衣服我洗 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $了。",
+            "这道题你学 会了没有？",
+            "这道题我没学 会。",
+            "你听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $老师的话了吗？",
+            "老师的话我听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—49】结果补语1：动词+错/懂/干净/好/会/清楚/完\n写错 看懂 洗干净 做好 学会 听清楚 吃完\n你写 错了两个汉字。\n这个句子我没看 懂。\n衣服我洗 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $了。\n这道题你学 会了没有？\n这道题我没学 会。\n你听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $老师的话了吗？\n老师的话我听 \\underset{\\cdot}{清}\\underset{\\cdot}{楚} $了。",
+      "source": {
+        "pdf_pages": [
+          192
+        ],
+        "book_pages": [
+          186
+        ]
+      }
+    },
+    {
+      "serial": "【二—50】",
+      "serial_number": 50,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.4.2",
+          "title": "补语",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "grammar_point": "趋向补语1",
+      "examples": [
+        "简单趋向补语的趋向意义用法",
+        "）动词+来/去",
+        "你看，他向这边走 来了。",
+        "甲：这件礼物怎么给他？",
+        "乙：你给他带 去吧。",
+        "我明天带一个相机 来。",
+        "他昨天带 来了一个相机。",
+        "甲：你的词典呢？",
+        "乙：不好意思，我没拿 来。",
+        "(2) 动词+上/下/进/出/起/过/回/开你爬 上十九楼了没有?",
+        "我没爬 上十九楼，到十楼就不行了。",
+        "爸爸从车上拿 下电脑，放 回房间。",
+        "妈妈走 上二楼，从包里拿 出一封信。",
+        "车开 进学校了，我们快过去吧。",
+        "你打 开包给我看看。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "简单趋向补语的趋向意义用法",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "）动词+来/去",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "你看，他向这边走 来了。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "甲：这件礼物怎么给他？",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "乙：你给他带 去吧。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "我明天带一个相机 来。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "他昨天带 来了一个相机。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "甲：你的词典呢？",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "乙：不好意思，我没拿 来。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "(2) 动词+上/下/进/出/起/过/回/开你爬 上十九楼了没有?",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "我没爬 上十九楼，到十楼就不行了。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "爸爸从车上拿 下电脑，放 回房间。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "妈妈走 上二楼，从包里拿 出一封信。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "车开 进学校了，我们快过去吧。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "你打 开包给我看看。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "简单趋向补语的趋向意义用法",
+            "）动词+来/去",
+            "你看，他向这边走 来了。",
+            "甲：这件礼物怎么给他？",
+            "乙：你给他带 去吧。",
+            "我明天带一个相机 来。",
+            "他昨天带 来了一个相机。",
+            "甲：你的词典呢？",
+            "乙：不好意思，我没拿 来。",
+            "(2) 动词+上/下/进/出/起/过/回/开你爬 上十九楼了没有?",
+            "我没爬 上十九楼，到十楼就不行了。",
+            "爸爸从车上拿 下电脑，放 回房间。",
+            "妈妈走 上二楼，从包里拿 出一封信。",
+            "车开 进学校了，我们快过去吧。",
+            "你打 开包给我看看。"
+          ],
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—50】趋向补语1\n简单趋向补语的趋向意义用法\n）动词+来/去\n你看，他向这边走 来了。\n甲：这件礼物怎么给他？\n乙：你给他带 去吧。\n我明天带一个相机 来。\n他昨天带 来了一个相机。\n甲：你的词典呢？\n乙：不好意思，我没拿 来。\n(2) 动词+上/下/进/出/起/过/回/开你爬 上十九楼了没有?\n我没爬 上十九楼，到十楼就不行了。\n爸爸从车上拿 下电脑，放 回房间。\n妈妈走 上二楼，从包里拿 出一封信。\n车开 进学校了，我们快过去吧。\n你打 开包给我看看。",
+      "source": {
+        "pdf_pages": [
+          192
+        ],
+        "book_pages": [
+          186
+        ]
+      }
+    },
+    {
+      "serial": "【二—51】",
+      "serial_number": 51,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.4.2",
+          "title": "补语",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "grammar_point": "状态补语1：动词+得+形容词性词语",
+      "examples": [
+        "她跑得 \\underset{\\cdot}{很}\\underset{\\cdot}{快} $。",
+        "我们玩儿得 \\underset{\\cdot}{很}\\underset{\\cdot}{高}\\underset{\\cdot}{兴} $。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她跑得 \\underset{\\cdot}{很}\\underset{\\cdot}{快} $。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "我们玩儿得 \\underset{\\cdot}{很}\\underset{\\cdot}{高}\\underset{\\cdot}{兴} $。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她跑得 \\underset{\\cdot}{很}\\underset{\\cdot}{快} $。",
+            "我们玩儿得 \\underset{\\cdot}{很}\\underset{\\cdot}{高}\\underset{\\cdot}{兴} $。"
+          ],
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—51】状态补语1：动词+得+形容词性词语\n她跑得 \\underset{\\cdot}{很}\\underset{\\cdot}{快} $。\n我们玩儿得 \\underset{\\cdot}{很}\\underset{\\cdot}{高}\\underset{\\cdot}{兴} $。",
+      "source": {
+        "pdf_pages": [
+          192
+        ],
+        "book_pages": [
+          186
+        ]
+      }
+    },
+    {
+      "serial": "【二—52】",
+      "serial_number": 52,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.4.2",
+          "title": "补语",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "grammar_point": "数量补语1：动词+动量补语",
+      "examples": [
+        "我去过 \\underset{\\cdot}{一}\\underset{\\cdot}{次} $。",
+        "我们休息 \\underset{\\cdot}{一}\\underset{\\cdot}{下}\\underset{\\cdot}{儿} $。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我去过 \\underset{\\cdot}{一}\\underset{\\cdot}{次} $。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        },
+        {
+          "text": "我们休息 \\underset{\\cdot}{一}\\underset{\\cdot}{下}\\underset{\\cdot}{儿} $。",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我去过 \\underset{\\cdot}{一}\\underset{\\cdot}{次} $。",
+            "我们休息 \\underset{\\cdot}{一}\\underset{\\cdot}{下}\\underset{\\cdot}{儿} $。"
+          ],
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—52】数量补语1：动词+动量补语\n我去过 \\underset{\\cdot}{一}\\underset{\\cdot}{次} $。\n我们休息 \\underset{\\cdot}{一}\\underset{\\cdot}{下}\\underset{\\cdot}{儿} $。",
+      "source": {
+        "pdf_pages": [
+          192
+        ],
+        "book_pages": [
+          186
+        ]
+      }
+    },
+    {
+      "serial": "【二—53】",
+      "serial_number": 53,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.4",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              191
+            ],
+            "book_pages": [
+              185
+            ]
+          }
+        },
+        {
+          "code": "A.2.4.2",
+          "title": "补语",
+          "source": {
+            "pdf_pages": [
+              192
+            ],
+            "book_pages": [
+              186
+            ]
+          }
+        }
+      ],
+      "grammar_point": "数量补语2：形容词+数量补语",
+      "examples": [
+        "我比弟弟大 \\underset{\\cdot}{两}\\underset{\\cdot}{岁} $。",
+        "昨天很热，今天凉快 \\underset{\\cdot}{一}\\underset{\\cdot}{点}\\underset{\\cdot}{儿} $。",
+        "她的中文比我流利 \\underset{\\cdot}{一}\\underset{\\cdot}{些} $。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我比弟弟大 \\underset{\\cdot}{两}\\underset{\\cdot}{岁} $。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "text": "昨天很热，今天凉快 \\underset{\\cdot}{一}\\underset{\\cdot}{点}\\underset{\\cdot}{儿} $。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "text": "她的中文比我流利 \\underset{\\cdot}{一}\\underset{\\cdot}{些} $。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我比弟弟大 \\underset{\\cdot}{两}\\underset{\\cdot}{岁} $。",
+            "昨天很热，今天凉快 \\underset{\\cdot}{一}\\underset{\\cdot}{点}\\underset{\\cdot}{儿} $。",
+            "她的中文比我流利 \\underset{\\cdot}{一}\\underset{\\cdot}{些} $。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—53】数量补语2：形容词+数量补语\n我比弟弟大 \\underset{\\cdot}{两}\\underset{\\cdot}{岁} $。\n昨天很热，今天凉快 \\underset{\\cdot}{一}\\underset{\\cdot}{点}\\underset{\\cdot}{儿} $。\n她的中文比我流利 \\underset{\\cdot}{一}\\underset{\\cdot}{些} $。",
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "serial": "【二—54】",
+      "serial_number": 54,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.1",
+          "title": "句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "主谓句3：名词谓语句",
+      "examples": [
+        "明天 \\underset{\\cdot}{阴}\\underset{\\cdot}{天} $。",
+        "他 \\underset{\\cdot}{中}\\underset{\\cdot}{国}\\underset{\\cdot}{人} $。",
+        "现在 \\underset{\\cdot}{八}\\underset{\\cdot}{点}\\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{分} $。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "明天 \\underset{\\cdot}{阴}\\underset{\\cdot}{天} $。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "text": "他 \\underset{\\cdot}{中}\\underset{\\cdot}{国}\\underset{\\cdot}{人} $。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "text": "现在 \\underset{\\cdot}{八}\\underset{\\cdot}{点}\\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{分} $。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "明天 \\underset{\\cdot}{阴}\\underset{\\cdot}{天} $。",
+            "他 \\underset{\\cdot}{中}\\underset{\\cdot}{国}\\underset{\\cdot}{人} $。",
+            "现在 \\underset{\\cdot}{八}\\underset{\\cdot}{点}\\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{分} $。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—54】主谓句3：名词谓语句\n明天 \\underset{\\cdot}{阴}\\underset{\\cdot}{天} $。\n他 \\underset{\\cdot}{中}\\underset{\\cdot}{国}\\underset{\\cdot}{人} $。\n现在 \\underset{\\cdot}{八}\\underset{\\cdot}{点}\\underset{\\cdot}{二}\\underset{\\cdot}{十}\\underset{\\cdot}{分} $。",
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      },
+      "ocr_correction": {
+        "pdf_page": 193,
+        "book_page": 187,
+        "section": "A.2",
+        "inferred_serial": "【二—54】",
+        "ocr_line": "二54】主谓句3：名词谓语句",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    },
+    {
+      "serial": "【二—55】",
+      "serial_number": 55,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "“有”字句2",
+      "examples": [],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）表示评价、达到他有一米八高。他有三十多岁。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）表示比较（见【二58】“比较句2-（4）”）",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）表示评价、达到他有一米八高。他有三十多岁。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "label": "（2）表示比较（见【二58】“比较句2-（4）”）",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—55】“有”字句2\n（1）表示评价、达到他有一米八高。他有三十多岁。\n（2）表示比较（见【二58】“比较句2-（4）”）",
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "serial": "【二—56】",
+      "serial_number": 56,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "存现句1：表示存在",
+      "examples": [
+        "2）处所 + 动词 + 着（+ 数量短语）+ 名词",
+        "桌子上放着一本词典。",
+        "教室前边站着一位老师。",
+        "桌子上放着书、笔和本子。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）处所 + 有 + 数量短语 + 名词（见【—37】“有”字句 1-（2）”）",
+          "examples": [
+            "2）处所 + 动词 + 着（+ 数量短语）+ 名词",
+            "桌子上放着一本词典。",
+            "教室前边站着一位老师。",
+            "桌子上放着书、笔和本子。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）处所 + 有 + 数量短语 + 名词（见【—37】“有”字句 1-（2）”）",
+          "examples": [
+            "2）处所 + 动词 + 着（+ 数量短语）+ 名词",
+            "桌子上放着一本词典。",
+            "教室前边站着一位老师。",
+            "桌子上放着书、笔和本子。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—56】存现句1：表示存在\n（1）处所 + 有 + 数量短语 + 名词（见【—37】“有”字句 1-（2）”）\n2）处所 + 动词 + 着（+ 数量短语）+ 名词\n桌子上放着一本词典。\n教室前边站着一位老师。\n桌子上放着书、笔和本子。",
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "serial": "【二—57】",
+      "serial_number": 57,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "连动句1：表示前后动作先后发生",
+      "examples": [
+        "他开门出去了。",
+        "我们吃完饭去图书馆吧。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他开门出去了。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "text": "我们吃完饭去图书馆吧。",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他开门出去了。",
+            "我们吃完饭去图书馆吧。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—57】连动句1：表示前后动作先后发生\n他开门出去了。\n我们吃完饭去图书馆吧。",
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "book_pages": [
+          187
+        ]
+      }
+    },
+    {
+      "serial": "【二—58】",
+      "serial_number": 58,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "比较句2",
+      "examples": [
+        "房间外边比里边凉快一些。",
+        "他的手机比我的更贵。",
+        "今天比昨天还凉快。",
+        "我的中文成绩不如班长。",
+        "火车不如飞机快。",
+        "她家的院子有篮球场那么大。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）A 比 B + 形容词 + 数量补语 姐姐比我大两岁。",
+          "examples": [
+            "房间外边比里边凉快一些。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）A 比 B + 更 / 还 + 形容词",
+          "examples": [
+            "他的手机比我的更贵。",
+            "今天比昨天还凉快。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（3）A不如B（+形容词）",
+          "examples": [
+            "我的中文成绩不如班长。",
+            "火车不如飞机快。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（4）A 有 B（+这么/那么）+形容词你哥哥有你高吗？",
+          "examples": [
+            "她家的院子有篮球场那么大。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）A 比 B + 形容词 + 数量补语 姐姐比我大两岁。",
+          "examples": [
+            "房间外边比里边凉快一些。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "label": "（2）A 比 B + 更 / 还 + 形容词",
+          "examples": [
+            "他的手机比我的更贵。",
+            "今天比昨天还凉快。"
+          ],
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "label": "（3）A不如B（+形容词）",
+          "examples": [
+            "我的中文成绩不如班长。",
+            "火车不如飞机快。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "label": "（4）A 有 B（+这么/那么）+形容词你哥哥有你高吗？",
+          "examples": [
+            "她家的院子有篮球场那么大。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—58】比较句2\n（1）A 比 B + 形容词 + 数量补语 姐姐比我大两岁。\n房间外边比里边凉快一些。\n（2）A 比 B + 更 / 还 + 形容词\n他的手机比我的更贵。\n今天比昨天还凉快。\n（3）A不如B（+形容词）\n我的中文成绩不如班长。\n火车不如飞机快。\n（4）A 有 B（+这么/那么）+形容词你哥哥有你高吗？\n她家的院子有篮球场那么大。",
+      "source": {
+        "pdf_pages": [
+          193,
+          194
+        ],
+        "book_pages": [
+          187,
+          188
+        ]
+      }
+    },
+    {
+      "serial": "【二—59】",
+      "serial_number": 59,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "比较句3",
+      "examples": [
+        "我的爱好跟姐姐一样。",
+        "他的想法跟我相同。",
+        "哥哥的手机跟我的不一样。",
+        "我跟她一样，都是这个学校的学生。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）A 跟 B 一样 / 相同",
+          "examples": [
+            "我的爱好跟姐姐一样。",
+            "他的想法跟我相同。",
+            "哥哥的手机跟我的不一样。",
+            "我跟她一样，都是这个学校的学生。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）A 跟 B 一样 + 形容词 姐姐跟妹妹一样可爱。哥哥和弟弟不一样高。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）A 跟 B 一样 / 相同",
+          "examples": [
+            "我的爱好跟姐姐一样。",
+            "他的想法跟我相同。",
+            "哥哥的手机跟我的不一样。",
+            "我跟她一样，都是这个学校的学生。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "label": "（2）A 跟 B 一样 + 形容词 姐姐跟妹妹一样可爱。哥哥和弟弟不一样高。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—59】比较句3\n（1）A 跟 B 一样 / 相同\n我的爱好跟姐姐一样。\n他的想法跟我相同。\n哥哥的手机跟我的不一样。\n我跟她一样，都是这个学校的学生。\n（2）A 跟 B 一样 + 形容词 姐姐跟妹妹一样可爱。哥哥和弟弟不一样高。",
+      "source": {
+        "pdf_pages": [
+          194
+        ],
+        "book_pages": [
+          188
+        ]
+      }
+    },
+    {
+      "serial": "【二—60】",
+      "serial_number": 60,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "“是……的”句1：强调时间、地点、方式、动作者",
+      "examples": [
+        "我是昨天到北京的。",
+        "他是在网上买的手机。",
+        "我们是坐飞机来的。",
+        "这件事是老师告诉我的。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我是昨天到北京的。",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "text": "他是在网上买的手机。",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "text": "我们是坐飞机来的。",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "text": "这件事是老师告诉我的。",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我是昨天到北京的。",
+            "他是在网上买的手机。",
+            "我们是坐飞机来的。",
+            "这件事是老师告诉我的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—60】“是……的”句1：强调时间、地点、方式、动作者\n我是昨天到北京的。\n他是在网上买的手机。\n我们是坐飞机来的。\n这件事是老师告诉我的。",
+      "source": {
+        "pdf_pages": [
+          194
+        ],
+        "book_pages": [
+          188
+        ]
+      },
+      "ocr_correction": {
+        "pdf_page": 194,
+        "book_page": 188,
+        "section": "A.2",
+        "inferred_serial": "【二—60】",
+        "ocr_line": "二60】“是……的”句1：强调时间、地点、方式、动作者",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    },
+    {
+      "serial": "【二—61】",
+      "serial_number": 61,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.2",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        }
+      ],
+      "grammar_point": "双宾语句",
+      "examples": [
+        "我给妹妹一本书。",
+        "爸爸送我一辆汽车。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）主语 + 动词 + 宾语 1 + 宾语 2",
+          "examples": [
+            "我给妹妹一本书。",
+            "爸爸送我一辆汽车。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）主语 + 动词 + 给 + 宾语 1 + 宾语 2 朋友借给我一千块钱。姐姐送给我一个手机。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）主语 + 动词 + 宾语 1 + 宾语 2",
+          "examples": [
+            "我给妹妹一本书。",
+            "爸爸送我一辆汽车。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "label": "（2）主语 + 动词 + 给 + 宾语 1 + 宾语 2 朋友借给我一千块钱。姐姐送给我一个手机。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—61】双宾语句\n（1）主语 + 动词 + 宾语 1 + 宾语 2\n我给妹妹一本书。\n爸爸送我一辆汽车。\n（2）主语 + 动词 + 给 + 宾语 1 + 宾语 2 朋友借给我一千块钱。姐姐送给我一个手机。",
+      "source": {
+        "pdf_pages": [
+          194
+        ],
+        "book_pages": [
+          188
+        ]
+      }
+    },
+    {
+      "serial": "【二—62】",
+      "serial_number": 62,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "承接复句",
+      "examples": [
+        "吃了晚饭，我们出去走走。",
+        "他回房间拿了衣服，去教室上课了。",
+        "你先去超市买东西，再回家。",
+        "我先去吃午饭，然后回房间休息。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "吃了晚饭，我们出去走走。",
+            "他回房间拿了衣服，去教室上课了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：先……，再/然后……",
+          "examples": [
+            "你先去超市买东西，再回家。",
+            "我先去吃午饭，然后回房间休息。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "吃了晚饭，我们出去走走。",
+            "他回房间拿了衣服，去教室上课了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：先……，再/然后……",
+          "examples": [
+            "你先去超市买东西，再回家。",
+            "我先去吃午饭，然后回房间休息。"
+          ],
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—62】承接复句\n（1）不用关联词语\n吃了晚饭，我们出去走走。\n他回房间拿了衣服，去教室上课了。\n（2）用关联词语：先……，再/然后……\n你先去超市买东西，再回家。\n我先去吃午饭，然后回房间休息。",
+      "source": {
+        "pdf_pages": [
+          194
+        ],
+        "book_pages": [
+          188
+        ]
+      }
+    },
+    {
+      "serial": "【二—63】",
+      "serial_number": 63,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "递进复句",
+      "examples": [
+        "那个地方我去过了，去过两次了。",
+        "他弟弟会说中文，说得很流利。",
+        "昨天很冷，今天更冷了。",
+        "班长学习很好，还经常帮助同学。",
+        "她不但会说中文，而且说得很好。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "那个地方我去过了，去过两次了。",
+            "他弟弟会说中文，说得很流利。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：……，更/还……；不但……，而且……",
+          "examples": [
+            "昨天很冷，今天更冷了。",
+            "班长学习很好，还经常帮助同学。",
+            "她不但会说中文，而且说得很好。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "那个地方我去过了，去过两次了。",
+            "他弟弟会说中文，说得很流利。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：……，更/还……；不但……，而且……",
+          "examples": [
+            "昨天很冷，今天更冷了。",
+            "班长学习很好，还经常帮助同学。",
+            "她不但会说中文，而且说得很好。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—63】递进复句\n（1）不用关联词语\n那个地方我去过了，去过两次了。\n他弟弟会说中文，说得很流利。\n（2）用关联词语：……，更/还……；不但……，而且……\n昨天很冷，今天更冷了。\n班长学习很好，还经常帮助同学。\n她不但会说中文，而且说得很好。",
+      "source": {
+        "pdf_pages": [
+          195
+        ],
+        "book_pages": [
+          189
+        ]
+      }
+    },
+    {
+      "serial": "【二—64】",
+      "serial_number": 64,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "选择复句",
+      "examples": [
+        "这次旅行你坐火车，坐飞机？",
+        "我们星期六去，星期天去？",
+        "你是坐火车来的，还是坐飞机来的？",
+        "周末你们想去打排球，还是想去打篮球？"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "这次旅行你坐火车，坐飞机？",
+            "我们星期六去，星期天去？"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：（是）……，还是……",
+          "examples": [
+            "你是坐火车来的，还是坐飞机来的？",
+            "周末你们想去打排球，还是想去打篮球？"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "这次旅行你坐火车，坐飞机？",
+            "我们星期六去，星期天去？"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：（是）……，还是……",
+          "examples": [
+            "你是坐火车来的，还是坐飞机来的？",
+            "周末你们想去打排球，还是想去打篮球？"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—64】选择复句\n（1）不用关联词语\n这次旅行你坐火车，坐飞机？我们星期六去，星期天去？\n（2）用关联词语：（是）……，还是……\n你是坐火车来的，还是坐飞机来的？\n周末你们想去打排球，还是想去打篮球？",
+      "source": {
+        "pdf_pages": [
+          195
+        ],
+        "book_pages": [
+          189
+        ]
+      }
+    },
+    {
+      "serial": "【二—65】",
+      "serial_number": 65,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "转折复句",
+      "examples": [
+        "这件衣服样子不错，有点儿贵。",
+        "这次去饭店，我们花钱不多，吃得很不错。",
+        "虽然明天可能下雨，可是我还是想去那儿看看。",
+        "这个房间不太大，不过住着很舒服。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "这件衣服样子不错，有点儿贵。",
+            "这次去饭店，我们花钱不多，吃得很不错。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：虽然……，但是/可是……；……，那个公园虽然不大，但是非常漂亮。",
+          "examples": [
+            "虽然明天可能下雨，可是我还是想去那儿看看。",
+            "这个房间不太大，不过住着很舒服。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "这件衣服样子不错，有点儿贵。",
+            "这次去饭店，我们花钱不多，吃得很不错。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：虽然……，但是/可是……；……，那个公园虽然不大，但是非常漂亮。",
+          "examples": [
+            "虽然明天可能下雨，可是我还是想去那儿看看。",
+            "这个房间不太大，不过住着很舒服。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—65】转折复句\n（1）不用关联词语\n这件衣服样子不错，有点儿贵。\n这次去饭店，我们花钱不多，吃得很不错。\n（2）用关联词语：虽然……，但是/可是……；……，那个公园虽然不大，但是非常漂亮。\n虽然明天可能下雨，可是我还是想去那儿看看。\n这个房间不太大，不过住着很舒服。",
+      "source": {
+        "pdf_pages": [
+          195
+        ],
+        "book_pages": [
+          189
+        ]
+      }
+    },
+    {
+      "serial": "【二—66】",
+      "serial_number": 66,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "假设复句",
+      "examples": [
+        "明天下雨，我们在家休息。",
+        "明天不下雨，我们出去玩儿。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "明天下雨，我们在家休息。",
+            "明天不下雨，我们出去玩儿。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：如果……，就……；……的话，就……如果你下午有时间，我们就一起去超市吧。明天天气不好的话，我就不去公园了。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "明天下雨，我们在家休息。",
+            "明天不下雨，我们出去玩儿。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：如果……，就……；……的话，就……如果你下午有时间，我们就一起去超市吧。明天天气不好的话，我就不去公园了。",
+          "examples": [],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—66】假设复句\n（1）不用关联词语\n明天下雨，我们在家休息。\n明天不下雨，我们出去玩儿。\n（2）用关联词语：如果……，就……；……的话，就……如果你下午有时间，我们就一起去超市吧。明天天气不好的话，我就不去公园了。",
+      "source": {
+        "pdf_pages": [
+          195
+        ],
+        "book_pages": [
+          189
+        ]
+      }
+    },
+    {
+      "serial": "【二—67】",
+      "serial_number": 67,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "条件复句：只要……，就……",
+      "examples": [
+        "只要你认真学习，就一定能取得好成绩。只要你通过这次考试，我就送你一件礼物。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "只要你认真学习，就一定能取得好成绩。只要你通过这次考试，我就送你一件礼物。",
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "只要你认真学习，就一定能取得好成绩。只要你通过这次考试，我就送你一件礼物。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—67】条件复句：只要……，就……\n只要你认真学习，就一定能取得好成绩。只要你通过这次考试，我就送你一件礼物。",
+      "source": {
+        "pdf_pages": [
+          195
+        ],
+        "book_pages": [
+          189
+        ]
+      }
+    },
+    {
+      "serial": "【二—68】",
+      "serial_number": 68,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "因果复句",
+      "examples": [
+        "我今天太忙了，午饭都没吃。",
+        "那个学生病了，没来上课。",
+        "因为很累，所以我今天不想做饭了。",
+        "因为明天有考试，所以我想早一点儿睡觉。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "我今天太忙了，午饭都没吃。",
+            "那个学生病了，没来上课。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：因为……，所以……",
+          "examples": [
+            "因为很累，所以我今天不想做饭了。",
+            "因为明天有考试，所以我想早一点儿睡觉。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "我今天太忙了，午饭都没吃。",
+            "那个学生病了，没来上课。"
+          ],
+          "source": {
+            "pdf_pages": [
+              195
+            ],
+            "book_pages": [
+              189
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：因为……，所以……",
+          "examples": [
+            "因为很累，所以我今天不想做饭了。",
+            "因为明天有考试，所以我想早一点儿睡觉。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—68】因果复句\n（1）不用关联词语\n我今天太忙了，午饭都没吃。\n那个学生病了，没来上课。\n（2）用关联词语：因为……，所以……\n因为很累，所以我今天不想做饭了。\n因为明天有考试，所以我想早一点儿睡觉。",
+      "source": {
+        "pdf_pages": [
+          195,
+          196
+        ],
+        "book_pages": [
+          189,
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—69】",
+      "serial_number": 69,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.5",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              193
+            ],
+            "book_pages": [
+              187
+            ]
+          }
+        },
+        {
+          "code": "A.2.5.3",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              194
+            ],
+            "book_pages": [
+              188
+            ]
+          }
+        }
+      ],
+      "grammar_point": "紧缩复句：一……就……",
+      "examples": [
+        "他一起床就去洗脸。",
+        "我一喝酒就脸红。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他一起床就去洗脸。",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "text": "我一喝酒就脸红。",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他一起床就去洗脸。",
+            "我一喝酒就脸红。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—69】紧缩复句：一……就……\n他一起床就去洗脸。\n我一喝酒就脸红。",
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—70】",
+      "serial_number": 70,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.6",
+          "title": "动作的态",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "持续态：动词+着",
+      "examples": [
+        "灯一直亮着。",
+        "灯没亮着。",
+        "电脑开着。",
+        "电脑没开着。",
+        "外边下着雪呢。",
+        "外边没下雪。",
+        "他们说着、笑着，不一会儿就到学校了。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）表示状态的持续",
+          "examples": [
+            "灯一直亮着。",
+            "灯没亮着。",
+            "电脑开着。",
+            "电脑没开着。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）表示动作的持续",
+          "examples": [
+            "外边下着雪呢。",
+            "外边没下雪。",
+            "他们说着、笑着，不一会儿就到学校了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）表示状态的持续",
+          "examples": [
+            "灯一直亮着。",
+            "灯没亮着。",
+            "电脑开着。",
+            "电脑没开着。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "label": "（2）表示动作的持续",
+          "examples": [
+            "外边下着雪呢。",
+            "外边没下雪。",
+            "他们说着、笑着，不一会儿就到学校了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—70】持续态：动词+着\n（1）表示状态的持续\n灯一直亮着。/灯没亮着。\n电脑开着。/电脑没开着。\n（2）表示动作的持续\n外边下着雪呢。/外边没下雪。\n他们说着、笑着，不一会儿就到学校了。",
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—71】",
+      "serial_number": 71,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.6",
+          "title": "动作的态",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "经历态：用动态助词“过”表示",
+      "examples": [
+        "他学过中文。/ 他没学过中文。",
+        "我吃过饺子。/ 我没吃过饺子。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他学过中文。/ 他没学过中文。",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "text": "我吃过饺子。/ 我没吃过饺子。",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他学过中文。/ 他没学过中文。",
+            "我吃过饺子。/ 我没吃过饺子。"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—71】经历态：用动态助词“过”表示\n他学过中文。/ 他没学过中文。\n我吃过饺子。/ 我没吃过饺子。",
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—72】",
+      "serial_number": 72,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.7",
+          "title": "特殊表达法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "序数表示法",
+      "examples": [
+        "第一 第三 第七 二楼 三层",
+        "13号楼 205房间 302路公交车"
+      ],
+      "examples_with_source": [
+        {
+          "text": "第一 第三 第七 二楼 三层",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "text": "13号楼 205房间 302路公交车",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "第一 第三 第七 二楼 三层",
+            "13号楼 205房间 302路公交车"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—72】序数表示法\n第一 第三 第七 二楼 三层\n13号楼 205房间 302路公交车",
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—73】",
+      "serial_number": 73,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.7",
+          "title": "特殊表达法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "概数表示法1",
+      "examples": [
+        "三十多本 五十多斤",
+        "三块多 四米多 七斤多"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）数词 + 多 + 量词",
+          "examples": [
+            "三十多本 五十多斤"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）数词+量词+多",
+          "examples": [
+            "三块多 四米多 七斤多"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）数词 + 多 + 量词",
+          "examples": [
+            "三十多本 五十多斤"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "label": "（2）数词+量词+多",
+          "examples": [
+            "三块多 四米多 七斤多"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "raw_text": "【二—73】概数表示法1\n（1）数词 + 多 + 量词\n三十多本 五十多斤\n（2）数词+量词+多\n三块多 四米多 七斤多",
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—74】",
+      "serial_number": 74,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.8",
+          "title": "强调的方法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“就”表示强调",
+      "examples": [
+        "教学楼就在前边。",
+        "你看，这就是我们上课的教室。",
+        "※ “是……的” 表示强调（见【二60】“是……的”句1和【四42】“是……的”句2）"
+      ],
+      "examples_with_source": [
+        {
+          "text": "教学楼就在前边。",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "text": "你看，这就是我们上课的教室。",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "text": "※ “是……的” 表示强调（见【二60】“是……的”句1和【四42】“是……的”句2）",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "教学楼就在前边。",
+            "你看，这就是我们上课的教室。",
+            "※ “是……的” 表示强调（见【二60】“是……的”句1和【四42】“是……的”句2）"
+          ],
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—74】用“就”表示强调\n教学楼就在前边。\n你看，这就是我们上课的教室。\n※ “是……的” 表示强调（见【二60】“是……的”句1和【四42】“是……的”句2）",
+      "source": {
+        "pdf_pages": [
+          196
+        ],
+        "book_pages": [
+          190
+        ]
+      }
+    },
+    {
+      "serial": "【二—75】",
+      "serial_number": 75,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.9",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“好吗、可以吗、行吗、怎么样”提问",
+      "examples": [
+        "我们明天八点出发，好吗？",
+        "你明天早点儿来，可以吗？",
+        "你的词典借我用用，行吗？",
+        "我们今天吃面条儿，怎么样？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我们明天八点出发，好吗？",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        },
+        {
+          "text": "你明天早点儿来，可以吗？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "你的词典借我用用，行吗？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "我们今天吃面条儿，怎么样？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我们明天八点出发，好吗？",
+            "你明天早点儿来，可以吗？",
+            "你的词典借我用用，行吗？",
+            "我们今天吃面条儿，怎么样？"
+          ],
+          "source": {
+            "pdf_pages": [
+              196,
+              197
+            ],
+            "book_pages": [
+              190,
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—75】用“好吗、可以吗、行吗、怎么样”提问\n我们明天八点出发，好吗？\n你明天早点儿来，可以吗？\n你的词典借我用用，行吗？\n我们今天吃面条儿，怎么样？",
+      "source": {
+        "pdf_pages": [
+          196,
+          197
+        ],
+        "book_pages": [
+          190,
+          191
+        ]
+      }
+    },
+    {
+      "serial": "【二—76】",
+      "serial_number": 76,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.9",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“什么时候、什么样、为什么、怎么样、怎样”提问",
+      "examples": [
+        "你们什么时候见面？",
+        "你喜欢什么样的朋友？",
+        "你为什么没去上课？",
+        "明天天气怎么样？",
+        "你明天怎样去学校？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你们什么时候见面？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "你喜欢什么样的朋友？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "你为什么没去上课？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "明天天气怎么样？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "你明天怎样去学校？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你们什么时候见面？",
+            "你喜欢什么样的朋友？",
+            "你为什么没去上课？",
+            "明天天气怎么样？",
+            "你明天怎样去学校？"
+          ],
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—76】用“什么时候、什么样、为什么、怎么样、怎样”提问\n你们什么时候见面？\n你喜欢什么样的朋友？\n你为什么没去上课？\n明天天气怎么样？\n你明天怎样去学校？",
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    },
+    {
+      "serial": "【二—77】",
+      "serial_number": 77,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.9",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“呢”构成的省略式疑问句“代词/名词+呢？”提问",
+      "examples": [
+        "我去医院，你呢？",
+        "书在桌子上，笔呢？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我去医院，你呢？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "书在桌子上，笔呢？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我去医院，你呢？",
+            "书在桌子上，笔呢？"
+          ],
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—77】用“呢”构成的省略式疑问句“代词/名词+呢？”提问\n我去医院，你呢？\n书在桌子上，笔呢？",
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    },
+    {
+      "serial": "【二—78】",
+      "serial_number": 78,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.9",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“是不是”提问",
+      "examples": [
+        "你要去体育馆打球，是不是？",
+        "是不是你拿了我的笔？",
+        "你是不是有很多中国朋友？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你要去体育馆打球，是不是？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "是不是你拿了我的笔？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "你是不是有很多中国朋友？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你要去体育馆打球，是不是？",
+            "是不是你拿了我的笔？",
+            "你是不是有很多中国朋友？"
+          ],
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—78】用“是不是”提问\n你要去体育馆打球，是不是？\n是不是你拿了我的笔？\n你是不是有很多中国朋友？",
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    },
+    {
+      "serial": "【二—79】",
+      "serial_number": 79,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.9",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              196
+            ],
+            "book_pages": [
+              190
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“吧”提问",
+      "examples": [
+        "您是经理吧？",
+        "你以前学过中文吧？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "您是经理吧？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "你以前学过中文吧？",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "您是经理吧？",
+            "你以前学过中文吧？"
+          ],
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—79】用“吧”提问\n您是经理吧？\n你以前学过中文吧？",
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    },
+    {
+      "serial": "【二—80】",
+      "serial_number": 80,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.10",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "grammar_point": "该……了",
+      "examples": [
+        "十一点了，该睡觉了。",
+        "明天有听写，我该复习生词了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "十一点了，该睡觉了。",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "明天有听写，我该复习生词了。",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "十一点了，该睡觉了。",
+            "明天有听写，我该复习生词了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—80】该……了\n十一点了，该睡觉了。\n明天有听写，我该复习生词了。",
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    },
+    {
+      "serial": "【二—81】",
+      "serial_number": 81,
+      "level": "二级",
+      "category_path": [
+        {
+          "code": "A.2.10",
+          "title": "口语格式",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "grammar_point": "要/快要/就要……了",
+      "examples": [
+        "要/快要/就要……了",
+        "要下雨了。",
+        "我们快要放假了。",
+        "他们明天就要考试了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "要/快要/就要……了",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "要下雨了。",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "我们快要放假了。",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        },
+        {
+          "text": "他们明天就要考试了。",
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "要/快要/就要……了",
+            "要下雨了。",
+            "我们快要放假了。",
+            "他们明天就要考试了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              197
+            ],
+            "book_pages": [
+              191
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【二—81】要/快要/就要……了\n要/快要/就要……了\n要下雨了。\n我们快要放假了。\n他们明天就要考试了。",
+      "source": {
+        "pdf_pages": [
+          197
+        ],
+        "book_pages": [
+          191
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "expected_count": 81,
+    "actual_count": 81,
+    "entry_count_matches_standard": true,
+    "serial_sequence_complete": true,
+    "all_headings_have_source": true,
+    "all_items_have_source": true,
+    "all_example_blocks_have_source": true,
+    "cross_page_items": [
+      {
+        "serial": "【二—06】",
+        "grammar_point": "人称代词：别人、大家、它、它们、咱、咱们、自己",
+        "source": {
+          "pdf_pages": [
+            185,
+            186
+          ],
+          "book_pages": [
+            179,
+            180
+          ]
+        }
+      },
+      {
+        "serial": "【二—13】",
+        "grammar_point": "程度副词：多、多么、好、更、十分、特别、挺、有（一）点儿",
+        "source": {
+          "pdf_pages": [
+            186,
+            187
+          ],
+          "book_pages": [
+            180,
+            181
+          ]
+        }
+      },
+      {
+        "serial": "【二—48】",
+        "grammar_point": "名词、代词、数词或数量短语、名词性短语作谓语",
+        "source": {
+          "pdf_pages": [
+            191,
+            192
+          ],
+          "book_pages": [
+            185,
+            186
+          ]
+        }
+      },
+      {
+        "serial": "【二—58】",
+        "grammar_point": "比较句2",
+        "source": {
+          "pdf_pages": [
+            193,
+            194
+          ],
+          "book_pages": [
+            187,
+            188
+          ]
+        }
+      },
+      {
+        "serial": "【二—68】",
+        "grammar_point": "因果复句",
+        "source": {
+          "pdf_pages": [
+            195,
+            196
+          ],
+          "book_pages": [
+            189,
+            190
+          ]
+        }
+      },
+      {
+        "serial": "【二—75】",
+        "grammar_point": "用“好吗、可以吗、行吗、怎么样”提问",
+        "source": {
+          "pdf_pages": [
+            196,
+            197
+          ],
+          "book_pages": [
+            190,
+            191
+          ]
+        }
+      }
+    ],
+    "ocr_serial_corrections": [
+      {
+        "pdf_page": 193,
+        "book_page": 187,
+        "section": "A.2",
+        "inferred_serial": "【二—54】",
+        "ocr_line": "二54】主谓句3：名词谓语句",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      },
+      {
+        "pdf_page": 194,
+        "book_page": 188,
+        "section": "A.2",
+        "inferred_serial": "【二—60】",
+        "ocr_line": "二60】“是……的”句1：强调时间、地点、方式、动作者",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    ],
+    "manual_content_corrections": [],
+    "md_item_count": 81,
+    "md_json_item_count_matches": true
+  }
+}

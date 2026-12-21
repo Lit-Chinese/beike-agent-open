@@ -1,0 +1,8 @@
+{
+  "_name": "15 岁美国中学生 · 4 人小班",
+  "level": "零起点", "class_size": 4, "duration_min": 45,
+  "content_focus": "词汇", "target_output": "真实使用",
+  "facts": ["词义未稳固", "需即时纠错", "学生差异明显", "人数少",
+            "重视参与感", "须用目标词", "话题贴近学生", "冷场风险"],
+  "guards": {"input_integrity": "ok"}
+}

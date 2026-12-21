@@ -1,0 +1,36 @@
+# ── 本机的东西 ───────────────────────────────
+# dsh 源码（scripts/setup_dsh.sh）、本机会话和备课目录
+.local/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# ── data/：只收运行要读的那几份，其余（构建输入、旧版本、试验输出）留在本机 ──
+/data/*
+!/data/standard/
+!/data/chain/
+!/data/kb/
+
+/data/chain/*
+!/data/chain/README.md
+!/data/chain/canonical/
+/data/chain/canonical/_backup_*/
+/data/chain/canonical/_wip/
+!/data/chain/_runtime/
+/data/chain/_runtime/*
+!/data/chain/_runtime/profile.json
+
+# 书库：只收当前那一版（换版本时把下面两个编号一起改，见 data/kb/README.md）
+/data/kb/passages/
+/data/kb/weknora*
+/data/kb/releases/*
+!/data/kb/releases/05e1a3a63a8b2d78b3e5/
+/data/kb/library/*
+!/data/kb/library/current.json
+!/data/kb/library/20260930-550a7e4851a2/
+/data/kb/extra/*/*.pdf

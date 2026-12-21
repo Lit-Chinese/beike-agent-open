@@ -1,0 +1,208 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "G2",
+  "node_name": "告知目标",
+  "fixed_question": "本课告知目标的方式是什么？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [],
+  "questions": [
+    {
+      "q_id": "G2.Q1",
+      "question": "本课在哪个层面把目标和规则告诉学生？",
+      "required": true,
+      "level": 2,
+      "parent": "G2.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "guard": {
+        "kind": "fairness",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "canonical_id": "G2.c01",
+          "label": "做法 G2.Q1-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G2.Q1.brief.listening"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G2.c02",
+          "label": "做法 G2.Q1-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "learner_wellbeing",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "G2.Q1.rules.scope"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1-8（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "G2.Q1.brief.listening",
+      "question": "告诉学生这一遍要用哪种听法？",
+      "level": 3,
+      "parent_q": "G2.Q1",
+      "triggered_by": "G2.c01",
+      "options": [
+        {
+          "label": "做法 G2.Q1.brief.listening-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1.brief.listening-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1.brief.listening-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G2.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1.brief.listening-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G2.c01",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G2.Q1.rules.scope",
+      "question": "这一次公开的是作业规则还是整门课的成绩规则？",
+      "level": 3,
+      "parent_q": "G2.Q1",
+      "triggered_by": "G2.c02",
+      "options": [
+        {
+          "label": "做法 G2.Q1.rules.scope-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G2.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G2.Q1.rules.scope-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "learner_wellbeing",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G2.c02",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

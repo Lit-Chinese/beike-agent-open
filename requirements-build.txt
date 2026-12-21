@@ -1,0 +1,5 @@
+# 只在离线重建书库、思维链地图时用（scripts/kb_library.py 等），运行时不用
+#   python3 -m pip install -r requirements-build.txt
+-r requirements.txt
+PyMuPDF==1.28.2         # 读 PDF 文字层、渲染页图
+openpyxl==3.1.5         # 读资料清单 xlsx

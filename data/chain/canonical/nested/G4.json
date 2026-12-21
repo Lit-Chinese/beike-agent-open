@@ -1,0 +1,1469 @@
+{
+  "schema_version": "nested-qoc-v1",
+  "skeleton": true,
+  "node_id": "G4",
+  "node_name": "呈现内容",
+  "fixed_question": "本课怎样把内容呈现给学生？",
+  "note": "开源版骨架：只保留决策点的结构和问题；做法、适用条件、理由、边界和出处请按 SPEC.md 自行填写。",
+  "gates": [
+    {
+      "gate_id": "G4.gate.content",
+      "question": "现在要呈现的是哪一块内容？",
+      "kind": "parallel_route",
+      "routes": [
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G4.Q.vocab"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G4.Q.text.order"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G4.Q.grammar"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G4.Q.hanzi"
+        },
+        {
+          "when": "（判定条件，请填写）",
+          "goto": "G4.Q.phonetic"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "G4.Q.vocab",
+      "question": "这批生词用什么方式呈现意义与用法？",
+      "required": true,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "gated_by": "G4.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "G4.c01",
+          "label": "做法 G4.Q.vocab-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.vocab.direct.medium"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G4.c02",
+          "label": "做法 G4.Q.vocab-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "spawns": [
+            "G4.Q.vocab.known.route"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G4.c03",
+          "label": "做法 G4.Q.vocab-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.vocab.usage.form"
+          ],
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.text.order",
+      "question": "生词与课文/听力，先呈现哪个？",
+      "required": true,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "gated_by": "G4.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "G4.c04",
+      "options": [
+        {
+          "label": "做法 G4.Q.text.order-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.order-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.order-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.order-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.order-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.order-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.text.channel",
+      "question": "课文/听力用什么通道呈现？",
+      "required": true,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "orthogonal_to": "G4.Q.text.order",
+      "gated_by": "G4.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "evidence_ref": "G4.c04",
+      "options": [
+        {
+          "label": "做法 G4.Q.text.channel-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.channel-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.channel-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.channel-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.channel-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.text.channel-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar",
+      "question": "这个语法点用什么方式呈现？",
+      "required": true,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "gated_by": "G4.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "canonical_id": "G4.c05",
+          "label": "做法 G4.Q.grammar-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.grammar.inductive.material",
+            "G4.Q.grammar.route"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G4.c06",
+          "label": "做法 G4.Q.grammar-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.grammar.explicit.device",
+            "G4.Q.grammar.explicit.contrast"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.hanzi",
+      "question": "汉字用什么方式呈现字形与书写？",
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "gated_by": "G4.gate.content",
+      "multi_axis": true,
+      "canonical_id": "G4.c07",
+      "guard": {
+        "kind": "input_integrity",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "label": "做法 G4.Q.hanzi-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.hanzi-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.hanzi-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.hanzi-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.hanzi-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.hanzi-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.hanzi-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.phonetic",
+      "question": "语音与声调按什么顺序呈现？",
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "gated_by": "G4.gate.content",
+      "kind": "sequence",
+      "canonical_id": "G4.c08",
+      "guard": {
+        "kind": "level_boundary",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.culture",
+      "question": "本课的文化点用什么语言材料带出？",
+      "required": false,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "orthogonal_to": "G4.gate.content",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "canonical_id": "G4.c09",
+      "guard": {
+        "kind": "goal_alignment",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "label": "做法 G4.Q.culture-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.culture-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.culture-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.culture-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.culture-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.culture-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.support",
+      "question": "除语言内容本身外，本课还要预先备好并呈现什么？",
+      "required": true,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "orthogonal_to": "G4.gate.content",
+      "kind": "multi_select",
+      "options": [
+        {
+          "canonical_id": "G4.c10",
+          "label": "做法 G4.Q.support-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.support.medium"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G4.c11",
+          "label": "做法 G4.Q.support-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.support.question_allocation"
+          ],
+          "contributed_by": []
+        },
+        {
+          "canonical_id": "G4.c12",
+          "label": "做法 G4.Q.support-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.audio.source",
+      "question": "示范的声音从哪儿来？",
+      "required": false,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.audio.source-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.audio.source-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.audio.source-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.audio.source-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.display.medium",
+      "question": "生词与语言项目用什么载体展示？",
+      "required": false,
+      "level": 2,
+      "parent": "G4.fixed_question",
+      "orthogonal_to": "G4.Q.vocab",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.display.medium-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.board.timing"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.display.medium-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "spawns": [
+            "G4.Q.board.timing"
+          ],
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.display.medium-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.display.medium-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.display.medium-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.display.medium-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ],
+  "sub_questions": [
+    {
+      "q_id": "G4.Q.vocab.direct.medium",
+      "question": "这个词用哪种直观手段？",
+      "level": 3,
+      "parent_q": "G4.Q.vocab",
+      "triggered_by": "G4.c01",
+      "options": [
+        {
+          "label": "做法 G4.Q.vocab.direct.medium-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.direct.medium-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.direct.medium-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.direct.medium-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c01",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.direct.medium-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c01",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.vocab.known.route",
+      "question": "用已知语言的哪条路子解释？",
+      "level": 3,
+      "parent_q": "G4.Q.vocab",
+      "triggered_by": "G4.c02",
+      "options": [
+        {
+          "label": "做法 G4.Q.vocab.known.route-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.known.route-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.known.route-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.known.route-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.known.route-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c02",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.known.route-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "level_boundary",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G4.c02",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.vocab.usage.form",
+      "question": "用什么形态呈现用法环境？",
+      "level": 3,
+      "parent_q": "G4.Q.vocab",
+      "triggered_by": "G4.c03",
+      "guard": {
+        "kind": "learner_wellbeing",
+        "rule": "（不可越过的边界，请填写）"
+      },
+      "options": [
+        {
+          "label": "做法 G4.Q.vocab.usage.form-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.usage.form-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.usage.form-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.usage.form-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c03",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.vocab.usage.form-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c03",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar.inductive.material",
+      "question": "从哪种具体材料入手让学生归纳？",
+      "level": 3,
+      "parent_q": "G4.Q.grammar",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "triggered_by": "G4.c05",
+      "options": [
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": {
+            "kind": "safety",
+            "rule": "（不可越过的边界，请填写）"
+          },
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-8（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-9（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c05",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-10（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-11（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-12（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.inductive.material-13（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar.explicit.device",
+      "question": "用哪种显性手段把区别性特征说清楚？",
+      "level": 3,
+      "parent_q": "G4.Q.grammar",
+      "triggered_by": "G4.c06",
+      "options": [
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c06",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.device-8（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.support.medium",
+      "question": "板书还是 PPT？设备故障了怎么办？",
+      "level": 3,
+      "parent_q": "G4.Q.support",
+      "triggered_by": "G4.c10",
+      "options": [
+        {
+          "label": "做法 G4.Q.support.medium-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c10",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.support.medium-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c10",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.support.medium-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c10",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.support.medium-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c10",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.support.question_allocation",
+      "question": "问题是预先分配给特定学生，还是逐题向全班开放？",
+      "level": 3,
+      "parent_q": "G4.Q.support",
+      "triggered_by": "G4.c11",
+      "options": [
+        {
+          "label": "做法 G4.Q.support.question_allocation-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c11",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.support.question_allocation-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c11",
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.support.question_allocation-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "evidence_ref": "G4.c11",
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar.route",
+      "question": "用什么组织路线把例子引到目标用法？",
+      "required": false,
+      "level": 3,
+      "parent_q": "G4.Q.grammar",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.grammar.route-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-5（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-6（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-7（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.route-8（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar.source",
+      "question": "导入情境取真事还是设假设？",
+      "required": false,
+      "level": 4,
+      "parent_q": "G4.Q.grammar.route",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.grammar.source-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.source-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar.explicit.contrast",
+      "question": "跨语言对比怎么做？",
+      "required": false,
+      "level": 3,
+      "parent_q": "G4.Q.grammar",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.grammar.explicit.contrast-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.explicit.contrast-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.grammar.repair",
+      "question": "学生的回答与预设的导入不合怎么办？",
+      "required": false,
+      "level": 4,
+      "parent_q": "G4.Q.grammar.route",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.grammar.repair-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.repair-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.grammar.repair-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    },
+    {
+      "q_id": "G4.Q.board.timing",
+      "question": "板书什么时候写出来？",
+      "required": false,
+      "level": 3,
+      "parent_q": "G4.Q.display.medium",
+      "axis": "（这几种做法沿什么维度展开，请填写）",
+      "options": [
+        {
+          "label": "做法 G4.Q.board.timing-1（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.board.timing-2（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.board.timing-3（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        },
+        {
+          "label": "做法 G4.Q.board.timing-4（示例，请替换）",
+          "when": [
+            "（适用条件，请填写）"
+          ],
+          "why": "（理由，请填写）",
+          "risk": "（风险，请填写）",
+          "guard": null,
+          "contributed_by": []
+        }
+      ],
+      "contributed_by": []
+    }
+  ]
+}

@@ -1,0 +1,6092 @@
+{
+  "schema_version": "1.0.0",
+  "document": {
+    "document_id": "GF-0025-2021",
+    "title": "国际中文教育中文水平等级标准",
+    "source_file": "data/raw/等级标准.pdf",
+    "source_ocr": "<原始资料>/等级标准.pdf_by_PaddleOCR-VL-1.6.json"
+  },
+  "appendix": "附录A（规范性）语法等级大纲",
+  "section": "A.1",
+  "title": "一级语法点",
+  "level": "一级",
+  "source_range": {
+    "pdf_pages": [
+      176,
+      184
+    ],
+    "book_pages": [
+      170,
+      178
+    ]
+  },
+  "page_boundaries": {
+    "appendix_start": {
+      "pdf_page": 176,
+      "book_page": 170
+    },
+    "section_start": {
+      "pdf_page": 176,
+      "book_page": 170,
+      "title": "一级语法点"
+    },
+    "section_range": {
+      "pdf_pages": [
+        176,
+        184
+      ],
+      "book_pages": [
+        170,
+        178
+      ]
+    },
+    "appendix_end": {
+      "pdf_page": 260,
+      "book_page": 254
+    }
+  },
+  "headings": [
+    {
+      "code": "A.1.1",
+      "title": "词类",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.1",
+      "title": "名词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.2",
+      "title": "动词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.3",
+      "title": "代词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.4",
+      "title": "数词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.5",
+      "title": "量词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.6",
+      "title": "副词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.7",
+      "title": "介词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.7.1",
+      "title": "引出时间、处所",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.7.2",
+      "title": "引出对象",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.8",
+      "title": "连词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "code": "A.1.1.9",
+      "title": "助词",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "code": "A.1.2",
+      "title": "短语",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "code": "A.1.2.1",
+      "title": "结构类型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "code": "A.1.3",
+      "title": "句子成分",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "code": "A.1.3.1",
+      "title": "主语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "code": "A.1.3.2",
+      "title": "谓语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.3.3",
+      "title": "宾语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.3.4",
+      "title": "定语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.3.5",
+      "title": "状语",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.4",
+      "title": "句子的类型",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.4.1",
+      "title": "句型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.4.1.1",
+      "title": "单句",
+      "level": 5,
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "code": "A.1.4.2",
+      "title": "句类",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "code": "A.1.4.3",
+      "title": "特殊句型",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          182
+        ],
+        "book_pages": [
+          176
+        ]
+      }
+    },
+    {
+      "code": "A.1.4.4",
+      "title": "复句",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          182
+        ],
+        "book_pages": [
+          176
+        ]
+      }
+    },
+    {
+      "code": "A.1.5",
+      "title": "动作的态",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      }
+    },
+    {
+      "code": "A.1.6",
+      "title": "特殊表达法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      }
+    },
+    {
+      "code": "A.1.6.1",
+      "title": "数的表示法",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      }
+    },
+    {
+      "code": "A.1.6.2",
+      "title": "时间表示法",
+      "level": 4,
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      }
+    },
+    {
+      "code": "A.1.7",
+      "title": "提问的方法",
+      "level": 3,
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "serial": "【一—01】",
+      "serial_number": 1,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.1",
+          "title": "名词",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "grammar_point": "方位名词：上、下、里、外、前、后、左、右、东、南、西、北；上边、下边、里边、外边、前边、后边、左边、右边、东边、南边、西边、北边",
+      "examples": [
+        "桌子上 树下 房间里 门外 楼前 门后",
+        "桌子上边 书包里边 饭店的前边 图书馆的北边 东边的车站 南边的房子",
+        "书在桌子上。",
+        "手机在书包里。",
+        "房间里没有人。",
+        "他去东边的车站。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "桌子上 树下 房间里 门外 楼前 门后",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "桌子上边 书包里边 饭店的前边 图书馆的北边 东边的车站 南边的房子",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "书在桌子上。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "手机在书包里。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "房间里没有人。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "他去东边的车站。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "桌子上 树下 房间里 门外 楼前 门后",
+            "桌子上边 书包里边 饭店的前边 图书馆的北边 东边的车站 南边的房子",
+            "书在桌子上。",
+            "手机在书包里。",
+            "房间里没有人。",
+            "他去东边的车站。"
+          ],
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—01】方位名词：上、下、里、外、前、后、左、右、东、南、西、北；上边、下边、里边、外边、前边、后边、左边、右边、东边、南边、西边、北边\n桌子上 树下 房间里 门外 楼前 门后\n桌子上边 书包里边 饭店的前边 图书馆的北边 东边的车站 南边的房子\n书在桌子上。\n手机在书包里。\n房间里没有人。\n他去东边的车站。",
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      }
+    },
+    {
+      "serial": "【一—02】",
+      "serial_number": 2,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.2",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "grammar_point": "能愿动词：会、能",
+      "examples": [
+        "我不会说中文。",
+        "明天你能来吗？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我不会说中文。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "明天你能来吗？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我不会说中文。",
+            "明天你能来吗？"
+          ],
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—02】能愿动词：会、能我不会说中文。明天你能来吗？",
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            176
+          ],
+          "book_pages": [
+            170
+          ]
+        },
+        "grammar_point_prefix": "能愿动词：会、能",
+        "inline_examples": [
+          "我不会说中文。",
+          "明天你能来吗？"
+        ]
+      }
+    },
+    {
+      "serial": "【一—03】",
+      "serial_number": 3,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.2",
+          "title": "动词",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "grammar_point": "能愿动词：想、要",
+      "examples": [
+        "我想学中文。",
+        "他要去书店。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我想学中文。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "他要去书店。",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我想学中文。",
+            "他要去书店。"
+          ],
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—03】能愿动词：想、要我想学中文。他要去书店。",
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            176
+          ],
+          "book_pages": [
+            170
+          ]
+        },
+        "grammar_point_prefix": "能愿动词：想、要",
+        "inline_examples": [
+          "我想学中文。",
+          "他要去书店。"
+        ]
+      }
+    },
+    {
+      "serial": "【一—04】",
+      "serial_number": 4,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.3",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "grammar_point": "疑问代词：多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么",
+      "examples": [
+        "他多大？",
+        "你们班有多少个学生？",
+        "现在几点？",
+        "你喜欢哪个电影？",
+        "你们去哪儿？",
+        "车站在哪里？",
+        "你们班有哪些国家的学生？",
+        "你买什么？",
+        "谁是老师？",
+        "你怎么去医院？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他多大？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "你们班有多少个学生？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "现在几点？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "你喜欢哪个电影？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "你们去哪儿？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "车站在哪里？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "你们班有哪些国家的学生？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "你买什么？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "谁是老师？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "text": "你怎么去医院？",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他多大？",
+            "你们班有多少个学生？",
+            "现在几点？",
+            "你喜欢哪个电影？",
+            "你们去哪儿？",
+            "车站在哪里？",
+            "你们班有哪些国家的学生？",
+            "你买什么？",
+            "谁是老师？",
+            "你怎么去医院？"
+          ],
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—04】疑问代词：多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么他多大？\n你们班有多少个学生？\n现在几点？\n你喜欢哪个电影？\n你们去哪儿？\n车站在哪里？\n你们班有哪些国家的学生？\n你买什么？\n谁是老师？\n你怎么去医院？",
+      "source": {
+        "pdf_pages": [
+          176
+        ],
+        "book_pages": [
+          170
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            176
+          ],
+          "book_pages": [
+            170
+          ]
+        },
+        "grammar_point_prefix": "疑问代词：多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么",
+        "inline_examples": [
+          "他多大？"
+        ]
+      }
+    },
+    {
+      "serial": "【一—05】",
+      "serial_number": 5,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.3",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "grammar_point": "人称代词：我、你、您、他、她、我们、你们、他们、她们",
+      "examples": [
+        "你好，我要两个本子。",
+        "您好！",
+        "他想喝水。",
+        "她很高。",
+        "我们去书店，你们去哪儿？",
+        "他们是学生。",
+        "她们是我的同学。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你好，我要两个本子。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "您好！",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "他想喝水。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "她很高。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "我们去书店，你们去哪儿？",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "他们是学生。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "她们是我的同学。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你好，我要两个本子。",
+            "您好！",
+            "他想喝水。",
+            "她很高。",
+            "我们去书店，你们去哪儿？",
+            "他们是学生。",
+            "她们是我的同学。"
+          ],
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—05】人称代词：我、你、您、他、她、我们、你们、他们、她们\n你好，我要两个本子。\n您好！\n他想喝水。\n她很高。\n我们去书店，你们去哪儿？\n他们是学生。\n她们是我的同学。",
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      },
+      "ocr_correction": {
+        "pdf_page": 177,
+        "book_page": 171,
+        "section": "A.1",
+        "inferred_serial": "【一—05】",
+        "ocr_line": "人称代词：我、你、您、他、她、我们、你们、他们、她们",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    },
+    {
+      "serial": "【一—06】",
+      "serial_number": 6,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.3",
+          "title": "代词",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        }
+      ],
+      "grammar_point": "指示代词：这、那、这儿、那儿、这里、那里、这些、那些、别的、有的",
+      "examples": [
+        "这是谁的手机？",
+        "她喜欢那个书包。",
+        "这儿很好。",
+        "我去那儿学习。",
+        "你坐这里，弟弟坐那里。",
+        "这些书很新。",
+        "那些东西都很贵。",
+        "你还要别的东西吗？",
+        "有的同学在休息，有的同学在看书。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这是谁的手机？",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "她喜欢那个书包。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "这儿很好。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "我去那儿学习。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "你坐这里，弟弟坐那里。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "这些书很新。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "那些东西都很贵。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "你还要别的东西吗？",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "有的同学在休息，有的同学在看书。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这是谁的手机？",
+            "她喜欢那个书包。",
+            "这儿很好。",
+            "我去那儿学习。",
+            "你坐这里，弟弟坐那里。",
+            "这些书很新。",
+            "那些东西都很贵。",
+            "你还要别的东西吗？",
+            "有的同学在休息，有的同学在看书。"
+          ],
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—06】指示代词：这、那、这儿、那儿、这里、那里、这些、那些、别的、有的这是谁的手机？\n她喜欢那个书包。\n这儿很好。\n我去那儿学习。\n你坐这里，弟弟坐那里。\n这些书很新。\n那些东西都很贵。\n你还要别的东西吗？\n有的同学在休息，有的同学在看书。",
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            177
+          ],
+          "book_pages": [
+            171
+          ]
+        },
+        "grammar_point_prefix": "指示代词：这、那、这儿、那儿、这里、那里、这些、那些、别的、有的",
+        "inline_examples": [
+          "这是谁的手机？"
+        ]
+      }
+    },
+    {
+      "serial": "【一—07】",
+      "serial_number": 7,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.4",
+          "title": "数词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "一、二/两、三、四、五、六、七、八、九、零；十、百；半",
+      "examples": [
+        "五 十五 一百一十五 六 二百六（十） 二百零六",
+        "十二 二十 二百 两百",
+        "两个人 两本书",
+        "八点半 半个小时"
+      ],
+      "examples_with_source": [
+        {
+          "text": "五 十五 一百一十五 六 二百六（十） 二百零六",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "十二 二十 二百 两百",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "两个人 两本书",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "八点半 半个小时",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "五 十五 一百一十五 六 二百六（十） 二百零六",
+            "十二 二十 二百 两百",
+            "两个人 两本书",
+            "八点半 半个小时"
+          ],
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—07】一、二/两、三、四、五、六、七、八、九、零；十、百；半\n五 十五 一百一十五 六 二百六（十） 二百零六\n十二 二十 二百 两百\n两个人 两本书\n八点半 半个小时",
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      }
+    },
+    {
+      "serial": "【一—08】",
+      "serial_number": 8,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.5",
+          "title": "量词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名量词：杯、本、个、家、间、口、块、页",
+      "examples": [
+        "两杯牛奶 三本书 四个学生 五家商店 六间房子 三口人 七块面包"
+      ],
+      "examples_with_source": [
+        {
+          "text": "两杯牛奶 三本书 四个学生 五家商店 六间房子 三口人 七块面包",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "两杯牛奶 三本书 四个学生 五家商店 六间房子 三口人 七块面包"
+          ],
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—08】名量词：杯、本、个、家、间、口、块、页\n两杯牛奶 三本书 四个学生 五家商店 六间房子 三口人 七块面包",
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      }
+    },
+    {
+      "serial": "【一—09】",
+      "serial_number": 9,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "程度副词：非常、很、太、真、最",
+      "examples": [
+        "我非常喜欢这本书。",
+        "那个本子很好看。",
+        "这里太冷了。",
+        "你的房间真干净！",
+        "我最喜欢打球。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我非常喜欢这本书。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "那个本子很好看。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "这里太冷了。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "你的房间真干净！",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        },
+        {
+          "text": "我最喜欢打球。",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我非常喜欢这本书。",
+            "那个本子很好看。",
+            "这里太冷了。",
+            "你的房间真干净！",
+            "我最喜欢打球。"
+          ],
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—09】程度副词：非常、很、太、真、最我非常喜欢这本书。\n那个本子很好看。\n这里太冷了。\n你的房间真干净！\n我最喜欢打球。",
+      "source": {
+        "pdf_pages": [
+          177
+        ],
+        "book_pages": [
+          171
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            177
+          ],
+          "book_pages": [
+            171
+          ]
+        },
+        "grammar_point_prefix": "程度副词：非常、很、太、真、最",
+        "inline_examples": [
+          "我非常喜欢这本书。"
+        ]
+      }
+    },
+    {
+      "serial": "【一—10】",
+      "serial_number": 10,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "范围、协同副词：都 ^1、一块儿、一起",
+      "examples": [
+        "同学们都很认真。",
+        "我们常一块儿玩儿。",
+        "明天他们一起去图书馆。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "同学们都很认真。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "我们常一块儿玩儿。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "明天他们一起去图书馆。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "同学们都很认真。",
+            "我们常一块儿玩儿。",
+            "明天他们一起去图书馆。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—10】范围、协同副词：都 ^1、一块儿、一起同学们都很认真。\n我们常一块儿玩儿。\n明天他们一起去图书馆。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            178
+          ],
+          "book_pages": [
+            172
+          ]
+        },
+        "grammar_point_prefix": "范围、协同副词：都 ^1、一块儿、一起",
+        "inline_examples": [
+          "同学们都很认真。"
+        ]
+      }
+    },
+    {
+      "serial": "【一—11】",
+      "serial_number": 11,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "时间副词：马上、先、有时、在、正、正在",
+      "examples": [
+        "医生马上来。",
+        "老师，我先说吧。",
+        "他有时晚上上课。",
+        "我在看电视呢。",
+        "你等一下儿，他正吃饭呢。",
+        "他们正在唱歌。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "医生马上来。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "老师，我先说吧。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "他有时晚上上课。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "我在看电视呢。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "你等一下儿，他正吃饭呢。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "他们正在唱歌。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "医生马上来。",
+            "老师，我先说吧。",
+            "他有时晚上上课。",
+            "我在看电视呢。",
+            "你等一下儿，他正吃饭呢。",
+            "他们正在唱歌。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—11】时间副词：马上、先、有时、在、正、正在医生马上来。\n老师，我先说吧。\n他有时晚上上课。\n我在看电视呢。\n你等一下儿，他正吃饭呢。\n他们正在唱歌。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            178
+          ],
+          "book_pages": [
+            172
+          ]
+        },
+        "grammar_point_prefix": "时间副词：马上、先、有时、在、正、正在",
+        "inline_examples": [
+          "医生马上来。"
+        ]
+      }
+    },
+    {
+      "serial": "【一—12】",
+      "serial_number": 12,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "频率、重复副词：常、常常、再 ^1",
+      "examples": [
+        "他常去饭店吃饭。",
+        "她常常不吃早饭。",
+        "今天的电影太好看了，我们明天再去看吧。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他常去饭店吃饭。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "她常常不吃早饭。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "今天的电影太好看了，我们明天再去看吧。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他常去饭店吃饭。",
+            "她常常不吃早饭。",
+            "今天的电影太好看了，我们明天再去看吧。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—12】频率、重复副词：常、常常、再 ^1\n他常去饭店吃饭。\n她常常不吃早饭。\n今天的电影太好看了，我们明天再去看吧。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "serial": "【一—13】",
+      "serial_number": 13,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "关联副词：还 ^1、也",
+      "examples": [
+        "他要去上海，还要去北京。",
+        "他是学生，我也是学生。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他要去上海，还要去北京。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "他是学生，我也是学生。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他要去上海，还要去北京。",
+            "他是学生，我也是学生。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—13】关联副词：还 ^1、也\n他要去上海，还要去北京。\n他是学生，我也是学生。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "serial": "【一—14】",
+      "serial_number": 14,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.6",
+          "title": "副词",
+          "source": {
+            "pdf_pages": [
+              177
+            ],
+            "book_pages": [
+              171
+            ]
+          }
+        }
+      ],
+      "grammar_point": "否定副词：别、不、没、没有",
+      "examples": [
+        "你别进来。",
+        "今天不热。",
+        "他昨天没上课。",
+        "我今天没有吃早饭。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你别进来。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "今天不热。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "他昨天没上课。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "我今天没有吃早饭。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你别进来。",
+            "今天不热。",
+            "他昨天没上课。",
+            "我今天没有吃早饭。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—14】否定副词：别、不、没、没有\n你别进来。\n今天不热。\n他昨天没上课。\n我今天没有吃早饭。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "serial": "【一—15】",
+      "serial_number": 15,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7.1",
+          "title": "引出时间、处所",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "grammar_point": "从 ^1",
+      "examples": [
+        "我们从星期一到星期五工作。你从哪儿来？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我们从星期一到星期五工作。你从哪儿来？",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我们从星期一到星期五工作。你从哪儿来？"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—15】从 ^1\n我们从星期一到星期五工作。你从哪儿来？",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      },
+      "ocr_correction": {
+        "pdf_page": 178,
+        "book_page": 172,
+        "section": "A.1",
+        "inferred_serial": "【一—15】",
+        "ocr_line": "【-15】从 $ ^{1} $",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    },
+    {
+      "serial": "【一—16】",
+      "serial_number": 16,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7.1",
+          "title": "引出时间、处所",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "grammar_point": "在",
+      "examples": [
+        "哥哥在北京学中文。他在手机上看电影。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "哥哥在北京学中文。他在手机上看电影。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "哥哥在北京学中文。他在手机上看电影。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—16】在\n哥哥在北京学中文。他在手机上看电影。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "serial": "【一—17】",
+      "serial_number": 17,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7.2",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "grammar_point": "跟 ^1、和 ^1",
+      "examples": [
+        "他跟老师请假了。",
+        "我没和姐姐一起去中国。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他跟老师请假了。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "text": "我没和姐姐一起去中国。",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他跟老师请假了。",
+            "我没和姐姐一起去中国。"
+          ],
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—17】跟 ^1、和 ^1\n他跟老师请假了。\n我没和姐姐一起去中国。",
+      "source": {
+        "pdf_pages": [
+          178
+        ],
+        "book_pages": [
+          172
+        ]
+      }
+    },
+    {
+      "serial": "【一—18】",
+      "serial_number": 18,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7",
+          "title": "介词",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.7.2",
+          "title": "引出对象",
+          "source": {
+            "pdf_pages": [
+              178
+            ],
+            "book_pages": [
+              172
+            ]
+          }
+        }
+      ],
+      "grammar_point": "比",
+      "examples": [
+        "哥哥比弟弟高。",
+        "这个房间比那个房间大。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "哥哥比弟弟高。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "这个房间比那个房间大。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "哥哥比弟弟高。",
+            "这个房间比那个房间大。"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—18】比\n哥哥比弟弟高。\n这个房间比那个房间大。",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—19】",
+      "serial_number": 19,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.8",
+          "title": "连词",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "grammar_point": "连接词或短语：跟 ^2、还是、和 ^2",
+      "examples": [
+        "爸爸跟妈妈都不在家。",
+        "你喝茶还是喝水？",
+        "我和弟弟都学习中文。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "爸爸跟妈妈都不在家。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "你喝茶还是喝水？",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "我和弟弟都学习中文。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "爸爸跟妈妈都不在家。",
+            "你喝茶还是喝水？",
+            "我和弟弟都学习中文。"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—19】连接词或短语：跟 ^2、还是、和 ^2\n爸爸跟妈妈都不在家。\n你喝茶还是喝水？\n我和弟弟都学习中文。",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—20】",
+      "serial_number": 20,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "grammar_point": "结构助词：的 ^1、地",
+      "examples": [
+        "你的衣服很好看。",
+        "他高兴地说：“我明天回家。”"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你的衣服很好看。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "他高兴地说：“我明天回家。”",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你的衣服很好看。",
+            "他高兴地说：“我明天回家。”"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—20】结构助词：的 ^1、地\n你的衣服很好看。\n他高兴地说：“我明天回家。”",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—21】",
+      "serial_number": 21,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动态助词：了 ^1",
+      "examples": [
+        "他买了一本书。/他没买书。",
+        "我写了两个汉字。/我没写汉字。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他买了一本书。/他没买书。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "我写了两个汉字。/我没写汉字。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他买了一本书。/他没买书。",
+            "我写了两个汉字。/我没写汉字。"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—21】动态助词：了 ^1\n他买了一本书。/他没买书。\n我写了两个汉字。/我没写汉字。",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—22】",
+      "serial_number": 22,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.1",
+          "title": "词类",
+          "source": {
+            "pdf_pages": [
+              176
+            ],
+            "book_pages": [
+              170
+            ]
+          }
+        },
+        {
+          "code": "A.1.1.9",
+          "title": "助词",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "grammar_point": "语气助词：吧 ^1、了 ^2、吗、呢",
+      "examples": [
+        "我们走吧。",
+        "我累了。",
+        "她是医生吗？",
+        "他是哪国人呢？",
+        "我在看书呢。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我们走吧。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "我累了。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "她是医生吗？",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "他是哪国人呢？",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "我在看书呢。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我们走吧。",
+            "我累了。",
+            "她是医生吗？",
+            "他是哪国人呢？",
+            "我在看书呢。"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—22】语气助词：吧 ^1、了 ^2、吗、呢\n我们走吧。\n我累了。\n她是医生吗？\n他是哪国人呢？\n我在看书呢。",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—23】",
+      "serial_number": 23,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.2",
+          "title": "短语",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "code": "A.1.2.1",
+          "title": "结构类型",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "grammar_point": "数量短语",
+      "examples": [
+        "一个 两杯 三本 四包 五块"
+      ],
+      "examples_with_source": [
+        {
+          "text": "一个 两杯 三本 四包 五块",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "一个 两杯 三本 四包 五块"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—23】数量短语\n一个 两杯 三本 四包 五块",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—24】",
+      "serial_number": 24,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.3",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "code": "A.1.3.1",
+          "title": "主语",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名词、代词或名词性短语作主语",
+      "examples": [
+        "$ \\underset{\\cdot}{衣}\\underset{\\cdot}{服} $很好看。",
+        "他在看电视。",
+        "$ \\underset{\\cdot}{这}\\underset{\\cdot}{个}\\underset{\\cdot}{房}\\underset{\\cdot}{间} $很干净。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "$ \\underset{\\cdot}{衣}\\underset{\\cdot}{服} $很好看。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "他在看电视。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "text": "$ \\underset{\\cdot}{这}\\underset{\\cdot}{个}\\underset{\\cdot}{房}\\underset{\\cdot}{间} $很干净。",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "$ \\underset{\\cdot}{衣}\\underset{\\cdot}{服} $很好看。",
+            "他在看电视。",
+            "$ \\underset{\\cdot}{这}\\underset{\\cdot}{个}\\underset{\\cdot}{房}\\underset{\\cdot}{间} $很干净。"
+          ],
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—24】名词、代词或名词性短语作主语\n$ \\underset{\\cdot}{衣}\\underset{\\cdot}{服} $很好看。\n他在看电视。\n$ \\underset{\\cdot}{这}\\underset{\\cdot}{个}\\underset{\\cdot}{房}\\underset{\\cdot}{间} $很干净。",
+      "source": {
+        "pdf_pages": [
+          179
+        ],
+        "book_pages": [
+          173
+        ]
+      }
+    },
+    {
+      "serial": "【一—25】",
+      "serial_number": 25,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.3",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "code": "A.1.3.2",
+          "title": "谓语",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "动词或动词性短语、形容词或形容词性短语作谓语",
+      "examples": [
+        "他 病了。",
+        "我们 \\underset{\\cdot}{学}\\underset{\\cdot}{中}\\underset{\\cdot}{文} $。",
+        "今天 \\underset{\\cdot}{不}\\underset{\\cdot}{冷} $。",
+        "这个菜 \\underset{\\cdot}{很}\\underset{\\cdot}{好}\\underset{\\cdot}{吃} $。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他 病了。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "我们 \\underset{\\cdot}{学}\\underset{\\cdot}{中}\\underset{\\cdot}{文} $。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "今天 \\underset{\\cdot}{不}\\underset{\\cdot}{冷} $。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "这个菜 \\underset{\\cdot}{很}\\underset{\\cdot}{好}\\underset{\\cdot}{吃} $。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他 病了。",
+            "我们 \\underset{\\cdot}{学}\\underset{\\cdot}{中}\\underset{\\cdot}{文} $。",
+            "今天 \\underset{\\cdot}{不}\\underset{\\cdot}{冷} $。",
+            "这个菜 \\underset{\\cdot}{很}\\underset{\\cdot}{好}\\underset{\\cdot}{吃} $。"
+          ],
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—25】动词或动词性短语、形容词或形容词性短语作谓语\n他 病了。\n我们 \\underset{\\cdot}{学}\\underset{\\cdot}{中}\\underset{\\cdot}{文} $。\n今天 \\underset{\\cdot}{不}\\underset{\\cdot}{冷} $。\n这个菜 \\underset{\\cdot}{很}\\underset{\\cdot}{好}\\underset{\\cdot}{吃} $。",
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      },
+      "ocr_correction": {
+        "pdf_page": 180,
+        "book_page": 174,
+        "section": "A.1",
+        "inferred_serial": "【一—25】",
+        "ocr_line": "25】动词或动词性短语、形容词或形容词性短语作谓语",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    },
+    {
+      "serial": "【一—26】",
+      "serial_number": 26,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.3",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "code": "A.1.3.3",
+          "title": "宾语",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名词、代词或名词性短语作宾语",
+      "examples": [
+        "他吃 \\underset{\\cdot}{面}\\underset{\\cdot}{包} $。",
+        "妈妈来看 我了。",
+        "她买了 \\underset{\\cdot}{一}\\underset{\\cdot}{个}\\underset{\\cdot}{手}\\underset{\\cdot}{机} $。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他吃 \\underset{\\cdot}{面}\\underset{\\cdot}{包} $。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "妈妈来看 我了。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "她买了 \\underset{\\cdot}{一}\\underset{\\cdot}{个}\\underset{\\cdot}{手}\\underset{\\cdot}{机} $。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他吃 \\underset{\\cdot}{面}\\underset{\\cdot}{包} $。",
+            "妈妈来看 我了。",
+            "她买了 \\underset{\\cdot}{一}\\underset{\\cdot}{个}\\underset{\\cdot}{手}\\underset{\\cdot}{机} $。"
+          ],
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—26】名词、代词或名词性短语作宾语\n他吃 \\underset{\\cdot}{面}\\underset{\\cdot}{包} $。\n妈妈来看 我了。\n她买了 \\underset{\\cdot}{一}\\underset{\\cdot}{个}\\underset{\\cdot}{手}\\underset{\\cdot}{机} $。",
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "serial": "【一—27】",
+      "serial_number": 27,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.3",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "code": "A.1.3.4",
+          "title": "定语",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "名词性词语、形容词性词语、数量短语作定语",
+      "examples": [
+        "他在看 \\underset{\\cdot}{中}\\underset{\\cdot}{文} $书。",
+        "新书包很好看。",
+        "我喜欢 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $的房间。",
+        "她看了 \\underset{\\cdot}{两}\\underset{\\cdot}{本} $书。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他在看 \\underset{\\cdot}{中}\\underset{\\cdot}{文} $书。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "新书包很好看。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "我喜欢 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $的房间。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "她看了 \\underset{\\cdot}{两}\\underset{\\cdot}{本} $书。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他在看 \\underset{\\cdot}{中}\\underset{\\cdot}{文} $书。",
+            "新书包很好看。",
+            "我喜欢 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $的房间。",
+            "她看了 \\underset{\\cdot}{两}\\underset{\\cdot}{本} $书。"
+          ],
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—27】名词性词语、形容词性词语、数量短语作定语\n他在看 \\underset{\\cdot}{中}\\underset{\\cdot}{文} $书。\n新书包很好看。\n我喜欢 \\underset{\\cdot}{干}\\underset{\\cdot}{净} $的房间。\n她看了 \\underset{\\cdot}{两}\\underset{\\cdot}{本} $书。",
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "serial": "【一—28】",
+      "serial_number": 28,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.3",
+          "title": "句子成分",
+          "source": {
+            "pdf_pages": [
+              179
+            ],
+            "book_pages": [
+              173
+            ]
+          }
+        },
+        {
+          "code": "A.1.3.5",
+          "title": "状语",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "副词、形容词作状语；表示时间、处所的词语作状语",
+      "examples": [
+        "他 不吃包子。",
+        "这个房间 \\underset{\\cdot}{非}\\underset{\\cdot}{常} $干净。",
+        "你 \\underset{\\cdot}{认}\\underset{\\cdot}{真} $写！",
+        "他 \\underset{\\cdot}{十}\\underset{\\cdot}{点} $睡觉。",
+        "我们 \\underset{\\cdot}{下}\\underset{\\cdot}{午} $去吧。",
+        "她 \\underset{\\cdot}{在}\\underset{\\cdot}{网}\\underset{\\cdot}{上} $买了两本书。",
+        "哥哥 \\underset{\\cdot}{从}\\underset{\\cdot}{北}\\underset{\\cdot}{京} $回来了。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他 不吃包子。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "这个房间 \\underset{\\cdot}{非}\\underset{\\cdot}{常} $干净。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "你 \\underset{\\cdot}{认}\\underset{\\cdot}{真} $写！",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "他 \\underset{\\cdot}{十}\\underset{\\cdot}{点} $睡觉。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "我们 \\underset{\\cdot}{下}\\underset{\\cdot}{午} $去吧。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "她 \\underset{\\cdot}{在}\\underset{\\cdot}{网}\\underset{\\cdot}{上} $买了两本书。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "哥哥 \\underset{\\cdot}{从}\\underset{\\cdot}{北}\\underset{\\cdot}{京} $回来了。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他 不吃包子。",
+            "这个房间 \\underset{\\cdot}{非}\\underset{\\cdot}{常} $干净。",
+            "你 \\underset{\\cdot}{认}\\underset{\\cdot}{真} $写！",
+            "他 \\underset{\\cdot}{十}\\underset{\\cdot}{点} $睡觉。",
+            "我们 \\underset{\\cdot}{下}\\underset{\\cdot}{午} $去吧。",
+            "她 \\underset{\\cdot}{在}\\underset{\\cdot}{网}\\underset{\\cdot}{上} $买了两本书。",
+            "哥哥 \\underset{\\cdot}{从}\\underset{\\cdot}{北}\\underset{\\cdot}{京} $回来了。"
+          ],
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—28】副词、形容词作状语；表示时间、处所的词语作状语\n他 不吃包子。\n这个房间 \\underset{\\cdot}{非}\\underset{\\cdot}{常} $干净。\n你 \\underset{\\cdot}{认}\\underset{\\cdot}{真} $写！\n他 \\underset{\\cdot}{十}\\underset{\\cdot}{点} $睡觉。\n我们 \\underset{\\cdot}{下}\\underset{\\cdot}{午} $去吧。\n她 \\underset{\\cdot}{在}\\underset{\\cdot}{网}\\underset{\\cdot}{上} $买了两本书。\n哥哥 \\underset{\\cdot}{从}\\underset{\\cdot}{北}\\underset{\\cdot}{京} $回来了。",
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "serial": "【一—29】",
+      "serial_number": 29,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.1",
+          "title": "句型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.1.1",
+          "title": "单句",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "主谓句1：动词谓语句",
+      "examples": [
+        "我买一个面包。",
+        "他不去医院。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "我买一个面包。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "text": "他不去医院。",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "我买一个面包。",
+            "他不去医院。"
+          ],
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—29】主谓句1：动词谓语句\n我买一个面包。\n他不去医院。",
+      "source": {
+        "pdf_pages": [
+          180
+        ],
+        "book_pages": [
+          174
+        ]
+      }
+    },
+    {
+      "serial": "【一—30】",
+      "serial_number": 30,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.1",
+          "title": "句型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.1.1",
+          "title": "单句",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "主谓句2：形容词谓语句",
+      "examples": [
+        "房间很干净。",
+        "这个学生最认真。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "房间很干净。",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "text": "这个学生最认真。",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "房间很干净。",
+            "这个学生最认真。"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—30】主谓句2：形容词谓语句\n房间很干净。\n这个学生最认真。",
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "serial": "【一—31】",
+      "serial_number": 31,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.1",
+          "title": "句型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.1.1",
+          "title": "单句",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        }
+      ],
+      "grammar_point": "非主谓句",
+      "examples": [
+        "下雨了。",
+        "车！",
+        "^* 复句（见“A.1.4.4 复句”）"
+      ],
+      "examples_with_source": [
+        {
+          "text": "下雨了。",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "text": "车！",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "text": "^* 复句（见“A.1.4.4 复句”）",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "下雨了。",
+            "车！",
+            "^* 复句（见“A.1.4.4 复句”）"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—31】非主谓句\n下雨了。\n车！\n^* 复句（见“A.1.4.4 复句”）",
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "serial": "【一—32】",
+      "serial_number": 32,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.2",
+          "title": "句类",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "grammar_point": "陈述句",
+      "examples": [
+        "妈妈做晚饭。",
+        "我不喜欢看电视。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "妈妈做晚饭。",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "text": "我不喜欢看电视。",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "妈妈做晚饭。",
+            "我不喜欢看电视。"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—32】陈述句\n妈妈做晚饭。\n我不喜欢看电视。",
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "serial": "【一—33】",
+      "serial_number": 33,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.2",
+          "title": "句类",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "grammar_point": "疑问句",
+      "examples": [
+        "他是老师吗？",
+        "那儿现在热吗？",
+        "谁跟你一起去书店？",
+        "你想买什么？",
+        "你爸爸是老师还是医生？",
+        "你们坐火车去还是坐飞机去？",
+        "你喝不喝牛奶？",
+        "你吃没吃早饭？",
+        "你吃早饭了没有？",
+        "今天冷不冷？",
+        "这个房间干净不干净？"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）是非问句",
+          "examples": [
+            "他是老师吗？",
+            "那儿现在热吗？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）特指问句",
+          "examples": [
+            "谁跟你一起去书店？",
+            "你想买什么？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（3）选择问句",
+          "examples": [
+            "你爸爸是老师还是医生？",
+            "你们坐火车去还是坐飞机去？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（4）正反问句",
+          "examples": [
+            "你喝不喝牛奶？",
+            "你吃没吃早饭？",
+            "你吃早饭了没有？",
+            "今天冷不冷？",
+            "这个房间干净不干净？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）是非问句",
+          "examples": [
+            "他是老师吗？",
+            "那儿现在热吗？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "label": "（2）特指问句",
+          "examples": [
+            "谁跟你一起去书店？",
+            "你想买什么？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "label": "（3）选择问句",
+          "examples": [
+            "你爸爸是老师还是医生？",
+            "你们坐火车去还是坐飞机去？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "label": "（4）正反问句",
+          "examples": [
+            "你喝不喝牛奶？",
+            "你吃没吃早饭？",
+            "你吃早饭了没有？",
+            "今天冷不冷？",
+            "这个房间干净不干净？"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "raw_text": "【一—33】疑问句\n（1）是非问句\n他是老师吗？\n那儿现在热吗？\n（2）特指问句\n谁跟你一起去书店？\n你想买什么？\n（3）选择问句\n你爸爸是老师还是医生？\n你们坐火车去还是坐飞机去？\n（4）正反问句\n你喝不喝牛奶？\n你吃没吃早饭？\n你吃早饭了没有？\n今天冷不冷？\n这个房间干净不干净？",
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "serial": "【一—34】",
+      "serial_number": 34,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.2",
+          "title": "句类",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "grammar_point": "祈使句",
+      "examples": [
+        "请进!",
+        "别说了!"
+      ],
+      "examples_with_source": [
+        {
+          "text": "请进!",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "text": "别说了!",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "请进!",
+            "别说了!"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—34】祈使句\n请进!\n别说了!",
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "serial": "【一—35】",
+      "serial_number": 35,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.2",
+          "title": "句类",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "grammar_point": "感叹句",
+      "examples": [
+        "今天太热了！",
+        "这水果真好吃！"
+      ],
+      "examples_with_source": [
+        {
+          "text": "今天太热了！",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        },
+        {
+          "text": "这水果真好吃！",
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "今天太热了！",
+            "这水果真好吃！"
+          ],
+          "source": {
+            "pdf_pages": [
+              181
+            ],
+            "book_pages": [
+              175
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—35】感叹句\n今天太热了！\n这水果真好吃！",
+      "source": {
+        "pdf_pages": [
+          181
+        ],
+        "book_pages": [
+          175
+        ]
+      }
+    },
+    {
+      "serial": "【一—36】",
+      "serial_number": 36,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.3",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "grammar_point": "“是”字句",
+      "examples": [
+        "他是我的老师。",
+        "这是他的书。",
+        "衣服是干净的。",
+        "车站东边是一个学校。",
+        "教学楼西边不是图书馆。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）表示等同或类属",
+          "examples": [
+            "他是我的老师。",
+            "这是他的书。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）表示说明或特征花是白的。",
+          "examples": [
+            "衣服是干净的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（3）表示存在",
+          "examples": [
+            "车站东边是一个学校。",
+            "教学楼西边不是图书馆。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）表示等同或类属",
+          "examples": [
+            "他是我的老师。",
+            "这是他的书。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "label": "（2）表示说明或特征花是白的。",
+          "examples": [
+            "衣服是干净的。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "label": "（3）表示存在",
+          "examples": [
+            "车站东边是一个学校。",
+            "教学楼西边不是图书馆。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "raw_text": "【一—36】“是”字句\n（1）表示等同或类属\n他是我的老师。\n这是他的书。\n（2）表示说明或特征花是白的。\n衣服是干净的。\n（3）表示存在\n车站东边是一个学校。\n教学楼西边不是图书馆。",
+      "source": {
+        "pdf_pages": [
+          182
+        ],
+        "book_pages": [
+          176
+        ]
+      }
+    },
+    {
+      "serial": "【一—37】",
+      "serial_number": 37,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.3",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "grammar_point": "“有”字句1",
+      "examples": [
+        "我有很多书。",
+        "他没有哥哥。",
+        "一个星期有七天。",
+        "房间里有两张桌子。",
+        "房间里没有桌子。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）表示领有",
+          "examples": [
+            "我有很多书。",
+            "他没有哥哥。",
+            "一个星期有七天。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）表示存在",
+          "examples": [
+            "房间里有两张桌子。",
+            "房间里没有桌子。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）表示领有",
+          "examples": [
+            "我有很多书。",
+            "他没有哥哥。",
+            "一个星期有七天。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "label": "（2）表示存在",
+          "examples": [
+            "房间里有两张桌子。",
+            "房间里没有桌子。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "raw_text": "【一—37】“有”字句1\n（1）表示领有\n我有很多书。\n他没有哥哥。\n一个星期有七天。\n（2）表示存在\n房间里有两张桌子。\n房间里没有桌子。",
+      "source": {
+        "pdf_pages": [
+          182
+        ],
+        "book_pages": [
+          176
+        ]
+      }
+    },
+    {
+      "serial": "【一—38】",
+      "serial_number": 38,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.3",
+          "title": "特殊句型",
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "grammar_point": "比较句1",
+      "examples": [
+        "我朋友比我高。",
+        "这个手机比那个贵。",
+        "(2) A 没有 B + 形容词",
+        "昨天没有今天热。",
+        "这个书包没有那个好看。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）A 比 B + 形容词",
+          "examples": [
+            "我朋友比我高。",
+            "这个手机比那个贵。",
+            "(2) A 没有 B + 形容词",
+            "昨天没有今天热。",
+            "这个书包没有那个好看。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）A 比 B + 形容词",
+          "examples": [
+            "我朋友比我高。",
+            "这个手机比那个贵。",
+            "(2) A 没有 B + 形容词",
+            "昨天没有今天热。",
+            "这个书包没有那个好看。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "raw_text": "【一—38】比较句1\n（1）A 比 B + 形容词\n我朋友比我高。\n这个手机比那个贵。\n(2) A 没有 B + 形容词\n昨天没有今天热。\n这个书包没有那个好看。",
+      "source": {
+        "pdf_pages": [
+          182
+        ],
+        "book_pages": [
+          176
+        ]
+      }
+    },
+    {
+      "serial": "【一—39】",
+      "serial_number": 39,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.4",
+          "title": "句子的类型",
+          "source": {
+            "pdf_pages": [
+              180
+            ],
+            "book_pages": [
+              174
+            ]
+          }
+        },
+        {
+          "code": "A.1.4.4",
+          "title": "复句",
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        }
+      ],
+      "grammar_point": "并列复句",
+      "examples": [
+        "我喜欢看电视，弟弟喜欢打球。",
+        "他有一个哥哥，没有姐姐。",
+        "哥哥一边看电视，一边吃东西。",
+        "我喜欢唱歌，弟弟也喜欢唱歌。",
+        "这个房间很大，也很干净。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）不用关联词语",
+          "examples": [
+            "我喜欢看电视，弟弟喜欢打球。",
+            "他有一个哥哥，没有姐姐。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）用关联词语：一边……，一边……；……，也……他一边走路，一边唱歌。",
+          "examples": [
+            "哥哥一边看电视，一边吃东西。",
+            "我喜欢唱歌，弟弟也喜欢唱歌。",
+            "这个房间很大，也很干净。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182,
+              183
+            ],
+            "book_pages": [
+              176,
+              177
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）不用关联词语",
+          "examples": [
+            "我喜欢看电视，弟弟喜欢打球。",
+            "他有一个哥哥，没有姐姐。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182
+            ],
+            "book_pages": [
+              176
+            ]
+          }
+        },
+        {
+          "label": "（2）用关联词语：一边……，一边……；……，也……他一边走路，一边唱歌。",
+          "examples": [
+            "哥哥一边看电视，一边吃东西。",
+            "我喜欢唱歌，弟弟也喜欢唱歌。",
+            "这个房间很大，也很干净。"
+          ],
+          "source": {
+            "pdf_pages": [
+              182,
+              183
+            ],
+            "book_pages": [
+              176,
+              177
+            ]
+          }
+        }
+      ],
+      "raw_text": "【一—39】并列复句\n（1）不用关联词语\n我喜欢看电视，弟弟喜欢打球。\n他有一个哥哥，没有姐姐。\n（2）用关联词语：一边……，一边……；……，也……他一边走路，一边唱歌。\n哥哥一边看电视，一边吃东西。\n我喜欢唱歌，弟弟也喜欢唱歌。\n这个房间很大，也很干净。",
+      "source": {
+        "pdf_pages": [
+          182,
+          183
+        ],
+        "book_pages": [
+          176,
+          177
+        ]
+      }
+    },
+    {
+      "serial": "【一—40】",
+      "serial_number": 40,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.5",
+          "title": "动作的态",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "grammar_point": "变化态：用动态助词“了 ^2”表示",
+      "examples": [
+        "她病了。/ 她没病。",
+        "雨小了。/雨没小。",
+        "他吃早饭了。/ 他没吃早饭。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她病了。/ 她没病。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "雨小了。/雨没小。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "他吃早饭了。/ 他没吃早饭。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她病了。/ 她没病。",
+            "雨小了。/雨没小。",
+            "他吃早饭了。/ 他没吃早饭。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—40】变化态：用动态助词“了 ^2”表示\n她病了。/ 她没病。\n雨小了。/雨没小。\n他吃早饭了。/ 他没吃早饭。",
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      }
+    },
+    {
+      "serial": "【一—41】",
+      "serial_number": 41,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.5",
+          "title": "动作的态",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "grammar_point": "完成态：用动态助词“了 ^1”表示",
+      "examples": [
+        "他买了两个面包。",
+        "他没买面包。",
+        "我喝了很多水。",
+        "我没喝水。"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他买了两个面包。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "他没买面包。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "我喝了很多水。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "我没喝水。",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他买了两个面包。",
+            "他没买面包。",
+            "我喝了很多水。",
+            "我没喝水。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—41】完成态：用动态助词“了 ^1”表示他买了两个面包。/他没买面包。我喝了很多水。/我没喝水。",
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            183
+          ],
+          "book_pages": [
+            177
+          ]
+        },
+        "grammar_point_prefix": "完成态：用动态助词“了 ^1”表示",
+        "inline_examples": [
+          "他买了两个面包。",
+          "他没买面包。",
+          "我喝了很多水。",
+          "我没喝水。"
+        ]
+      }
+    },
+    {
+      "serial": "【一—42】",
+      "serial_number": 42,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.5",
+          "title": "动作的态",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "grammar_point": "进行态",
+      "examples": [
+        "孩子在睡觉，你别说话。",
+        "外边正在下雨。",
+        "你等一下儿，他在打电话呢。",
+        "老师进来的时候，我正听歌呢。",
+        "同学们正在考试呢。",
+        "我没看电视，看书呢。",
+        "甲：你在做什么？",
+        "乙：我洗衣服呢。"
+      ],
+      "examples_with_source": [],
+      "example_blocks": [
+        {
+          "kind": "subitem_examples",
+          "label": "（1）……在 / 正在 + 动词",
+          "examples": [
+            "孩子在睡觉，你别说话。",
+            "外边正在下雨。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（2）……在 / 正 / 正在 + 动词……+ 呢",
+          "examples": [
+            "你等一下儿，他在打电话呢。",
+            "老师进来的时候，我正听歌呢。",
+            "同学们正在考试呢。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "kind": "subitem_examples",
+          "label": "（3）……呢",
+          "examples": [
+            "我没看电视，看书呢。",
+            "甲：你在做什么？",
+            "乙：我洗衣服呢。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "subitems": [
+        {
+          "label": "（1）……在 / 正在 + 动词",
+          "examples": [
+            "孩子在睡觉，你别说话。",
+            "外边正在下雨。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "label": "（2）……在 / 正 / 正在 + 动词……+ 呢",
+          "examples": [
+            "你等一下儿，他在打电话呢。",
+            "老师进来的时候，我正听歌呢。",
+            "同学们正在考试呢。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "label": "（3）……呢",
+          "examples": [
+            "我没看电视，看书呢。",
+            "甲：你在做什么？",
+            "乙：我洗衣服呢。"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "raw_text": "【一—42】进行态\n（1）……在 / 正在 + 动词\n孩子在睡觉，你别说话。\n外边正在下雨。\n（2）……在 / 正 / 正在 + 动词……+ 呢\n你等一下儿，他在打电话呢。\n老师进来的时候，我正听歌呢。\n同学们正在考试呢。\n（3）……呢\n我没看电视，看书呢。\n甲：你在做什么？\n乙：我洗衣服呢。",
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      }
+    },
+    {
+      "serial": "【一—43】",
+      "serial_number": 43,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.6",
+          "title": "特殊表达法",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "code": "A.1.6.1",
+          "title": "数的表示法",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "grammar_point": "钱数表示法",
+      "examples": [
+        "九块三（毛）(9.30元)",
+        "十五块六毛三（分）（15.63元）",
+        "二十五块零八（分）（25.08元）",
+        "一百五十（元） 一百五十（块）（150元）",
+        "一百零五（元）一百零五（块）（105元）"
+      ],
+      "examples_with_source": [
+        {
+          "text": "九块三（毛）(9.30元)",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "十五块六毛三（分）（15.63元）",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "二十五块零八（分）（25.08元）",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "一百五十（元） 一百五十（块）（150元）",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "text": "一百零五（元）一百零五（块）（105元）",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "九块三（毛）(9.30元)",
+            "十五块六毛三（分）（15.63元）",
+            "二十五块零八（分）（25.08元）",
+            "一百五十（元） 一百五十（块）（150元）",
+            "一百零五（元）一百零五（块）（105元）"
+          ],
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—43】钱数表示法\n九块三（毛）(9.30元)\n十五块六毛三（分）（15.63元）\n二十五块零八（分）（25.08元）\n一百五十（元） 一百五十（块）（150元）\n一百零五（元）一百零五（块）（105元）",
+      "source": {
+        "pdf_pages": [
+          183
+        ],
+        "book_pages": [
+          177
+        ]
+      }
+    },
+    {
+      "serial": "【一—44】",
+      "serial_number": 44,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.6",
+          "title": "特殊表达法",
+          "source": {
+            "pdf_pages": [
+              183
+            ],
+            "book_pages": [
+              177
+            ]
+          }
+        },
+        {
+          "code": "A.1.6.2",
+          "title": "时间表示法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "grammar_point": "时间表示法",
+      "examples": [
+        "）年、月、日、星期表示法",
+        "2020年12月25日",
+        "七月十号",
+        "星期一星期二星期三星期四星期五星期六星期日/星期天",
+        "2）钟点表示法",
+        "两点（2:00）",
+        "两点二十五（分）（2:25）",
+        "三点零五（分）（3:05）",
+        "五点半（5:30）",
+        "差两分八点（7:58）"
+      ],
+      "examples_with_source": [
+        {
+          "text": "）年、月、日、星期表示法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "2020年12月25日",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "七月十号",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "星期一星期二星期三星期四星期五星期六星期日/星期天",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "2）钟点表示法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "两点（2:00）",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "两点二十五（分）（2:25）",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "三点零五（分）（3:05）",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "五点半（5:30）",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "差两分八点（7:58）",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "）年、月、日、星期表示法",
+            "2020年12月25日",
+            "七月十号",
+            "星期一星期二星期三星期四星期五星期六星期日/星期天",
+            "2）钟点表示法",
+            "两点（2:00）",
+            "两点二十五（分）（2:25）",
+            "三点零五（分）（3:05）",
+            "五点半（5:30）",
+            "差两分八点（7:58）"
+          ],
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—44】时间表示法\n）年、月、日、星期表示法\n2020年12月25日\n七月十号\n星期一星期二星期三星期四星期五星期六星期日/星期天\n2）钟点表示法\n两点（2:00）\n两点二十五（分）（2:25）\n三点零五（分）（3:05）\n五点半（5:30）\n差两分八点（7:58）",
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      }
+    },
+    {
+      "serial": "【一—45】",
+      "serial_number": 45,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.7",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“吗”提问",
+      "examples": [
+        "他是老师吗？这包子好吃吗？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "他是老师吗？这包子好吃吗？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "他是老师吗？这包子好吃吗？"
+          ],
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—45】用“吗”提问\n他是老师吗？这包子好吃吗？",
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      }
+    },
+    {
+      "serial": "【一—46】",
+      "serial_number": 46,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.7",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么”提问",
+      "examples": [
+        "你哥哥多大？",
+        "车上有多少个人？",
+        "你家有几口人？",
+        "她是哪国人？",
+        "我们在哪儿见面？",
+        "你去哪里了？",
+        "你看了哪些书？",
+        "你星期天做什么？",
+        "谁要喝茶？",
+        "这个字怎么读？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "你哥哥多大？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "车上有多少个人？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "你家有几口人？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "她是哪国人？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "我们在哪儿见面？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "你去哪里了？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "你看了哪些书？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "你星期天做什么？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "谁要喝茶？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "这个字怎么读？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "你哥哥多大？",
+            "车上有多少个人？",
+            "你家有几口人？",
+            "她是哪国人？",
+            "我们在哪儿见面？",
+            "你去哪里了？",
+            "你看了哪些书？",
+            "你星期天做什么？",
+            "谁要喝茶？",
+            "这个字怎么读？"
+          ],
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—46】用“多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么”提问你哥哥多大？\n车上有多少个人？\n你家有几口人？\n她是哪国人？\n我们在哪儿见面？\n你去哪里了？\n你看了哪些书？\n你星期天做什么？\n谁要喝茶？\n这个字怎么读？",
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      },
+      "inline_example_extraction": {
+        "reason": "PaddleOCR-VL 将语法点标题与首条例句粘连；按该条目标题前缀拆分为 grammar_point 与 examples。",
+        "source": {
+          "pdf_pages": [
+            184
+          ],
+          "book_pages": [
+            178
+          ]
+        },
+        "grammar_point_prefix": "用“多、多少、几、哪、哪儿、哪里、哪些、什么、谁、怎么”提问",
+        "inline_examples": [
+          "你哥哥多大？"
+        ]
+      }
+    },
+    {
+      "serial": "【一—47】",
+      "serial_number": 47,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.7",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用“还是”提问",
+      "examples": [
+        "她妈妈是老师还是医生？你喝水还是喝牛奶？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "她妈妈是老师还是医生？你喝水还是喝牛奶？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "她妈妈是老师还是医生？你喝水还是喝牛奶？"
+          ],
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—47】用“还是”提问\n她妈妈是老师还是医生？你喝水还是喝牛奶？",
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      }
+    },
+    {
+      "serial": "【一—48】",
+      "serial_number": 48,
+      "level": "一级",
+      "category_path": [
+        {
+          "code": "A.1.7",
+          "title": "提问的方法",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "grammar_point": "用正反疑问形式提问",
+      "examples": [
+        "这本书贵不贵？",
+        "电影好看不好看？",
+        "你吃不吃包子？",
+        "他去没去图书馆？",
+        "他回家了没有？",
+        "你饿了没有？"
+      ],
+      "examples_with_source": [
+        {
+          "text": "这本书贵不贵？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "电影好看不好看？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "你吃不吃包子？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "他去没去图书馆？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "他回家了没有？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        },
+        {
+          "text": "你饿了没有？",
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "example_blocks": [
+        {
+          "kind": "examples",
+          "examples": [
+            "这本书贵不贵？",
+            "电影好看不好看？",
+            "你吃不吃包子？",
+            "他去没去图书馆？",
+            "他回家了没有？",
+            "你饿了没有？"
+          ],
+          "source": {
+            "pdf_pages": [
+              184
+            ],
+            "book_pages": [
+              178
+            ]
+          }
+        }
+      ],
+      "subitems": [],
+      "raw_text": "【一—48】用正反疑问形式提问\n这本书贵不贵？\n电影好看不好看？\n你吃不吃包子？\n他去没去图书馆？\n他回家了没有？\n你饿了没有？",
+      "source": {
+        "pdf_pages": [
+          184
+        ],
+        "book_pages": [
+          178
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "expected_count": 48,
+    "actual_count": 48,
+    "entry_count_matches_standard": true,
+    "serial_sequence_complete": true,
+    "all_headings_have_source": true,
+    "all_items_have_source": true,
+    "all_example_blocks_have_source": true,
+    "cross_page_items": [
+      {
+        "serial": "【一—39】",
+        "grammar_point": "并列复句",
+        "source": {
+          "pdf_pages": [
+            182,
+            183
+          ],
+          "book_pages": [
+            176,
+            177
+          ]
+        }
+      }
+    ],
+    "ocr_serial_corrections": [
+      {
+        "pdf_page": 177,
+        "book_page": 171,
+        "section": "A.1",
+        "inferred_serial": "【一—05】",
+        "ocr_line": "人称代词：我、你、您、他、她、我们、你们、他们、她们",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      },
+      {
+        "pdf_page": 178,
+        "book_page": 172,
+        "section": "A.1",
+        "inferred_serial": "【一—15】",
+        "ocr_line": "【-15】从 $ ^{1} $",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      },
+      {
+        "pdf_page": 180,
+        "book_page": 174,
+        "section": "A.1",
+        "inferred_serial": "【一—25】",
+        "ocr_line": "25】动词或动词性短语、形容词或形容词性短语作谓语",
+        "reason": "PaddleOCR-VL 漏识别或误识别语法点编号，按相邻连续编号和本页行首内容修正编号边界。"
+      }
+    ],
+    "manual_content_corrections": [],
+    "md_item_count": 48,
+    "md_json_item_count_matches": true
+  }
+}

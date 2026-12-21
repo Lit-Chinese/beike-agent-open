@@ -1,0 +1,17 @@
+{
+  "name": "@beike/dsh-client-ui-beike-toolbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "小工具：新会话页输入框上方一块小工具格子（本课词表、查等级、加拼音、做词卡、做练习），点开在右侧抽屉里做；对话进行中输入框里有“小工具”按钮。做好的存进这节课的课包，助理能接着改。",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-agent-preset"]
+    }
+  }
+}
